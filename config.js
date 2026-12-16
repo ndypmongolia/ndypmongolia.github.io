@@ -5,7 +5,7 @@ window.NDYP_CONFIG = {
 
   /* Apps Script-ээс гарсан, /exec-ээр төгсдөг холбоос. Үүнийг буулгамагц
      бүртгэл, захиалга, сайт дээрээ засах горим бүгд ажиллана.          */
-  apiUrl: "",
+  apiUrl: "https://script.google.com/macros/s/AKfycby20f2As9-deQgGVDYHjNRd03GDhxOoNMW4AUwwMuSo0P6xMVVGnLr4W6UvRPs4_BCesQ/exec",
 
   /* «Нэгдэх» маягт одоогийн Google Form руу чинь шууд илгээгдэнэ. */
   joinForm: {
