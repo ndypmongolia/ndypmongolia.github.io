@@ -64,7 +64,7 @@ $('#stop').onclick=e=>{const s=$('#flow').classList.toggle('off');e.target.textC
 {const b=$('#uurs'),im=[...b.children],d=$('#dots'),st=$('#uurStop'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let k=0,t=0,run=!calm;
 const load=p=>{const i=N.$('img',p);if(i.dataset.src){N.$('source',p).srcset=N.$('source',p).dataset.srcset;i.srcset=i.dataset.srcset;i.src=i.dataset.src;delete i.dataset.src}return i.decode().catch(()=>{})};
 const go=async n=>{n=(n+im.length)%im.length;await load(im[n]);if(n===k)return;im.forEach((x,i)=>{x.classList.toggle('off',i===k);x.classList.toggle('on',i===n);x.toggleAttribute('aria-hidden',i!==n);if(i!==n)x.setAttribute('aria-hidden','true')});k=n;N.$$('[data-i]',d).forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===k))};
-const tick=()=>{clearTimeout(t);if(run)t=setTimeout(async()=>{if(!document.hidden&&N.data.speed?.hero!==0)await go(k+1);tick()},Math.max(2,+(N.data.speed?.hero??5.2)||5.2)*1000)};
+const tick=()=>{clearTimeout(t);if(run)t=setTimeout(async()=>{if(!document.hidden&&N.data.speed?.hero!==0)await go(k+1);tick()},Math.max(2,+(N.data.speed?.hero??4)||4)*1000)};
 const set=r=>{run=r;d.classList.toggle('stop',!r);st.setAttribute('aria-label',r?'Зураг солигдохыг зогсоох':'Зургуудыг ээлжлэн харуулах');tick()};
 st.onclick=()=>set(!run);d.onclick=e=>{const x=e.target.closest('[data-i]');if(x){go(+x.dataset.i);set(false)}};
 let sx=null;b.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});b.addEventListener('touchend',e=>{const m=e.changedTouches[0].clientX-sx;if(Math.abs(m)>45){go(k+(m<0?1:-1));tick()}},{passive:true});
