@@ -32,7 +32,6 @@
 <section class="s hy pg"><img class="bud" src="assets/img/line-black.svg" alt=""><div class="w"><h1>Бидний ажил</h1></div></section>
 <section class="s" id="all"><div class="w"><div class="seg" id="cats" role="group" aria-label="Ангилал"><button type="button" data-s="">Бүгд</button><button type="button" data-s="Хөтөлбөр">Хөтөлбөр</button><button type="button" data-s="Судалгаа">Судалгаа</button><button type="button" data-s="Уулзалт">Уулзалт</button></div><div class="wks" id="wks"></div></div></section>
 <section class="s" id="pod"><div class="w"><a class="strip" href="podlogy.html"><span><b>Podlogy Podcast</b><span><span data-eps>63</span> дугаар</span></span><span class="fan3" id="fan3" aria-hidden="true"></span></a></div></section>
-<dialog class="wd" id="wd" aria-labelledby="wdT"><button type="button" class="x" aria-label="Хаах"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><div class="in"></div></dialog>
 </main>
 <footer class="foot dk"><div class="w">
 <div class="t"><div><img src="assets/img/line-white.svg" alt="NDYP лого"><p>Үүрээ хамтдаа босгоё</p></div><div><a class="btn y" href="negdeh.html">Сайн дурын гишүүн болох</a><a class="btn o" href="handiv.html">Хандив өгөх</a></div></div>
@@ -45,13 +44,9 @@
 <script src="data/content.js"></script>
 <script src="assets/site.js"></script>
 <script>
-{const N=NDYP,{$,$$,esc,L,fact}=N,SEC={hot:'Хөтөлбөр',san:'Судалгаа',uul:'Уулзалт'};let W=[],sec='';
-const det=(mn,en)=>{const a=String(mn||'').split('\n'),b=String(en||'').split('\n');let o='',ul=false;a.forEach((x,i)=>{x=x.trim();if(!x)return;const y=(b[i]||'').trim();if(x.endsWith(':')){o+=(ul?'</ul>':'')+`<p><b>${L(x.slice(0,-1),y.replace(/:$/,''))}</b></p>`;ul=false}else{o+=(ul?'':'<ul>')+`<li>${L(x,y)}</li>`;ul=true}});return o+(ul?'</ul>':'')};
-const draw=()=>{$$('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===sec));$('#wks').innerHTML=W.map((w,i)=>!sec||w.sec===sec?N.wk(w,'button',i):'').join('')};
-const dlg=$('#wd');let from=null;
-$('#wks').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;from=+b.dataset.i;const w=W[from];
-$('.in',dlg).innerHTML=`${N.pic(w.img)?`<img src="${esc(N.pic(w.img))}" alt="">`:''}<h2 id="wdT">${L(w.title,w.title_en)}</h2><p>${L(w.short,w.short_en)}</p><dl class="facts">${fact('Хэзээ',L(w.when,w.when_en))}${fact('Оролцогч',L(w.who,w.who_en))}${fact('Хамтрагч',L(w.partner,w.partner_en))}</dl>${w.more?`<div class="det">${det(w.more,w.more_en)}</div>`:''}${N.link(w.link)?`<a class="btn" href="${esc(N.link(w.link))}">${L(w.linkt||'Дэлгэрэнгүй унших',w.linkt?w.linkt_en:'')}</a>`:''}`;dlg.showModal();$('.in',dlg).scrollTop=0};
-$('.x',dlg).onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};dlg.addEventListener('close',()=>$(`#wks [data-i="${from}"]`)?.focus({preventScroll:true}));
+{const N=NDYP,{$,$$}=N,SEC={hot:'Хөтөлбөр',san:'Судалгаа',uul:'Уулзалт'};let W=[],sec='';
+const draw=()=>{$$('#cats button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===sec));$('#wks').innerHTML=W.map((w,i)=>!sec||w.sec===sec?N.wk(w,i):'').join('')};
+$('#wks').onclick=e=>{const b=e.target.closest('[data-i]');if(b)N.work(W[b.dataset.i],b)};
 $('#cats').onclick=e=>{const b=e.target.closest('button');if(b){sec=b.dataset.s;draw()}};
 const hs=()=>{const k=location.hash.slice(1);if(SEC[k]){sec=SEC[k];draw()}};addEventListener('hashchange',()=>{hs();if(SEC[location.hash.slice(1)])$('#all').scrollIntoView()});
 N.onData(d=>{W=d.works||[];draw();$('#fan3').innerHTML=(d.episodes||[]).slice(0,3).map(N.th).join('')});hs();}
