@@ -1,4 +1,4 @@
-/* Сайтын нөөц агуулга. Google Sheet холбогдсон үед тэндээс авсан агуулга үүнийг орлоно. */
+/* NDYP сайтын бүх агуулга. Гараар засахгүй: сайтынхаа /zasah.html хаягаар орж засна. */
 window.NDYP_DATA={
  "team": [
   {
@@ -1307,6 +1307,43 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Гишүүний онцлох үйл явдал: Оливия Атертоны амьдралын туршид хувь хүний ​​​​шинж чанарыг судлах нь",
+   "title_en": "Member Spotlight: Olivia Atherton’s Exploration of Personality Across the Lifespan",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-15",
+   "link": "https://www.psychologicalscience.org/publications/observer/member-spotlight-olivia-atherton.html"
+  },
+  {
+   "title": "Хүүхэд насандаа илүү хурдан хөгждөг хүмүүс дунд насандаа илүү хурдан хөгширдөг",
+   "title_en": "People Who Develop Faster During Childhood May Age Faster in Midlife",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-15",
+   "link": "https://www.psychologicalscience.org/news/2026-dec-develop-faster-midlife.html"
+  },
+  {
+   "title": "Хорт хавдар надад судалгааны талаар юу зааж өгсөн бэ",
+   "title_en": "What cancer taught me about research",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-15",
+   "link": "https://www.nature.com/articles/s41562-026-02634-x"
+  },
+  {
+   "title": "2026 оны бидний дуртай эцэг эхийн номууд",
+   "title_en": "Our Favorite Parenting Books of 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-15",
+   "link": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
+   "pub": "Үгүй"
+  },
+  {
    "title": "Ядуу айлд амьдралаа дээшлүүлэхэд илүү хэцүү гэдгийг хүүхдүүд 7–9 наснаасаа ойлгодог",
    "title_en": "Moving On Up? Children Understand the Realities of the American Dream",
    "short": "",
@@ -1316,6 +1353,42 @@ window.NDYP_DATA={
    "link": "https://www.psychologicalscience.org/news/2026-dec-moving-on-up.html"
   },
   {
+   "title": "2026 оны “Утга учиртай амьдралын шинжлэх ухаан”-аас эцэг эх, гэр бүлд зориулсан шилдэг зургаан ойлголт",
+   "title_en": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-14",
+   "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
+  },
+  {
+   "title": "Төгс унтах гэсэн бидний хэт их хүсэл тэмүүлэл биднийг сэрүүн байлгаж байж магадгүй юм",
+   "title_en": "Our obsession with perfect sleep may be what’s keeping us awake",
+   "short": "3000 жилийн нойрны түүхийн сонирхолтой судалгаагаар хүмүүс хэрхэн унтах ёстой гэсэн бидний таамаглалыг үгүйсгэдэг хачин жигтэй эмчилгээ, аюултай эмчилгээ, гайхалтай домог домог илчлэгдсэн.",
+   "short_en": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep.",
+   "src": "ScienceDaily",
+   "date": "2026-12-10",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+  },
+  {
+   "title": "Эрдэмтэд бага насны хүүхдийн түгээмэл хэрэглэдэг хоол хүнсийг сэтгэлийн түгшүүр, түрэмгийлэл, хэт идэвхжилтэй холбодог",
+   "title_en": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+   "short": "Гурван настайдаа хэт боловсруулсан хоол хүнс их хэрэглэдэг хүүхдүүд таван нас хүрэхдээ сэтгэл түгшилт, түрэмгийлэл, хэт идэвхжил болон бусад зан үйлийн бэрхшээлтэй тулгарах магадлал өндөр байдаг.",
+   "short_en": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five.",
+   "src": "ScienceDaily",
+   "date": "2026-12-10",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm"
+  },
+  {
+   "title": "Тархины өдөөлтийг сайжруулах нууц нь цаг хугацаандаа байж болох юм",
+   "title_en": "The secret to better brain stimulation may be all in the timing",
+   "short": "Судлаачид тархины тасралтгүй үйл ажиллагаа нь цахилгаан өдөөлтөд хэрхэн хариу үйлдэл үзүүлэхийг харуулсан чухал шинж тэмдгүүдийг агуулдаг болохыг олж мэджээ.",
+   "short_en": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.",
+   "src": "ScienceDaily",
+   "date": "2026-12-10",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm"
+  },
+  {
    "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
    "title_en": "Artists Have an Intuitive Sense for What Is Memorable",
    "short": "",
@@ -1323,6 +1396,15 @@ window.NDYP_DATA={
    "src": "APS",
    "date": "2026-11-17",
    "link": "https://www.psychologicalscience.org/news/2026-nov-artists-memorable.html"
+  },
+  {
+   "title": "Ажилдаа хиймэл оюун нэвтрүүлэх байгууллагуудад APA зөвлөмж гаргалаа",
+   "title_en": "APA offers new guidance as artificial intelligence use at work expands",
+   "short": "",
+   "short_en": "",
+   "src": "APA",
+   "date": "2026-11-16",
+   "link": "https://www.apa.org/news/press/releases/2026/11/artificial-intelligence-work-guidance"
   },
   {
    "title": "Удаан дасгалжих тусам бие хөдөлгөөнөө улам нарийн «санадаг»",
@@ -1352,24 +1434,6 @@ window.NDYP_DATA={
    "link": "https://www.nature.com/articles/s41562-026-02608-z"
   },
   {
-   "title": "Сонгуулийн мэдээнд ядрахгүйн тулд яах вэ?",
-   "title_en": "How to Stay Informed But Not Overwhelmed by Election News",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-10-21",
-   "link": "https://greatergood.berkeley.edu/article/item/how_to_stay_informed_but_not_overwhelmed_by_election_news"
-  },
-  {
-   "title": "Ажилдаа хиймэл оюун нэвтрүүлэх байгууллагуудад APA зөвлөмж гаргалаа",
-   "title_en": "APA offers new guidance as artificial intelligence use at work expands",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-11-16",
-   "link": "https://www.apa.org/news/press/releases/2026/11/artificial-intelligence-work-guidance"
-  },
-  {
    "title": "Ажил мэргэжлээсээ болж бухимдаж байна уу? Энэ хөтөлбөр тус болж магадгүй",
    "title_en": "Struggling with your career? This psychological intervention may help",
    "short": "",
@@ -1386,6 +1450,15 @@ window.NDYP_DATA={
    "src": "APA",
    "date": "2026-10-22",
    "link": "https://www.apa.org/news/press/releases/2026/10/stress-reshaping-lives"
+  },
+  {
+   "title": "Сонгуулийн мэдээнд ядрахгүйн тулд яах вэ?",
+   "title_en": "How to Stay Informed But Not Overwhelmed by Election News",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-10-21",
+   "link": "https://greatergood.berkeley.edu/article/item/how_to_stay_informed_but_not_overwhelmed_by_election_news"
   },
   {
    "title": "Нас ахихад ой муудах нь тархи өөрөөр ажиллаж эхэлснийх байж болох юм",
@@ -1415,6 +1488,24 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/10/261017230021.htm"
   },
   {
+   "title": "Доктор Кэндис Харгонс 2028 оны APA-ийн ерөнхийлөгчөөр сонгогдов",
+   "title_en": "Candice Hargons, PhD, elected as 2028 APA president",
+   "short": "",
+   "short_en": "",
+   "src": "APA",
+   "date": "2026-10-05",
+   "link": "https://www.apa.org/news/press/releases/2026/10/candice-hargons-2028-president"
+  },
+  {
+   "title": "APA-ийн гүйцэтгэх захирал, доктор Артур С. Эванс бага арван гаруй жилийн өсөлт, өөрчлөлтийн дараа 2028 оны 1-р сард тэтгэвэрт гарна",
+   "title_en": "APA CEO Arthur C. Evans Jr., PhD, to retire in January 2028 after more than a decade of growth and transformation",
+   "short": "",
+   "short_en": "",
+   "src": "APA",
+   "date": "2026-09-22",
+   "link": "https://www.apa.org/news/press/releases/2026/09/arthur-evans-retirement"
+  },
+  {
    "title": "Өөдрөг, өөртөө итгэлтэй ажилтнууд стресс багатай байдаг",
    "title_en": "Workers with psychological capital better prepared to weather increasing work stress",
    "short": "",
@@ -1422,6 +1513,33 @@ window.NDYP_DATA={
    "src": "APA",
    "date": "2026-09-22",
    "link": "https://www.apa.org/news/press/releases/2026/09/psychological-capital-work-stress"
+  },
+  {
+   "title": "Сэтгэцийн болон мэдрэлийн хөгжлийн эмгэгийн эрсдэлийн генийн өргөтгөх боломжтой ба системчилсэн мэдрэлийн биологи (SSpsyGene) Консорциум: Өгөгдлийн нөөц ба захиргааны зохицуулалтын төв",
+   "title_en": "Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium: Data Resource and Administrative Coordination Center",
+   "short": "Энэхүү концепц нь Сэтгэцийн болон мэдрэлийн хөгжлийн эмгэгийн эрсдэлийн генийн өргөтгөх боломжтой ба системчилсэн мэдрэлийн биологийн консорциумын (SSPsyGene) Өгөгдлийн нөөц ба захиргааны зохицуулалтын төв (DRACC)-ийг үргэлжлүүлэн мэдээллийн хэрэгцээг хангах зорилготой юм...",
+   "short_en": "This concept aims to continue the Data Resource and Administrative Coordination Center (DRACC) of the Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium to support ongoing needs for data…",
+   "src": "NIMH",
+   "date": "2026-09-15",
+   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/scalable-and-systematic-neurobiology-of-psychiatric-and-neurodevelopmental-disorder-risk-genes-sspsygene-consortium-data-resource-and-administrative"
+  },
+  {
+   "title": "Хурдан үйлчилгээтэй сэтгэцэд нөлөөлөх эмийн бодит үр нөлөөний нотолгоог сайжруулах нь",
+   "title_en": "Advancing Real-World Effectiveness Evidence for Rapid-Acting Psychotropic Interventional Drugs",
+   "short": "Энэхүү концепцийн гол зорилго нь олон төрлийн өвчтөний популяцид хурдан үйлчилдэг сэтгэцэд нөлөөлөх эмийн (RAPIDs) бодит үр нөлөөг илүү сайн ойлгох, үйл ажиллагааны нотолгоог бий болгох зорилготой судалгааг дэмжих явдал юм...",
+   "short_en": "The overarching goal of this concept is to encourage research that aims to better understand the real-world effectiveness of rapid-acting psychotropic interventional drugs (RAPIDs) in heterogenous patient populations and generate the actionable evidence…",
+   "src": "NIMH",
+   "date": "2026-09-15",
+   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interventional-drugs"
+  },
+  {
+   "title": "APA нь Зан үйлийн шинжлэх ухаан ба хиймэл оюун ухааны төвийн гүйцэтгэх захирлаар Мюриел Клаусон Клоссыг томиллоо",
+   "title_en": "APA names Muriel Clauson Closs executive director of new Center for Behavioral Science and AI",
+   "short": "",
+   "short_en": "",
+   "src": "APA",
+   "date": "2026-09-03",
+   "link": "https://www.apa.org/news/press/releases/2026/09/closs-behavioral-science-ai"
   },
   {
    "title": "Хүүхэд аппад шимтэж байна гэдэг сурч байна гэсэн үг биш",
