@@ -279,8 +279,8 @@ main:not(:has(.home)) .eps.cards a,.eps:not(.cards) a{align-items:start;grid-tem
 
 /* Нүүрийн зураг ээлжлэн солигдоно: нэг нь доош орж, дараагийнх нь үүрнээсээ өндийнө */
 .uurs{position:relative;z-index:1;width:min(100%,1120px);aspect-ratio:2000/726;margin-top:clamp(14px,1.6vw,24px);flex:none}
-.uurs picture{position:absolute;inset:auto 0 0;width:100%;height:auto;transform:translateY(104%);visibility:hidden;transition:transform .75s cubic-bezier(.55,0,.8,.4),visibility 0s .75s}
-.uurs picture.on{transform:none;visibility:visible;transition:transform 1s .5s cubic-bezier(.2,.85,.3,1.06),visibility 0s .5s}
+.uurs picture{position:absolute;inset:auto 0 0;width:100%;height:auto;transform:translateY(104%);visibility:hidden;transition:transform .6s cubic-bezier(.55,0,.8,.4),visibility 0s .6s}
+.uurs picture.on{transform:none;visibility:visible;transition:transform .85s .38s cubic-bezier(.2,.85,.3,1.06),visibility 0s .38s}
 .dots{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:3;display:flex;align-items:center;padding:0 6px;border-radius:99px;background:rgba(20,20,20,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .dots button{width:34px;height:40px;display:grid;place-items:center;background:none;border:0;padding:0;color:#fff;cursor:pointer}.dots i{width:9px;height:9px;border-radius:9px;background:rgba(255,255,255,.55);transition:width var(--ease),background-color var(--ease)}.dots [aria-pressed=true] i{width:22px;background:var(--yellow)}.dots svg{width:15px;height:15px}.dots .pl,.dots.stop .pa{display:none}.dots.stop .pl{display:block}
 @media(max-width:60em){.uurs{width:190%;max-width:1180px;margin-top:96px}.dots button{width:40px;height:44px}}
@@ -584,3 +584,6 @@ button.per>b::after,button.mem b::after{content:"";display:inline-block;width:7p
 .evl{display:flex;flex-direction:column;gap:3px;color:inherit;text-decoration:none;width:100%}.evl:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 #evB{display:inline-flex;align-items:center;min-height:44px;color:inherit}
 @media(max-width:40em){.evh .ev:has(.poster:not(.auto)){gap:18px}}
+/* утас, таблет: хоёр талын ургамал навчтайгаа бүтэн багтана, зураг голд нь */
+@media(max-width:60em){.home .uurs{width:78%}.home .spr.a,.home .spr.b{width:19vw}.home .spr.a{left:1vw;rotate:-3deg}.home .spr.b{right:2vw;rotate:3deg}}
+@media(max-width:40em){.home .uurs{width:80%;margin-top:40px}.home .spr.a,.home .spr.b{width:22vw}}
