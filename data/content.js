@@ -183,7 +183,7 @@ window.NDYP_DATA={
   }
  ],
  "speed": {
-  "hero": 5.2,
+  "hero": 4,
   "leaf": 1,
   "vine": 1,
   "stem": 1,
