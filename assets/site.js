@@ -128,8 +128,9 @@ const seat=e=>{if(e.seats===''||e.seats==null)return '';const t=Math.max(0,e.sea
 /* Google Calendar-т нэмэх холбоос (Улаанбаатарын цагаар) */
 const cal=e=>{const d=dOf(e),t=x=>(String(x||'').match(/(\d{1,2}):(\d\d)/)||[]).slice(1),a=t(e.start),b=t(e.end);if(!d||!a.length)return '';const p=n=>String(n).padStart(2,'0'),z=(h,m)=>d[0]+p(d[1])+p(d[2])+'T'+p(h)+m+'00',en=lang==='en';
   const q=new URLSearchParams({action:'TEMPLATE',text:(en&&e.title_en)||e.title,dates:z(...a)+'/'+(b.length?z(...b):z(Math.min(23,+a[0]+1),a[1])),ctz:'Asia/Ulaanbaatar',location:(en&&e.place_en)||e.place||''});return `<a class="cal" href="https://calendar.google.com/calendar/render?${esc(q)}" target="_blank" rel="noopener"><b>Календарьт нэмэх</b></a>`};
+const evUrl=e=>'event.html#'+encodeURIComponent(e.id);
 const fact=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
-const bigEvent=(e,btn)=>`<div class="ev"${ed(e)}><div>${poster(e)}</div><div><p class="soft"><b>Дараагийн эвент</b></p><h2>${L(e.title,e.title_en)}</h2><dl class="facts">${fact('Хэзээ',when(e))}${fact('Хаана',L(e.place,e.place_en))}${fact('Төлбөр',L(e.fee,e.fee_en))}${fact('Хүртээмж',L(e.access,e.access_en))}</dl><p>${L(e.desc,e.desc_en)}</p>${seat(e)}${btn}${cal(e)}</div></div>`;
+const bigEvent=(e,btn,past)=>`<div class="ev"${ed(e)}><div>${poster(e)}</div><div><p class="soft"><b>${past?'Болж өнгөрсөн':'Дараагийн эвент'}</b></p><h2>${L(e.title,e.title_en)}</h2><dl class="facts">${fact('Хэзээ',when(e))}${fact('Хаана',L(e.place,e.place_en))}${fact('Төлбөр',L(e.fee,e.fee_en))}${fact('Хүртээмж',L(e.access,e.access_en))}</dl><p>${L(e.desc,e.desc_en)}</p>${past?'':seat(e)+btn+cal(e)}</div></div>`;
 
 /* ---------- 5б. НИЙТЛЭЛ ---------- */
 const arts=d=>(d.articles||[]).map((a,i)=>[a,i]).sort((x,y)=>String(y[0].date).localeCompare(String(x[0].date))||x[1]-y[1]).map(x=>x[0]);
@@ -148,14 +149,20 @@ const ep=e=>{const v=yt(e.url);return `<li${ed(e)}><a href="${esc(link(e.url))}"
 const th=e=>{const v=yt(e.url);return v?`<img src="assets/img/ep/${v}.webp" data-yt="${v}" alt="" width="320" height="180" loading="lazy" decoding="async">`:''};
 /* ажлын жижиг карт, эвентийн огнооны хавтан */
 const nb=t=>String(t||'').replace(/(\d)-р/g,'$1\u2011р');   // «4-р» мөр дамжихгүй
-const wk=(w,t,i)=>`<${t} class="wk"${ed(w)} ${t==='a'?'href="ajil.html"':`type="button" data-i="${i}" aria-haspopup="dialog"`}>${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="" loading="lazy">`:`<span class="tile">${w.num?`<b>${esc(w.num)}</b><span>${L(w.numl,w.numl_en)}</span>`:'<img src="assets/img/line-black.svg" alt="">'}</span>`}<span class="inf"><b>${L(nb(w.title),w.title_en)}</b><span class="soft">${L(nb(w.when),w.when_en)}</span><span class="tx">${L(w.short,w.short_en)}</span><span class="go1">Дэлгэрэнгүй</span></span></${t}>`;
+const wk=(w,i)=>`<button class="wk"${ed(w)} type="button" data-i="${i}" aria-haspopup="dialog">${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="" loading="lazy">`:`<span class="tile">${w.num?`<b>${esc(w.num)}</b><span>${L(w.numl,w.numl_en)}</span>`:'<img src="assets/img/line-black.svg" alt="">'}</span>`}<span class="inf"><b>${L(nb(w.title),w.title_en)}</b><span class="soft">${L(nb(w.when),w.when_en)}</span><span class="tx">${L(w.short,w.short_en)}</span><span class="go1">Дэлгэрэнгүй</span></span></button>`;
+/* нэг ажлын дэлгэрэнгүй: нүүр болон «Бидний ажил»-д ижил цонх */
+const det=(mn,en)=>{const a=String(mn||'').split('\n'),b=String(en||'').split('\n');let o='',ul=false;a.forEach((x,i)=>{x=x.trim();if(!x)return;const y=(b[i]||'').trim();if(x.endsWith(':')){o+=(ul?'</ul>':'')+`<p><b>${L(x.slice(0,-1),y.replace(/:$/,''))}</b></p>`;ul=false}else{o+=(ul?'':'<ul>')+`<li>${L(x,y)}</li>`;ul=true}});return o+(ul?'</ul>':'')};
+function work(w,b){
+  let d=$('#wd');if(!d){document.body.insertAdjacentHTML('beforeend','<dialog class="wd" id="wd" aria-labelledby="wdT"><button type="button" class="x" aria-label="Хаах"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><div class="in"></div></dialog>');d=$('#wd');$('.x',d).onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}}
+  $('.in',d).innerHTML=`${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="">`:''}<h2 id="wdT">${L(w.title,w.title_en)}</h2><p>${L(w.short,w.short_en)}</p><dl class="facts">${fact('Хэзээ',L(w.when,w.when_en))}${fact('Оролцогч',L(w.who,w.who_en))}${fact('Хамтрагч',L(w.partner,w.partner_en))}</dl>${w.more?`<div class="det">${det(w.more,w.more_en)}</div>`:''}${link(w.link)?`<a class="btn" href="${esc(link(w.link))}">${L(w.linkt||'Дэлгэрэнгүй унших',w.linkt?w.linkt_en:'')}</a>`:''}`;
+  if(lang==='en')walk(d);d.onclose=()=>b&&b.focus({preventScroll:true});d.showModal();$('.in',d).scrollTop=0}
 const tile=e=>{const d=dOf(e);return d?`<b>${d[2]}</b><span>${L(d[1]+'-р сар',new Date(Date.UTC(2000,d[1]-1,1)).toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'}))}</span>`:''};
 /* ---------- 5в. БАГ ---------- */
 const lines=(a,b)=>{const f=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean),m=f(a),e=f(b);return m.map((x,i)=>`<span class="cvl">${L(x.replace(/–(?=\d)/g,'–\u2060'),e.length===m.length?e[i].replace(/–(?=\d)/g,'–\u2060'):'')}</span>`).join('')};
 const cv=o=>(o.edu||o.exp)?`<span class="cv">${o.edu?`<span class="cvh">Боловсрол</span>${lines(o.edu,o.edu_en)}`:''}${o.exp?`<span class="cvh">Туршлага</span>${lines(o.exp,o.exp_en)}`:''}</span>`:'';
 const person=o=>{const c=cv(o),t=`<b>${L(o.name,o.name_en)}</b><span class="rl">${L(o.role,o.role_en)}</span>${o.short?`<span class="xp">${L(o.short,o.short_en)}</span>`:''}`,im=pic(o.img),b=im?`<img src="${esc(im)}" alt="" loading="lazy"${/^[\d%. ]+$/.test(o.pos||'')?` style="object-position:${o.pos}"`:''}>${t}`:`<span class="frt">${t}</span>`,k=im?'per':'mem';
   return `<li${ed(o)}>${c?`<button type="button" class="${k}" data-flip aria-expanded="false">${b}${c}</button>`:`<div class="${k}">${b}</div>`}</li>`};
-window.NDYP={EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
+window.NDYP={EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,work,evUrl,walk,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
 
 /* ---------- 6. АСААХ ---------- */
 document.addEventListener('DOMContentLoaded',()=>{

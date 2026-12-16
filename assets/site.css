@@ -579,3 +579,8 @@ button.per>b::after,button.mem b::after{content:"";display:inline-block;width:7p
 .dirs a:focus-visible .see{opacity:1;transform:none}@media(hover:hover){.dirs a:hover{background:var(--yellow);color:var(--on-yellow)}.dirs a:hover .soft{color:inherit}.dirs a:hover i{background:#fff}.dirs a:hover .see{opacity:1;transform:none}}@media(hover:none){.see{opacity:1;transform:none}}
 @media(max-width:40em){.dirs li>a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px;padding:12px 14px;text-align:left;align-items:start}.dirs i{grid-row:1/span 3!important}.see{padding-top:3px;margin:0}}
 .zas{margin-left:14px;opacity:.7;display:inline!important}
+
+/* эвентийн карт бүхэлдээ өөрийн дэлгэрэнгүй рүү */
+.evl{display:flex;flex-direction:column;gap:3px;color:inherit;text-decoration:none;width:100%}.evl:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+#evB{display:inline-flex;align-items:center;min-height:44px;color:inherit}
+@media(max-width:40em){.evh .ev:has(.poster:not(.auto)){gap:18px}}
