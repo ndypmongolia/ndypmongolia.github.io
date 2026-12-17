@@ -2,6 +2,8 @@
 (async()=>{
 const N=window.NDYP,{$,$$,esc,KEYS,norm,IM,CFG}=N,API=CFG.apiUrl||'',DEMO=!API;
 const SS={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{v===null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}};
+/* нэвтрэлт энэ хөтөч дээр 6 цаг хүчинтэй, «Гарах» дарахад арилна */
+const LS={get(){try{return localStorage.getItem('ndyp-t')}catch(e){return SS.get('ndyp-t')}},set(v){try{v===null?localStorage.removeItem('ndyp-t'):localStorage.setItem('ndyp-t',v)}catch(e){SS.set('ndyp-t',v)}}};
 const copy=o=>JSON.parse(JSON.stringify(o)),J=JSON.stringify;
 
 /* ---------- Ноорог: энэ хөтөч дээр хадгалагдана, хуудас солиход алдагдахгүй ---------- */
@@ -19,8 +21,8 @@ const done=n=>{if(n&&!S.log.includes(n))S.log.push(n);draw();save();if(dash)pain
 
 /* ---------- Сервер ---------- */
 async function call(o){
-  const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:J({form:'zasah',token:SS.get('ndyp-t'),...o})}).then(x=>x.json()).catch(()=>({ok:false,why:'net'}));
-  if(r.why==='token'&&o.do!=='login'){SS.set('ndyp-t',null);await login('Нэвтэрсэн хугацаа дууссан байна. Дахин нэвтэрнэ үү. Засвар тань хэвээрээ.');return call(o)}
+  const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:J({form:'zasah',token:LS.get(),...o})}).then(x=>x.json()).catch(()=>({ok:false,why:'net'}));
+  if(r.why==='token'&&o.do!=='login'){LS.set(null);await login('Нэвтэрсэн хугацаа дууссан байна. Дахин нэвтэрнэ үү. Засвар тань хэвээрээ.');return call(o)}
   return r;
 }
 const WHY={net:'Интернэт эсвэл серверт холбогдсонгүй. Засвар тань энд хадгалагдсан, дахин оролдоорой.',pass:'Нууц үг буруу байна.',tugj:'Олон удаа буруу оруулсан тул 15 минут хүлээнэ үү.',aldaa:'Болсонгүй.'};
@@ -30,20 +32,20 @@ const root=document.createElement('div');root.className='zs';root.innerHTML='<se
 const B=$('.zb',root),P=$('.zp',root),T=$('.zt',root),DB_=$('.zd',root);let tt=0,view=false,shine=0,onClose=null,dash='';
 const toast=(m,act,f)=>{T.innerHTML=`<span>${esc(m)}</span>${act?`<button type="button">${esc(act)}</button>`:''}`;T.classList.add('on');if(act)$('button',T).onclick=()=>{T.classList.remove('on');f()};clearTimeout(tt);tt=setTimeout(()=>T.classList.remove('on'),act?7000:4200)};
 const PAGES=[['index.html','Нүүр'],['ajil.html','Бидний ажил'],['podlogy.html','Podlogy Podcast'],['ur-dun.html','Үр дүн, баримт'],['zahialga.html','Судалгаа, сургалт захиалах'],['tootsoo.html','Үнэ тооцоолуур'],['niitlel.html','Нийтлэл, мэдээ'],['event.html','Эвент'],['tuhai.html','Бидний тухай, баг'],['negdeh.html','Бидэнтэй нэгдэх'],['handiv.html','Хандив'],['tuslamj.html','Тусламж']];
-const here=location.pathname.split('/').pop()||'index.html';
-const go=async u=>{await saving;SS.set('ndyp-dash',null);const same=u.split('#')[0]===here;location.href=u;if(same)hideDash()};
+const here=(location.pathname.split('/').pop()||'index.html').replace(/^(\w[\w-]*)$/,'$1.html'),HOME=here==='zasah.html';   // zasah.html = самбар
+const go=async u=>{await saving;location.href=u};
 function bar(){
   const d=dirty(),U=`<button type="button" data-a="undo" aria-label="Буцаах" title="Сүүлийн засварыг буцаах"${undo.length?'':' disabled'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6L4 11l5 5M4 11h10a6 6 0 0 1 0 12h-2" transform="translate(0 -3)"/></svg></button>`,Q=`<button type="button" class="zy" data-a="pub"${d?'':' disabled'}>Нийтлэх${d&&S.log.length?` (${S.log.length})`:''}</button>`;
-  B.innerHTML=dash?`<button type="button" data-a="site">Сайт дээрээ засах</button>${U}${Q}`
+  B.innerHTML=dash?`<button type="button" data-a="site">Сайтаа засах</button>${U}${Q}`
    :`<button type="button" data-a="dash">Самбар${shine?`<i>${shine}</i>`:''}</button><select aria-label="Хуудас сонгох">${PAGES.map(([h,t])=>`<option value="${h}"${h===here?' selected':''}>${t}</option>`).join('')}</select>${U}<button type="button" data-a="view" aria-pressed="${view}">${view?'Засах':'Үзэх'}</button>${Q}`;
   const x=$('select',B);if(x)x.onchange=e=>go(e.target.value);
 }
 B.onclick=e=>{const a=e.target.closest('button')?.dataset.a;if(a)ACT[a]()};
 const ACT={undo(){const u=undo.pop();if(!u)return;S.data=JSON.parse(u.d);close(true);draw();save();toast('Буцаалаа: '+u.n)},
- view(){view=!view;document.documentElement.classList.toggle('zs-on',!view);close();bar()},dash:()=>{close();showDash()},site:()=>{close();hideDash()},pub:publish};
+ view(){view=!view;document.documentElement.classList.toggle('zs-on',!view);close();bar()},dash:()=>{close();go('zasah.html')},site:()=>{close();go('index.html')},pub:publish};
 function open(h,html,f,wide){T.classList.remove('on');if(onClose){const g=onClose;onClose=null;g()}P.innerHTML=`<header><h2>${esc(h)}</h2><button type="button" class="zx" aria-label="Хаах">×</button></header><div class="zc">${html}</div>`;P.hidden=false;P.classList.toggle('wide',!!wide);P.scrollTop=0;$('.zx',P).onclick=()=>close();if(f)f(P);P.focus({preventScroll:true})}
 function close(quiet){if(onClose){const g=onClose;onClose=null;if(!quiet)g()}P.hidden=true;$$('.zs-now').forEach(x=>x.classList.remove('zs-now'))}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S){if(!P.hidden)close();else if(dash)hideDash()}if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.nodeName)&&!document.activeElement.isContentEditable&&undo.length){e.preventDefault();ACT.undo()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S){if(!P.hidden)close()}if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.nodeName)&&!document.activeElement.isContentEditable&&undo.length){e.preventDefault();ACT.undo()}});
 
 /* ---------- Талбарууд: [код, нэр, төрөл, сонголт] ---------- */
 const YN=v=>v.map(x=>[x,x]);
@@ -204,7 +206,7 @@ function pick(f,multi){const i=document.createElement('input');i.type='file';i.a
 function badges(){const seen=new Set();$$('.zpic').forEach(x=>x.remove());$$('[data-e]').forEach(h=>{const [k,i]=h.dataset.e.split(':'),f=picOf(k),o=S.data[k]?.[+i];if(!f||!o||seen.has(h.dataset.e)||h.closest('.flow [aria-hidden]'))return;seen.add(h.dataset.e);const has=!!N.pic(o[f]),b=document.createElement('span');b.className='zs zpic'+(has?' has':'');b.tabIndex=0;b.setAttribute('role','button');b.textContent=has?'Зураг солих':'+ Зураг';
   const run=e=>{e.preventDefault();e.stopPropagation();pick(async l=>{try{step('зураг');o[f]=await photo(l[0],k==='partners'?600:1400);done(FORM[k].n+': '+(o.title||o.name||'')+' (зураг)')}catch(x){toast(x.message)}})};b.onclick=run;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')run(e)};h.append(b)})}
 function hero(){
-  if(here!=='index.html'){SS.set('ndyp-do','hero');return go('index.html')}hideDash();const before=J(S.data),im=()=>$$('#uurs picture').map(p=>({k:p.dataset.k||$('img',p).dataset.src||$('img',p).getAttribute('src'),u:$('img',p).getAttribute('src')||$('img',p).dataset.src}));
+  if(here!=='index.html'){SS.set('ndyp-do','hero');return go('index.html')}const before=J(S.data),im=()=>$$('#uurs picture').map(p=>({k:p.dataset.k||$('img',p).dataset.src||$('img',p).getAttribute('src'),u:$('img',p).getAttribute('src')||$('img',p).dataset.src}));
   const show=()=>{const s=P.scrollTop;open('Нүүрний зургууд',`<p class="zn">Дэвсгэргүй (PNG) өргөн зураг хамгийн гоё харагдана. Canva-аас «Transparent background» сонгож татна.</p>${im().map((x,n)=>`<div class="zi"><span>${n+1}-р зураг</span><div class="zhas hr"><img src="${esc(S.data.imgs[x.k]?N.pic(S.data.imgs[x.k]):x.k)}" alt=""><div><label class="zbtn">Солих<input type="file" accept="image/*" data-h="${esc(x.k)}"></label>${S.data.imgs[x.k]?`<button type="button" class="zl" data-o="${esc(x.k)}">Анхны зураг</button>`:''}</div></div></div>`).join('')}<footer><button type="button" class="zy" data-x="ok">Болсон</button></footer>`,()=>{
     $$('[data-h]',P).forEach(x=>x.onchange=async()=>{try{const u=await photo(x.files[0],2000);S.data.imgs[x.dataset.h]=u;draw();onClose=null;show()}catch(e){toast(e.message)}});
     $$('[data-o]',P).forEach(x=>x.onclick=()=>{delete S.data.imgs[x.dataset.o];draw();onClose=null;show()});$('[data-x=ok]',P).onclick=()=>close()});P.scrollTop=s;
@@ -223,7 +225,6 @@ async function loadIn(force){if(IN&&!force&&Date.now()-inAt<6e4)return;if(DEMO){
 const G=t=>{const g=IN.list[t],H=g.head,c=H.indexOf('Төлөв');return {...g,H,c,v:(m,n)=>{const i=H.indexOf(n);return i<0?'':m[i+1]||''},st:m=>c<0?'':m[c+1]||'Шинэ'}};
 const cntShine=()=>{shine=['event','order','partner'].reduce((n,t)=>{const g=G(t);return n+g.mor.filter(m=>g.st(m)==='Шинэ').length},0)};
 const newN=t=>{if(!IN?.list||!IN.list[t]||t==='newsletter')return 0;const g=G(t);return g.mor.filter(m=>g.st(m)==='Шинэ').length};
-function hideDash(){if(!dash)return;dash='';SS.set('ndyp-dash',null);DB_.hidden=true;document.documentElement.classList.remove('zs-d');bar()}
 async function showDash(t){dash=t||dash||'toim';SS.set('ndyp-dash',dash);DB_.hidden=false;document.documentElement.classList.add('zs-d');bar();paint();DB_.scrollTop=0;if(/aguulga|tohirgoo/.test(dash)&&IN)return;await loadIn();if(dash){paint();bar()}}
 const prog=(n,s)=>s?`<span class="zpr" role="img" aria-label="${s} суудлаас ${n}"><i style="width:${Math.min(100,n/s*100)}%"></i></span>`:'';
 const cnt=e=>{if(!IN?.list)return 0;const g=G('event');return g.mor.filter(m=>g.v(m,'Эвентийн код')===e.id&&g.st(m)!=='Цуцалсан').length};
@@ -242,7 +243,7 @@ const V={
  aguulga(){const k=Q.k,q=Q.q.toLowerCase(),L=S.data[k].map((o,i)=>[o,i]).filter(([o])=>!q||J(o).toLowerCase().includes(q)),f=picOf(k);
   return `<div class="zq">${LIST.map(([a,b])=>`<button type="button" data-kk="${a}" aria-pressed="${a===k}">${b} ${S.data[a].length}</button>`).join('')}</div><div class="zf"><input type="search" data-q placeholder="Хайх" aria-label="Хайх" value="${esc(Q.q)}"><button type="button" class="zbtn zy" data-add="${k}">+ ${esc(FORM[k].n)} нэмэх</button></div>
   <ul class="zls">${L.slice(0,80).map(([o,i])=>`<li><button type="button" data-it="${k}:${i}">${f?(N.pic(o[f])?`<img src="${esc(N.pic(o[f]))}" alt="" loading="lazy">`:'<i>Зураггүй</i>'):''}<span><b>${esc(o.title||o.name||'')}</b><small>${sub(k,o)}</small></span>${o.pub==='Үгүй'?'<em>Нуусан</em>':''}<u>Засах</u></button></li>`).join('')||'<li><p class="zn">Олдсонгүй.</p></li>'}</ul>${L.length>80?'<p class="zn">Эхний 80-ыг харуулав. Бусдыг нь хайж олно.</p>':''}`},
- tohirgoo(){return `<div class="zset">${[['hero','Нүүрний зургууд','Нүүр хуудасны солигддог гурван зураг'],['speed','Хөдөлгөөний хурд','Зураг солигдох, навч найгах, лого урсах'],['price','Судалгааны үнэ','Тооцоолуурын нэгж үнэ'],['donate','Хандивын данс','Банк, дансны дугаар, QPay QR'],['names','Дээд цэсний нэрс','Бидний ажил, Хамтрах, Нийтлэл…'],['hist','Өмнөх хувилбар','Буруу засвар нийтэлсэн бол сэргээнэ'],['sheet','Google хүснэгт нээх','Бүх бүртгэл, захиалга хадгалагддаг газар'],['out','Гарах','Засах горимоос гарна']].map(([g,a,b])=>`<button type="button" data-g="${g}"><b>${a}</b><span>${b}</span></button>`).join('')}</div><p class="zn">Сайтын бичвэр, гарчгийг засах бол «Сайт дээрээ засах» дараад, засах зүйл дээрээ шууд дарна.</p>`}};
+ tohirgoo(){return `<div class="zset">${[['hero','Нүүрний зургууд','Нүүр хуудасны солигддог гурван зураг'],['speed','Хөдөлгөөний хурд','Зураг солигдох, навч найгах, лого урсах'],['price','Судалгааны үнэ','Тооцоолуурын нэгж үнэ'],['donate','Хандивын данс','Банк, дансны дугаар, QPay QR'],['names','Дээд цэсний нэрс','Бидний ажил, Хамтрах, Нийтлэл…'],['hist','Өмнөх хувилбар','Буруу засвар нийтэлсэн бол сэргээнэ'],['sheet','Google хүснэгт нээх','Бүх бүртгэл, захиалга хадгалагддаг газар'],['out','Гарах','Засах горимоос гарна']].map(([g,a,b])=>`<button type="button" data-g="${g}"><b>${a}</b><span>${b}</span></button>`).join('')}</div><p class="zn">Сайтын бичвэр, гарчгийг засах бол «Сайтаа засах» дараад, засах зүйл дээрээ шууд дарна.</p>`}};
 const bad=()=>`<p>${esc(IN.err)}</p><button type="button" class="zbtn" data-re>Дахин ачаалах</button>`;
 const tbl=t=>{if(!IN)return '<p class="zn">Ачаалж байна…</p>';if(IN.err)return bad();const g=G(t),R=rows(t),e=t==='event'&&S.data.events.find(x=>x.id===Q.ev),evs=t==='event'?[...new Map(g.mor.map(m=>[g.v(m,'Эвентийн код'),g.v(m,'Эвент')]))]:[];
 if(!g.mor.length)return `<p class="zn">Одоохондоо хоосон байна. Сайтаас ирмэгц энд гарна${t==='order'||t==='partner'?', бас ndyp.mongolia@gmail.com руу мэдэгдэл очно':''}.</p>`;
@@ -255,7 +256,7 @@ function detail(t,row){const g=G(t),m=g.mor.find(z=>z[0]==row);if(!m)return;cons
 const csv=t=>{const g=G(t),c=v=>{v=String(v??'');if(/^[=+\-@\t\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'},b=new Blob(['\ufeff'+[g.H,...rows(t).map(m=>m.slice(1))].map(x=>x.map(c).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`NDYP-${t}-${day(0)}.csv`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)};
 function paint(){
   if(!dash)return;const f=document.activeElement,fq=f&&f.matches&&f.matches('.zd [data-q]')?[f.selectionStart]:null,tt=TABS.find(x=>x[0]===dash)[1];
-  DB_.innerHTML=`<nav aria-label="Самбарын хэсгүүд"><b>NDYP самбар</b>${TABS.map(([k,n])=>`<button type="button" data-t="${k}"${k===dash?' aria-current="page"':''}>${n}${newN(k)?`<i>${newN(k)}</i>`:''}</button>`).join('')}</nav><div class="zmain"><header><h2>${tt}</h2>${DEMO&&!/aguulga|tohirgoo/.test(dash)?'<span class="zn">Жишээ мэдээлэл</span>':''}</header>${(V[dash]||(()=>tbl(dash)))()}</div>`;
+  DB_.innerHTML=`<nav aria-label="Самбарын хэсгүүд"><b><img src="assets/img/favicon.png" alt="" width="30" height="30">NDYP самбар</b>${TABS.map(([k,n])=>`<button type="button" data-t="${k}"${k===dash?' aria-current="page"':''}>${n}${newN(k)?`<i>${newN(k)}</i>`:''}</button>`).join('')}<button type="button" class="zgo" data-site>Сайтаа засах</button></nav><div class="zmain"><header><h2>${tt}</h2>${DEMO&&!/aguulga|tohirgoo/.test(dash)?'<span class="zn">Жишээ мэдээлэл</span>':''}</header>${(V[dash]||(()=>tbl(dash)))()}</div>`;
   const cu=$('[aria-current]',DB_),nv=cu.parentElement;if(nv.scrollWidth>nv.clientWidth)nv.scrollLeft=cu.offsetLeft-nv.clientWidth/2+cu.offsetWidth/2;
   if(fq){const i=$('[data-q]',DB_);if(i){i.focus();i.setSelectionRange(fq[0],fq[0])}}
 }
@@ -263,7 +264,7 @@ DB_.oninput=e=>{if(e.target.matches('[data-q]')){Q.q=e.target.value;paint()}};
 DB_.onchange=e=>{const x=e.target;if(x.matches('[data-evs]')){Q.ev=x.value;paint()}else if(x.matches('[data-sts]')){Q.st=x.value;paint()}else if(x.matches('[data-st]'))status(dash,x.dataset.st,x.dataset.w,x.value,x)};
 DB_.onkeydown=e=>{if(e.key==='Enter'&&e.target.matches('tr[data-row]'))e.target.click()};
 DB_.onclick=e=>{const b=e.target.closest('button,tr[data-row]');if(!b||e.target.closest('select,a'))return;const d=b.dataset;
-  if(d.t){Q={...Q,q:'',ev:'',st:''};close();showDash(d.t)}else if(d.ev){Q={...Q,q:'',st:'',ev:cnt({id:d.ev})?d.ev:''};showDash('event')}else if(d.kk){Q.k=d.kk;Q.q='';paint()}
+  if('site' in d)return ACT.site();if(d.t){Q={...Q,q:'',ev:'',st:''};close();showDash(d.t)}else if(d.ev){Q={...Q,q:'',st:'',ev:cnt({id:d.ev})?d.ev:''};showDash('event')}else if(d.kk){Q.k=d.kk;Q.q='';paint()}
   else if(d.add){if(dash==='toim')Q.k=d.add;close();add(d.add,d.add==='team'?'Баг':undefined)}else if(d.it){close();const [k,i]=d.it.split(':');item(k,+i)}else if(d.row){const [t,i]=d.row.split(':');close();detail(t,i)}
   else if('re' in d){IN=null;paint();loadIn(true).then(()=>{paint();bar()})}
   else if('mails' in d){const g=G(dash),l=[...new Set(rows(dash).filter(m=>g.st(m)!=='Цуцалсан').map(m=>g.v(m,'Имэйл')).filter(Boolean))];navigator.clipboard.writeText(l.join(', ')).then(()=>toast(l.length+' имэйл хууллаа. Gmail-ийн Bcc нүдэнд буулгаарай.'),()=>open('Имэйлүүд',`<textarea readonly rows="10">${esc(l.join(', '))}</textarea>`))}
@@ -276,7 +277,7 @@ function donate(){const d=S.data.donate=S.data.donate||{};simple('Хандивы
 const SP=[['hero','Нүүрний зураг солигдох',2,12,.5,'.home'],['leaf','Нүүрний навчис найгах',0,3,.25,'.home'],['vine','Тоонуудын ургамал ургах',0,3,.25,'#vine'],['blob','87%-ийн бөөрөнхий',0,3,.25,'.fact1'],['flow','Хамтрагчдын лого урсах',0,3,.25,'#flow'],['stem','Бидний түүх ургах',0,3,.25,'#stem']];
 const spl=(k,v)=>k==='hero'?String(v).replace('.',',')+' секунд тутамд':v==0?'Хөдөлгөөнгүй':v==1?'Энгийн':v<1?`${String(+(1/v).toFixed(1)).replace('.',',')} дахин удаан`:`${String(v).replace('.',',')} дахин хурдан`;
 function play(k){const [,,,,,q]=SP.find(x=>x[0]===k),el=$(q);if(!el)return;el.scrollIntoView({block:'center',behavior:'smooth'});if(k==='vine'||k==='stem'){el.classList.remove('grew','pre');if(N.sp(k)>0){el.classList.add('pre');void el.offsetWidth;setTimeout(()=>{el.classList.add('grew');N.pace(el,k)},350)}}}
-function speed(){hideDash();const v=S.data.speed=S.data.speed||{};simple('Хөдөлгөөний хурд',SP.map(([k,l,a,b,c,q])=>{const x=v[k]??(k==='hero'?4:1),on=!!$(q);return `<label class="zg"><span>${l}</span><output>${spl(k,x)}</output><input type="range" data-k="${k}" min="${a}" max="${b}" step="${c}" value="${x}" aria-valuetext="${spl(k,x)}">${on&&k!=='hero'?`<button type="button" class="zl" data-p="${k}">Үзэх</button>`:on?'':`<small>${k==='stem'?'«Бидний тухай»':'Нүүр'} хуудсан дээр харагдана</small>`}</label>`}).join(''),'хөдөлгөөний хурд',x=>{v[x.dataset.k]=+x.value;const t=spl(x.dataset.k,+x.value);x.previousElementSibling.textContent=t;x.setAttribute('aria-valuetext',t)},()=>{$$('[data-p]',P).forEach(b=>b.onclick=e=>{e.preventDefault();play(b.dataset.p)});$$('[type=range]',P).forEach(x=>x.onchange=()=>{if(/vine|stem/.test(x.dataset.k))play(x.dataset.k)})})}
+function speed(){const v=S.data.speed=S.data.speed||{};simple('Хөдөлгөөний хурд',SP.map(([k,l,a,b,c,q])=>{const x=v[k]??(k==='hero'?4:1),on=!!$(q);return `<label class="zg"><span>${l}</span><output>${spl(k,x)}</output><input type="range" data-k="${k}" min="${a}" max="${b}" step="${c}" value="${x}" aria-valuetext="${spl(k,x)}">${on&&k!=='hero'?`<button type="button" class="zl" data-p="${k}">Үзэх</button>`:on?'':`<small>${k==='stem'?'«Бидний тухай»':'Нүүр'} хуудсан дээр харагдана</small>`}</label>`}).join(''),'хөдөлгөөний хурд',x=>{v[x.dataset.k]=+x.value;const t=spl(x.dataset.k,+x.value);x.previousElementSibling.textContent=t;x.setAttribute('aria-valuetext',t)},()=>{$$('[data-p]',P).forEach(b=>b.onclick=e=>{e.preventDefault();play(b.dataset.p)});$$('[type=range]',P).forEach(x=>x.onchange=()=>{if(/vine|stem/.test(x.dataset.k))play(x.dataset.k)})})}
 async function price(){const l=await fetch('assets/rates.json').then(r=>r.json()).catch(()=>({})),R=S.data.rates,U=S.data.bus,pct=v=>typeof v==='number'&&v>0&&v<1;
   simple('Судалгааны үнэ',`<p class="zn">Хувийг 12% биш, 12 гэж бичнэ.</p>${Object.keys(R).map(k=>field(['r:'+k,(l[k]||k)+(pct(R[k])?', %':''),'num'],pct(R[k])?Math.round(R[k]*1e4)/100:R[k])).join('')}<details><summary>Автобусны үнэ, хоёр тал, ₮</summary>${Object.keys(U).map(k=>field(['b:'+k,k,'num'],U[k])).join('')}</details>`,'судалгааны үнэ',x=>{const [t,k]=[x.dataset.k[0],x.dataset.k.slice(2)],n=x.value===''?null:+x.value;if(t==='b')U[k]=n;else if(n!==null&&!isNaN(n))R[k]=x._p??(x._p=pct(R[k]))?n/100:n},()=>$$('[data-k^="r:"]',P).forEach(x=>{x._p=pct(R[x.dataset.k.slice(2)]);x.step='any'}))}
 function names(){const l=[],w=document.createTreeWalker($('.head .links'),4);let x;while(x=w.nextNode())if(x.data.trim()){const k=keyOf(x);if(!l.includes(k))l.push(k)}
@@ -286,7 +287,7 @@ async function hist(){
   open('Өмнөх хувилбар','<p class="zn">Ачаалж байна…</p>');const r=await call({do:'tuuh'});if(!r.ok)return open('Өмнөх хувилбар',`<p class="zn">${esc(r.msg||WHY[r.why]||WHY.net)}</p>`);
   open('Өмнөх хувилбар',`<p class="zn">Сэргээсний дараа үзээд, зөв бол «Нийтлэх» дарна.</p>${r.list.map((h,i)=>`<article><p class="zn">${esc(h.tsag)}</p><p>${esc(h.yu)}</p>${i?`<button type="button" class="zl" data-h="${esc(h.ref)}">Сэргээх</button>`:'<p class="zn">Одоогийнх</p>'}</article>`).join('')}`,()=>$$('[data-h]',P).forEach(b=>b.onclick=async()=>{b.disabled=true;const q=await call({do:'huuchin',ref:b.dataset.h});if(!q.ok)return toast(WHY.net);step('хувилбар сэргээсэн');S.data=q.data;fill();close();done('өмнөх хувилбар сэргээсэн');toast('Сэргээлээ. Хараад «Нийтлэх» дарна.')}));
 }
-async function out(){await saving;SS.set('ndyp-edit',null);SS.set('ndyp-t',null);location.href=here}
+async function out(){await saving;SS.set('ndyp-edit',null);LS.set(null);location.href='index.html'}
 
 /* ---------- Нийтлэх ---------- */
 async function publish(){
@@ -311,15 +312,15 @@ async function publish(){
 /* ---------- Нэвтрэх, эхлэх ---------- */
 const fill=()=>{for(const k of ['texts','texts_mn','imgs','speed','donate'])S.data[k]=S.data[k]||{};KEYS.forEach(k=>S.data[k]=S.data[k]||[]);S.base=S.base||copy(S.data);S.imgs=S.imgs||{};S.log=S.log||[];
   Object.entries(S.imgs).forEach(([k,v])=>{if(v.pub&&Date.now()-v.t>864e5)delete S.imgs[k]});imgsOn()};
-function login(msg){return new Promise(y=>{const d=document.createElement('dialog');d.className='zlog';d.innerHTML=`<form><h2>Сайтаа засах</h2>${msg?`<p>${esc(msg)}</p>`:''}<label><span>Нууц үг</span><input type="password" autocomplete="current-password" required></label><p class="ze" role="alert"></p><footer><button class="zy">Нэвтрэх</button><button type="button" data-x="no">Болих</button></footer></form>`;root.append(d);d.showModal();
-  d.oncancel=e=>e.preventDefault();$('[data-x=no]',d).onclick=()=>{SS.set('ndyp-edit',null);location.href=here};
-  $('form',d).onsubmit=async e=>{e.preventDefault();e.stopPropagation();const b=$('.zy',d);b.disabled=true;b.textContent='Түр хүлээнэ үү…';const r=await call({do:'login',pass:$('input',d).value});b.disabled=false;b.textContent='Нэвтрэх';if(r.ok){SS.set('ndyp-t',r.token);d.remove();y()}else{$('.ze',d).textContent=WHY[r.why]||WHY.net;$('input',d).select()}}})}
-const viaZ=location.hash==='#zasah';if(viaZ)history.replaceState(null,'',location.pathname+location.search);
+function login(msg){return new Promise(y=>{const d=document.createElement('dialog');d.className='zlog';d.innerHTML=`<form><h2>${HOME?'NDYP самбар':'Сайтаа засах'}</h2>${msg?`<p>${esc(msg)}</p>`:''}<label><span>Нууц үг</span><input type="password" autocomplete="current-password" required></label><p class="ze" role="alert"></p><footer><button class="zy">Нэвтрэх</button><button type="button" data-x="no">Болих</button></footer></form>`;root.append(d);d.showModal();
+  d.oncancel=e=>e.preventDefault();$('[data-x=no]',d).onclick=()=>{SS.set('ndyp-edit',null);location.href=HOME?'index.html':here};
+  $('form',d).onsubmit=async e=>{e.preventDefault();e.stopPropagation();const b=$('.zy',d);b.disabled=true;b.textContent='Түр хүлээнэ үү…';const r=await call({do:'login',pass:$('input',d).value});b.disabled=false;b.textContent='Нэвтрэх';if(r.ok){LS.set(r.token);d.remove();y()}else{$('.ze',d).textContent=WHY[r.why]||WHY.net;$('input',d).select()}}})}
+if(location.hash==='#zasah')history.replaceState(null,'',location.pathname+location.search);
 document.documentElement.classList.add('zs-in');
 const old=await DB.get();let first=false;
 if(DEMO)S=old&&old.demo?old:{data:copy(window.NDYP_DATA)};
 else{
-  if(!SS.get('ndyp-t')){await login();first=true}
+  if(!LS.get()){await login();first=true}
   if(old&&!old.demo&&!first)S=old;                                    // хуудас солиход серверээс асуухгүй, шууд нээнэ
   else{const r=await call({do:'get'});if(!r.ok){open('Холбогдсонгүй',`<p>${esc(r.msg||WHY[r.why]||WHY.net)}</p><footer><button type="button" class="zy" onclick="location.reload()">Дахин оролдох</button></footer>`);return}
     shine=r.shine;const keep=old&&!old.demo&&J(old.data)!==J(old.base);S=keep?old:{data:r.data,base:copy(r.data),sha:r.sha,imgs:old&&!old.demo?old.imgs:{}};if(keep)setTimeout(()=>toast('Өмнө нь нийтлээгүй үлдээсэн засвар тань байна.'),500)}
@@ -328,5 +329,6 @@ fill();document.documentElement.classList.add('zs-on');draw();save();
 (ADD[here]||[]).forEach(([q,k,g])=>{const e=$(q);if(!e)return;const b=document.createElement('button');b.type='button';b.className='zadd';b.textContent='+ '+({team:'Хүн',works:'Ажил'}[k]||FORM[k].n)+' нэмэх';b.onclick=x=>{x.stopPropagation();close();add(k,g)};const w=document.createElement('div');w.className='zs zw';w.append(b);e.before(w)});
 if(!DEMO&&!first)call({do:'get'}).then(r=>{if(r.ok){shine=r.shine;bar();if(dash)paint();if(r.sha!==S.sha&&!dirty()){S.data=r.data;S.base=copy(r.data);S.sha=r.sha;fill();if(P.hidden)draw();save()}}});
 const todo=SS.get('ndyp-do');SS.set('ndyp-do',null);
-if(todo&&DO[todo])setTimeout(DO[todo],300);else if(viaZ||SS.get('ndyp-dash'))showDash(SS.get('ndyp-dash')||'toim');
+if(todo&&DO[todo])setTimeout(DO[todo],300);else if(HOME)showDash(SS.get('ndyp-dash')||'toim');
+if(!HOME&&!SS.get('ndyp-hint')){SS.set('ndyp-hint','1');setTimeout(()=>toast('Засах зүйл дээрээ дарна уу. Буцах бол «Самбар».'),700)}
 })();

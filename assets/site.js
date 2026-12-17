@@ -1,7 +1,7 @@
 /* NDYP сайтын нийтлэг код: хэл, хүртээмж, агуулга харуулах, маягт илгээх. Засах горим нь edit.js-д. */
 (function(){
 const CFG=window.NDYP_CONFIG||{}, root=document.documentElement;
-const EDIT=(()=>{try{if(location.hash==='#zasah')sessionStorage.setItem('ndyp-edit','1');return sessionStorage.getItem('ndyp-edit')==='1'}catch(e){return location.hash==='#zasah'}})();
+const EDIT=(()=>{try{if(location.hash==='#zasah'||/\/zasah(\.html)?$/.test(location.pathname))sessionStorage.setItem('ndyp-edit','1');return sessionStorage.getItem('ndyp-edit')==='1'}catch(e){return location.hash==='#zasah'}})();
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
