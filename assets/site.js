@@ -31,7 +31,7 @@ function one(n,key,cur,put){
 function walk(el){
   if(EDIT&&(el.nodeType===1?el:el.parentElement)?.closest('.zs'))return;
   if(el.nodeType===3){if(!/^(SCRIPT|STYLE|TEXTAREA)$/.test(el.parentElement?.nodeName||''))one(el,'t',el.data,v=>{el.data=v});return}
-  if(el.nodeType!==1||/^(SCRIPT|STYLE)$/.test(el.nodeName))return;
+  if(el.nodeType!==1||/^(SCRIPT|STYLE)$/.test(el.nodeName)||/^i-(mn|en|x)$/.test(el.className))return;
   for(const a of ['alt','placeholder','aria-label','title'])if(el.hasAttribute(a))one(el,a,el.getAttribute(a),v=>el.setAttribute(a,v));
   el.childNodes.forEach(walk);
 }
@@ -74,12 +74,13 @@ const ed=o=>o&&o._k?` data-e="${o._k}:${o._i}"${o.pub==='Үгүй'?' data-off':'
 const pairs=d=>(d.articles||[]).forEach(a=>{if(a.title_en)D[norm(a.title+', NDYP')]=a.title_en+', NDYP'})||KEYS.forEach(l=>(d[l]||[]).forEach(o=>Object.keys(o).forEach(k=>{const e=o[k+'_en'];if(e&&o[k]&&!String(o[k]).includes('\n'))D[norm(String(o[k]))]=e})));
 function onData(f){subs.push(f);f(DATA);moved()}
 /* зураг солих: {хуучин зам: шинэ зам} */
-const imgs=()=>{const m=DATA.imgs||{};$$('img[src]').forEach(x=>{const k=x.dataset.o||x.getAttribute('src');if(m[k]){x.dataset.o=k;x.src=pic(m[k])}else if(x.dataset.o&&k===x.dataset.o&&pic(k)!==x.getAttribute('src'))x.src=k})};
+const imgs=()=>{const m=DATA.imgs||{};$$('img[src]').forEach(x=>{if(x.closest('#uurs'))return;const k=x.dataset.o||x.getAttribute('src');if(m[k]){x.dataset.o=k;x.src=pic(m[k])}else if(x.dataset.o&&k===x.dataset.o&&pic(k)!==x.getAttribute('src'))x.src=k})};
 /* хөдөлгөөний хурд: 1 = энгийн, 2 = хоёр дахин хурдан, 0 = хөдөлгөөнгүй */
 const sp=k=>{const v=(DATA.speed||{})[k];return v===undefined||v===''||isNaN(v)?1:+v};
 const pace=(el,k)=>el&&el.getAnimations&&el.getAnimations({subtree:true}).forEach(a=>{a.playbackRate=sp(k)});
 const moved=()=>requestAnimationFrame(()=>{[['#flow','flow'],['.fact1','blob'],['.home','leaf']].forEach(([q,k])=>$$(q).forEach(e=>pace(e,k)));if($('#vine.grew'))pace($('#vine'),'vine')});
-function put(d){DATA=d;Object.keys(M).forEach(k=>delete M[k]);Object.assign(M,d.texts_mn);pairs(d);Object.assign(D,d.texts);subs.forEach(f=>f(d));walk(document.body);imgs();moved()}
+const heroes=()=>{const m=DATA.imgs||{};$$('#uurs picture').forEach(p=>{const i=$('img',p),k=p.dataset.k||(p.dataset.k=i.dataset.src||i.getAttribute('src'));if(m[k]){p._h=p._h||p.innerHTML;const u=esc(pic(m[k]));if(p.dataset.own!==m[k]){p.dataset.own=m[k];p.innerHTML=`<img src="${u}" alt="">`}}else if(p._h){p.innerHTML=p._h.replace(/ data-(src|srcset)=/g,' $1=');delete p.dataset.own;p._h=''}})};
+function put(d){DATA=d;Object.keys(M).forEach(k=>delete M[k]);Object.assign(M,d.texts_mn);pairs(d);Object.assign(D,d.texts);subs.forEach(f=>f(d));walk(document.body);imgs();heroes();moved()}
 onData(d=>{const n=(d.episodes||[]).length;if(n)$$('[data-eps]').forEach(x=>x.textContent=n)});
 /* зөвхөн эвентийн суудлын тоог backend-ээс асууна. Хариу удсан ч хуудас гацахгүй. */
 async function refresh(){
@@ -139,7 +140,7 @@ const mins=a=>Math.max(1,Math.ceil(String(a.body||'').split(/\s+/).length/130));
 const artMeta=a=>[L(a.author,a.author_en),day(a),`<span>${mins(a)} минут уншина</span>`].filter(Boolean).join('<i aria-hidden="true"></i>');
 /* гадаад мэдээ: эх сайт руу нь гарна */
 const newsRow=a=>`<li${ed(a)}><a href="${esc(link(a.link))}" target="_blank" rel="noopener"><span class="ct">${esc(a.src)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b>${a.short?`<span class="soft">${L(a.short,a.short_en)}</span>`:''}</span><span class="soft sm out">${day(a)}</span></a></li>`;
-const artRow=a=>`<li${ed(a)}><a href="niitlel.html#${encodeURIComponent(a.id)}"><span class="ct">${esc(a.cat)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b><span class="soft">${L(a.short,a.short_en)}</span></span><span class="soft sm">${mins(a)} минут</span></a></li>`;
+const artRow=a=>`<li${ed(a)}><a href="niitlel.html#${encodeURIComponent(a.id)}"><span class="ct">${esc(a.cat)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b><span class="soft">${L(a.short,a.short_en)}</span></span><span class="soft sm">${mins(a)} минут</span>${pic(a.img)?`<img class="ath" src="${esc(pic(a.img))}" alt="" loading="lazy">`:''}</a></li>`;
 
 const title=t=>{document.title=t;$('title').childNodes.forEach(walk)};
 /* подкастын зураг: эхлээд сайтын хуулбар, байхгүй бол (шинэ дугаар) YouTube-ээс */
@@ -151,10 +152,18 @@ const th=e=>{const v=yt(e.url);return v?`<img src="assets/img/ep/${v}.webp" data
 const nb=t=>String(t||'').replace(/(\d)-р/g,'$1\u2011р');   // «4-р» мөр дамжихгүй
 const wk=(w,i)=>`<button class="wk"${ed(w)} type="button" data-i="${i}" aria-haspopup="dialog">${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="" loading="lazy">`:`<span class="tile">${w.num?`<b>${esc(w.num)}</b><span>${L(w.numl,w.numl_en)}</span>`:'<img src="assets/img/line-black.svg" alt="">'}</span>`}<span class="inf"><b>${L(nb(w.title),w.title_en)}</b><span class="soft">${L(nb(w.when),w.when_en)}</span><span class="tx">${L(w.short,w.short_en)}</span><span class="go1">Дэлгэрэнгүй</span></span></button>`;
 /* нэг ажлын дэлгэрэнгүй: нүүр болон «Бидний ажил»-д ижил цонх */
+const MK=/\*\*.+?\*\*|\[[^\]]+\]\([^)\s]+\)/,IMGL=/^!\[(.*?)\]\(([^)\s]+)\)$/;
+const fmt=s=>esc(s).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,t,u)=>link(u.replace(/&amp;/g,'&'))||/^(mailto:|#)/.test(u)?`<a href="${u}"${/^http/.test(u)?' target="_blank" rel="noopener"':''}>${t}</a>`:t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const inl=(x,y)=>MK.test(x)||MK.test(y||'')?(y?`<span class="i-mn">${fmt(x)}</span><span class="i-en">${fmt(y)}</span>`:`<span class="i-x">${fmt(x)}</span>`):L(x,y);
+const prose=(mn,en)=>{const f=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean),a=f(mn),b=f(en),same=a.length===b.length,G={'# ':['<h2>','</h2>'],'- ':['<li>','</li>'],'> ':['<p class="pull">','</p>']};let o='',ul=false;
+ a.forEach((x,i)=>{const y=same?b[i]:'',m=x.match(IMGL),g=m?0:G[x.slice(0,2)],li=g&&x[0]==='-',c=z=>g?z.replace(/^[#>-] ?/,'').trim():z;if(ul&&!li){o+='</ul>';ul=false}if(li&&!ul){o+='<ul>';ul=true}
+  if(m){const u=pic(m[2]),e=(y.match(IMGL)||[])[1];if(u)o+=`<figure><img src="${esc(u)}" alt="${esc(m[1])}" loading="lazy">${m[1]?`<figcaption>${L(m[1],e)}</figcaption>`:''}</figure>`}
+  else o+=(g?g[0]:'<p>')+inl(c(x),y?c(y):'')+(g?g[1]:'</p>')});return o+(ul?'</ul>':'')};
+const gal=v=>{const l=String(v||'').split('\n').map(pic).filter(Boolean);return l.length?`<div class="gal">${l.map(u=>`<img src="${esc(u)}" alt="" loading="lazy">`).join('')}</div>`:''};
 const det=(mn,en)=>{const a=String(mn||'').split('\n'),b=String(en||'').split('\n');let o='',ul=false;a.forEach((x,i)=>{x=x.trim();if(!x)return;const y=(b[i]||'').trim();if(x.endsWith(':')){o+=(ul?'</ul>':'')+`<p><b>${L(x.slice(0,-1),y.replace(/:$/,''))}</b></p>`;ul=false}else{o+=(ul?'':'<ul>')+`<li>${L(x,y)}</li>`;ul=true}});return o+(ul?'</ul>':'')};
 function work(w,b){
   let d=$('#wd');if(!d){document.body.insertAdjacentHTML('beforeend','<dialog class="wd" id="wd" aria-labelledby="wdT"><button type="button" class="x" aria-label="Хаах"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button><div class="in"></div></dialog>');d=$('#wd');$('.x',d).onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}}
-  $('.in',d).innerHTML=`${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="">`:''}<h2 id="wdT">${L(w.title,w.title_en)}</h2><p>${L(w.short,w.short_en)}</p><dl class="facts">${fact('Хэзээ',L(w.when,w.when_en))}${fact('Оролцогч',L(w.who,w.who_en))}${fact('Хамтрагч',L(w.partner,w.partner_en))}</dl>${w.more?`<div class="det">${det(w.more,w.more_en)}</div>`:''}${link(w.link)?`<a class="btn" href="${esc(link(w.link))}">${L(w.linkt||'Дэлгэрэнгүй унших',w.linkt?w.linkt_en:'')}</a>`:''}`;
+  $('.in',d).innerHTML=`${pic(w.img)?`<img src="${esc(pic(w.img))}" alt="">`:''}<h2 id="wdT">${L(w.title,w.title_en)}</h2><p>${L(w.short,w.short_en)}</p><dl class="facts">${fact('Хэзээ',L(w.when,w.when_en))}${fact('Оролцогч',L(w.who,w.who_en))}${fact('Хамтрагч',L(w.partner,w.partner_en))}</dl>${w.more?`<div class="det">${det(w.more,w.more_en)}</div>`:''}${gal(w.photos)}${link(w.link)?`<a class="btn" href="${esc(link(w.link))}">${L(w.linkt||'Дэлгэрэнгүй унших',w.linkt?w.linkt_en:'')}</a>`:''}`;
   if(lang==='en')walk(d);d.onclose=()=>b&&b.focus({preventScroll:true});d.showModal();$('.in',d).scrollTop=0}
 const tile=e=>{const d=dOf(e);return d?`<b>${d[2]}</b><span>${L(d[1]+'-р сар',new Date(Date.UTC(2000,d[1]-1,1)).toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'}))}</span>`:''};
 /* ---------- 5в. БАГ ---------- */
@@ -162,7 +171,7 @@ const lines=(a,b)=>{const f=s=>String(s||'').split('\n').map(x=>x.trim()).filter
 const cv=o=>(o.edu||o.exp)?`<span class="cv">${o.edu?`<span class="cvh">Боловсрол</span>${lines(o.edu,o.edu_en)}`:''}${o.exp?`<span class="cvh">Туршлага</span>${lines(o.exp,o.exp_en)}`:''}</span>`:'';
 const person=o=>{const c=cv(o),t=`<b>${L(o.name,o.name_en)}</b><span class="rl">${L(o.role,o.role_en)}</span>${o.short?`<span class="xp">${L(o.short,o.short_en)}</span>`:''}`,im=pic(o.img),b=im?`<img src="${esc(im)}" alt="" loading="lazy"${/^[\d%. ]+$/.test(o.pos||'')?` style="object-position:${o.pos}"`:''}>${t}`:`<span class="frt">${t}</span>`,k=im?'per':'mem';
   return `<li${ed(o)}>${c?`<button type="button" class="${k}" data-flip aria-expanded="false">${b}${c}</button>`:`<div class="${k}">${b}</div>`}</li>`};
-window.NDYP={EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,work,evUrl,walk,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
+window.NDYP={EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,work,evUrl,walk,prose,gal,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
 
 /* ---------- 6. АСААХ ---------- */
 document.addEventListener('DOMContentLoaded',()=>{
@@ -207,7 +216,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   addEventListener('scroll',seeT,{passive:true});seeT();
   access();wire('#nl','newsletter','Бүртгэлээ. Шинэ мэдээ гарахад имэйлээр мэдэгдэнэ.');
   $$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
-  setTimeout(()=>{obs.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['alt','placeholder','aria-label','title']});setLang(lang);imgs();moved();refresh();
+  setTimeout(()=>{obs.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['alt','placeholder','aria-label','title']});setLang(lang);imgs();heroes();moved();refresh();
     if(EDIT){const c=document.createElement('link');c.rel='stylesheet';c.href='assets/edit.css';document.head.append(c);const s=document.createElement('script');s.src='assets/edit.js';document.body.append(s)}},0);
 });
 if(Object.keys(M).length)walk(document.body);
