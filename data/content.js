@@ -1339,54 +1339,55 @@ window.NDYP_DATA={
  ],
  "news": [
   {
-   "title": "50 жилийн өмнөх санамсаргүй нээлт нь бид зөвхөн чихээрээ сонсдоггүйг харуулсан",
+   "title": "Бид чихээрээ төдийгүй нүдээрээ ч сонсдог: 50 жилийн өмнөх санамсаргүй нээлт",
    "title_en": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
    "short": "",
    "short_en": "",
    "src": "The Conversation",
    "date": "2026-12-16",
    "link": "https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818",
-   "gt": 1
+   "body": "Ярьж байгаа хүний ам ямар хөдөлж байгаа нь бидний сонсох авиаг өөрчилдөг. Үүнийг «МакГёркийн эффект» гэдэг бөгөөд 1976 оны арванхоёрдугаар сард Nature сэтгүүлд анх нийтэлжээ.\nСэтгэл судлаач Харри МакГёрк, оюутан Жон Макдональд хоёр нялх хүүхдийн хөгжлийг судалж байгаад санамсаргүй анзаарсан байна. «Га» гэж хэлж буй нүүрний дүрс дээр «ба» гэсэн дууг давхарлахад хүн «да» гэж сонсоно. Нүдээ анивал зүгээр л «ба» сонсогдоно.\nШуугиантай газар ярилцахдаа нүүр, амаа харагдуулах нь хэрэгтэйг үүгээр тайлбарлаж болно. Гэхдээ энэ бол зориуд эвлүүлсэн бичлэг дээр гардаг үзэгдэл тул өдөр тутмын сонсголыг яг таг харуулахгүй байж мэднэ гэж зохиогч, Маккуори их сургуулийн судлаач Ребекка Холт анхааруулжээ.",
+   "body_en": "The way a speaker's mouth moves changes the sound we hear. This is the McGurk effect, first published in Nature in December 1976.\nPsychologist Harry McGurk and his student John MacDonald came across it by chance while studying infant development. When the sound \"ba\" is dubbed over a face saying \"ga\", people hear \"da\". With their eyes closed they simply hear \"ba\".\nIt helps explain why keeping your face visible matters when talking in a noisy place. The author, Rebecca Holt of Macquarie University, cautions that the effect appears only with specially dubbed recordings, so it may not show exactly how we listen in everyday life."
   },
   {
-   "title": "Орон зайн тэжээл хайх тоглоомд нийгмийн байдал нь шагналын хүлээлтээр дамжуулан хандлагын зан төлөвийг удирддаг",
+   "title": "Хүмүүс яагаад нэр хүндтэй хүнийг дагадаг вэ?",
    "title_en": "Social status guides approach behaviour through reward expectations in a Spatial Foraging Game",
    "short": "",
    "short_en": "",
    "src": "Communications Psychology",
    "date": "2026-12-16",
    "link": "https://www.nature.com/articles/s44271-026-00574-w",
-   "gt": 1
+   "body": "Нэр хүндтэй хүнд ойртдог нь тухайн хүнд татагдсаных уу, эсвэл түүнээс ямар нэг хэрэгтэй зүйл олж авна гэж найдсаных уу? Судлаачид үүнийг тоглоомоор шалгажээ.\nДөрвөн судалгаанд нийт 220 хүн оролцож, бусдын хөдөлгөөнийг ажиглан шагнал хайх тоглоом тоглосон. Байр суурь нь шагналтай холбоотой үед оролцогчид өндөр байр суурьтай тоглогчийн мэдээллийг илүү хайж, түүн рүү илүү ойртож байв.\nХарин хэнийг ч дагасан шагнал нь ижил гэдгийг шууд хэлэхэд энэ хандлага суларсан. Өөрөөр хэлбэл нэр хүнд өөрөө гэхээсээ түүнээс хүлээх ашиг нь илүү нөлөөлдөг бололтой.",
+   "body_en": "When people move towards someone of high status, is it the status that attracts them, or the hope of gaining something useful? Researchers tested this with a game.\nAcross four studies, 220 people played a game in which they searched for rewards while able to seek information about others. When status was tied to reward, participants looked for more information about high-status players and moved towards them more.\nThe pull weakened once they were told the rewards would be equal. It seems that what people expect to gain matters more than status itself."
   },
   {
-   "title": "Зан үйлийн эдийн засаг нь нэрэндээ тохирсон асуултуудыг асуух ёстой",
+   "title": "Зан төлөвийн эдийн засаг нэрэндээ таарсан асуулт тавих ёстой",
    "title_en": "Behavioural economics must ask questions worthy of its name",
    "short": "",
    "short_en": "",
    "src": "Nature Human Behaviour",
    "date": "2026-12-15",
-   "link": "https://www.nature.com/articles/s41562-026-02642-x",
-   "gt": 1
+   "link": "https://www.nature.com/articles/s41562-026-02642-x"
   },
   {
-   "title": "Өвчний зан үйлээс гадна: халдвар ба хожуу үеийн тархи, сэтгэцийн эрүүл мэнд",
+   "title": "Хүнд халдварын дараа тархи, сэтгэцийн эрүүл мэндээ анхаарах хэрэгтэй юу?",
    "title_en": "Beyond sickness behaviour: infections and later brain and mental health",
    "short": "",
    "short_en": "",
    "src": "The Mental Elf",
    "date": "2026-12-15",
    "link": "https://www.nationalelfservice.net/diagnosis/risk-factors/beyond-sickness-behaviour-infections-and-later-brain-and-mental-health/",
-   "gt": 1
+   "body": "Халдварын улмаас эмнэлэгт хэвтсэн хүмүүст дараагийн хоёр жилд сэтгэцийн болон мэдрэлийн онош арай олон тавигджээ. JAMA Psychiatry сэтгүүлд гарсан судалгааг The Mental Elf ингэж тайлбарласан байна.\nСудлаачид АНУ-ын эмнэлгүүдийн цахим бүртгэлээс нэг сая гаруй хос өвчтөнийг харьцуулсан. 140 харьцуулалтын 116-д нь халдвар авсан бүлгийн эрсдэл өндөр гарсан. Бүх насанд ийм байсан ч хүүхдэд бага, ахмад настанд илүү мэдэгдэхүйц байжээ.\nИхэнх оношийн хувьд нэмэгдсэн тоо нь бага, 1000 хүнд тавхан тохиолдол хүрэхгүй. Тамхи, стресс, бага насны хүнд туршлагыг бүрэн тооцоогүй тул халдвар шууд шалтгаан болсон гэж хэлж болохгүй. Мэргэжилтнүүд шинэ шинж тэмдэг үнэлэхдээ саяхан хүнд халдвар авсан эсэхийг асуух нь зүйтэй гэж зохиогч үзсэн.",
+   "body_en": "People treated in hospital for an infection were somewhat more likely to receive a psychiatric or neurological diagnosis over the next two years. The Mental Elf explains the study, published in JAMA Psychiatry.\nResearchers compared more than a million matched pairs of patients from electronic health records in the United States. In 116 of 140 comparisons the risk was higher after infection. This held at every age, though the effect was smaller in children and larger in older adults.\nFor most diagnoses the increase was small, typically under five extra cases per 1,000 patients. Smoking, stress and childhood adversity were not fully accounted for, so the study cannot show that infection was the cause. The author suggests clinicians ask about recent infections when assessing new symptoms."
   },
   {
-   "title": "Биднийг нарциссист болгоход сошиал медиа хангалттай юу?",
+   "title": "Сошиал медиа дангаараа хүнийг нарциссист болгож чадах уу?",
    "title_en": "Is social media enough to turn us into narcissists?",
    "short": "",
    "short_en": "",
    "src": "In-Mind",
    "date": "2026-12-15",
-   "link": "https://www.in-mind.org/article/is-social-media-enough-to-turn-us-into-narcissists",
-   "gt": 1
+   "link": "https://www.in-mind.org/article/is-social-media-enough-to-turn-us-into-narcissists"
   },
   {
    "title": "Оливия Атертон: хүний зан чанар насан туршид яаж өөрчлөгддөг вэ?",
@@ -1439,14 +1440,13 @@ window.NDYP_DATA={
    "body_en": "Young children mostly believe that anyone can move up in life. From around seven to nine, they begin to notice that this is harder for poorer families.\nTara Mandalaywala of Boston University and Yuchen Tian of Tianjin Normal University reviewed research on the subject. Children aged 5 to 12 are shown families on a ladder and asked who is likely to move up or down. By eight or nine, children start giving more, such as money or a summer camp place, to people who have less chance.\nThe authors see children's belief that unfairness can be fixed as a good starting point. How children come to understand this is not yet clear."
   },
   {
-   "title": "Харилцаагаа бэхжүүлэхийн тулд бэлэг хэрхэн өгөх вэ",
+   "title": "Харилцаагаа бэхжүүлэх бэлгийг яаж өгөх вэ?",
    "title_en": "How to Give Gifts in Ways That Strengthen Your Relationships",
    "short": "",
    "short_en": "",
    "src": "APS",
    "date": "2026-12-14",
-   "link": "https://www.psychologicalscience.org/news/how-to-give-gifts-in-ways-that-strengthen-your-relationships.html",
-   "gt": 1
+   "link": "https://www.psychologicalscience.org/news/how-to-give-gifts-in-ways-that-strengthen-your-relationships.html"
   },
   {
    "title": "Эцэг эхчүүдэд хэрэгтэй зургаан санаа: 2026 оны судалгаанаас",
@@ -1458,34 +1458,33 @@ window.NDYP_DATA={
    "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
   },
   {
-   "title": "Нялх хүүхдүүд гоо зүйн сонирхлыг хэрхэн хөгжүүлдэг вэ? Тэдний тархинд юу болж байна вэ?",
+   "title": "Нялх хүүхэд юуг гоё гэж хардаг вэ? Тэр үед тархинд нь юу болдог вэ?",
    "title_en": "How Do Infants Develop Aesthetic Preferences? And What Is Happening in Their Brains as They Do?",
    "short": "",
    "short_en": "",
    "src": "APS",
    "date": "2026-12-11",
-   "link": "https://www.psychologicalscience.org/publications/observer/infants-aesthetic-preferences.html",
-   "gt": 1
+   "link": "https://www.psychologicalscience.org/publications/observer/infants-aesthetic-preferences.html"
   },
   {
-   "title": "Хөгжил цэцэглэлт гэдэг нь сурган хүмүүжүүлэгчдийн хувьд юу гэсэн үг вэ?",
+   "title": "Багш нарын хувьд «бүрэн дүүрэн амьдрах» гэж юу вэ?",
    "title_en": "What Does Flourishing Mean to Educators?",
    "short": "",
    "short_en": "",
    "src": "Greater Good, Беркли",
    "date": "2026-12-11",
-   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
-   "gt": 1
+   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators"
   },
   {
-   "title": "Сургуулийн өмнөх насны хүүхдүүд шинэ үг сурахдаа олон дуу хоолойг эрэлхийлдэг",
+   "title": "Гурав, дөрвөн настнууд шинэ үгийг олон янзын хоолойгоор сонсох дуртай",
    "title_en": "Preschoolers Seek Out Multiple Voices When Learning New Words",
    "short": "",
    "short_en": "",
    "src": "Neuroscience News",
    "date": "2026-12-11",
    "link": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
-   "gt": 1
+   "body": "Хэнээр хэлүүлэхээ өөрсдөө сонгох боломж өгөхөд гурав, дөрвөн настай хүүхдүүд нэг хүнээр тогтдоггүй, олон хүний хоолойг сонсдог ажээ.\nБуффалогийн их сургуулийн Федерика Булгарелли 80 хүүхдэд таблетаар шинэ үг заасан байна. Тал нь найман хүнээс хэнийг сонсохоо өөрөө сонгож, дунджаар зургааг нь сонсчээ. Нөгөө тал нь сонголтгүйгээр тэр дарааллаар нь сонссон.\nОлон хоолой сонссон нь үгийг шууд илүү сайн сургаагүй. Зөвхөн сонголтгүй бүлэгт, үгийн нөөц ихтэй хүүхдүүдэд л давуу тал ажиглагдсан. Үгийг хэр удаан санахыг нь шалгаагүй.",
+   "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
   },
   {
    "title": "Төгс унтах гэж хэт хичээх нь өөрөө нойргүй болгож байж магадгүй",
@@ -1532,24 +1531,24 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
-   "title": "Бие махбодь болон оюун санааны хөгшрөлт нь нөхцөл байдлаас шалтгаалан өөр өөрөөр явагддаг",
+   "title": "Бие, оюун ухаан хэрхэн хөгшрөх нь орчноос шалтгаалж өөр өөр байдаг",
    "title_en": "Body and mind aging proceeds differently depending on context",
    "short": "",
    "short_en": "",
    "src": "Nature Reviews Psychology",
    "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/s44159-026-00658-8",
-   "gt": 1
+   "link": "https://www.nature.com/articles/s44159-026-00658-8"
   },
   {
-   "title": "Таны тархи ямар дурсамжийг хадгалахаа шийдэхэд тусалдаг далд шүүлтүүртэй байдаг",
+   "title": "Тархи аль мөчийг санахаа «шүүдэг» байж магадгүй",
    "title_en": "Your brain has a hidden filter that helps decide which memories to keep",
-   "short": "Эрдэмтэд амигдала нь тархинд ямар туршлагыг хадгалах, алийг нь мартахаа шийдэхэд тусалдаг хүчирхэг ой санамжийн шүүлтүүр болдог болохыг тогтоожээ.",
-   "short_en": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget.",
+   "short": "",
+   "short_en": "",
    "src": "ScienceDaily",
    "date": "2026-12-08",
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-   "gt": 1
+   "body": "Өдөр тутмын олон мөчөөс зарим нь л санаанд үлддэг. Үүнд тархины амигдал гэдэг хэсэг оролцдог бололтой. Амигдалыг өмнө нь голдуу айдас, хүчтэй сэтгэл хөдлөлтэй холбодог байжээ.\nСедарс-Синай эмнэлгийн Жиаян Сяо, Юли Рутисхаузер нарын баг эпилепсийн эмчилгээний зорилгоор тархиндаа электрод суулгуулсан 112 хүнийг судалсан. Тэд шинэ зураг харж байх үед амигдалын зарим эс хүчтэй идэвхжвэл тэр зургаа хожим нь илүү сайн санаж байв.\nЭнэ нь холбоо болохоос шалтгааныг нотлоогүй. Зөвхөн зураг ашигласан тул дуу, үнэрийн дурсамжид ч ийм байдаг эсэх нь тодорхойгүй.",
+   "body_en": "Only some of the many moments in a day stay with us. A part of the brain called the amygdala seems to play a role in this. It was previously linked mainly to fear and strong emotion.\nA team led by Jiayang Xiao and Ueli Rutishauser of Cedars-Sinai studied 112 people with electrodes implanted as part of epilepsy care. When certain amygdala cells responded strongly to a new picture, people remembered that picture better later on.\nThis is a link, not proof of cause. Only pictures were tested, so it is not known whether the same holds for sounds or smells."
   },
   {
    "title": "Эрдэмтэд дасгал хөдөлгөөнийг илүү үр дүнтэй болгодог далд тархины хэлхээг нээжээ",
@@ -1559,7 +1558,8 @@ window.NDYP_DATA={
    "src": "ScienceDaily",
    "date": "2026-12-04",
    "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-   "gt": 1
+   "gt": 1,
+   "pub": "Үгүй"
   },
   {
    "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
