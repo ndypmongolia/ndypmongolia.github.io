@@ -31,7 +31,7 @@
 <main id="main">
 <div id="list"><section class="s hy pg"><img class="bud" src="assets/img/line-black.svg" alt=""><div class="w"><h1>Нийтлэл</h1><p class="lead">Богино, энгийн уншлага.</p></div></section>
 <section class="s"><div class="w"><div class="seg" id="cats" role="group" aria-label="Ангилал" style="margin:0"></div><ul class="arts" id="arts"></ul></div></section>
-<section class="s" id="gadaad" hidden><div class="w"><div class="row"><h2>Гадаад мэдээ</h2><p class="soft sm mt">Гарчгийг хиймэл оюунаар орчуулсан. Бүтнээр нь эх сайтаас уншина.</p></div><ul class="arts" id="news"></ul><button type="button" class="btn o" id="nmore" style="align-self:center">Цааш үзэх</button></div></section></div>
+<section class="s" id="gadaad" hidden><div class="w"><div class="row"><h2>Гадаад мэдээ</h2><p class="soft sm mt">Гарчиг дээр дарж уншина.</p></div><ul class="arts" id="news"></ul><button type="button" class="btn o" id="nmore" style="align-self:center">Цааш үзэх</button></div></section></div>
 <article id="read" hidden></article>
 </main>
 <footer class="foot dk"><div class="w">
@@ -53,8 +53,12 @@ const im=N.pic(a.img),nx=[...A.slice(i+1),...A.slice(0,i)].sort((x,y)=>(y.cat===
 $('#read').innerHTML=`<header class="s hy hb rd"${N.ed(a)}><div class="w"><a href="#" class="back">Бүх нийтлэл</a><h1 tabindex="-1" data-t="Нийтлэл">${L(a.title,a.title_en)}</h1><p class="lead">${L(a.short,a.short_en)}</p><p class="soft sm">${N.artMeta(a)}</p></div></header>
 <section class="s"><div class="w txt${im?' im':''}">${im?`<img src="${esc(im)}" alt="">`:''}<div class="prose"${N.ed(a)}>${N.prose(a.body,a.body_en)}${a.src?`<p class="src"><b>Эх сурвалж</b>${L(a.src,a.src_en)}${lk?` <a href="${esc(lk)}">${/^http/.test(lk)?'Эх сурвалжийг үзэх':'Бидэнтэй нэгдэх'}</a>`:''}</p>`:''}</div></div></section>
 ${nx.length?`<section class="s pn"><div class="w"><h2>Дараа нь унших</h2><ul class="arts">${nx.map(N.artRow).join('')}</ul></div></section>`:''}`;
-N.title(a.title+', NDYP')}else N.title(T0);
-if(top){scrollTo({top:0,behavior:'instant'});if(a)$('#read h1').focus({preventScroll:true})}};
+N.title(a.title+', NDYP')}
+else{const m=W.find(x=>N.nkey(x)===id&&(x.body||x.short));if(m){const u=N.link(m.link);$('#list').hidden=true;$('#read').hidden=false;
+$('#read').innerHTML=`<header class="s hy hb rd"${N.ed(m)}><div class="w"><a href="#gadaad" class="bk2"><b>Гадаад мэдээ</b></a><h1 tabindex="-1" data-t="Гадаад мэдээ">${L(m.title,m.title_en)}</h1><p class="soft sm">${esc(m.src)}<i aria-hidden="true"></i>${N.day(m)}</p></div></header>
+<section class="s"><div class="w txt"><div class="prose"${N.ed(m)}>${N.prose(m.body||m.short,m.body?m.body_en:m.short_en)}</div>
+<div class="go rbtn"><a class="btn o" href="${esc(u)}" target="_blank" rel="noopener">Эх хувилбар, англиар</a></div><p class="soft sm i-mn"><a href="${esc(N.mnUrl(u))}" target="_blank" rel="noopener">Бүтэн эхийг Google-ийн орчуулгаар үзэх</a></p></div></section>`;N.title(m.title+', NDYP')}else N.title(T0)}
+if(top){scrollTo({top:0,behavior:'instant'});if(!$('#read').hidden)$('#read h1').focus({preventScroll:true})}};
 $('#cats').onclick=e=>{const b=e.target.closest('button');if(b){t=b.dataset.t;list();N.$$('#cats button').find(x=>x.dataset.t===t)?.focus()}};
 addEventListener('hashchange',()=>show(true));
 document.addEventListener('click',e=>{if(e.target.closest('.back')){e.preventDefault();history.pushState(null,'',location.pathname+location.search);show(true)}});
