@@ -52,7 +52,7 @@ const draw=d=>{const {next,past}=N.split(d.events);let h='';try{h=decodeURICompo
 const one=h&&[...next,...past].find(e=>String(e.id)===h),old=past.includes(one),e=one||next[0];   // #id = зөвхөн тэр эвент
 $('#evH').hidden=!!one;$('#evB').hidden=!one;
 $('#next').innerHTML=e?N.bigEvent(e,btn(e),old).replace('<h2>',one?'<h2 role="heading" aria-level="1">':'<h2>'):'<div class="stack"><p class="lead">Дараагийн эвентийг удахгүй зарлана. Имэйлээ үлдээвэл зарлангуут мэдэгдэнэ.</p><a class="btn y" href="#nl_m">Мэдээ авах</a></div>';
-$('#burtgel').hidden=!next.length||old||!!one&&full(one);$('#more').hidden=!!one||next.length<2;$('#soon').innerHTML=next.slice(1).map(e=>card(e,1)).join('');$('#past').hidden=!!one||!past.length;$('#old').innerHTML=past.map(e=>card(e)).join('');
+$('#next').insertAdjacentHTML('beforeend',e?N.gal(e.photos):'');$('#burtgel').hidden=!next.length||old||!!one&&full(one);$('#more').hidden=!!one||next.length<2;$('#soon').innerHTML=next.slice(1).map(e=>card(e,1)).join('');$('#past').hidden=!!one||!past.length;$('#old').innerHTML=past.map(e=>card(e)).join('');
 const v=one&&!old?one.id:sel.value;sel.closest('label').hidden=!!one||next.length<2;sel.innerHTML=next.map(e=>`<option value="${esc(e.id)}" data-en="${esc(e.title_en)}"${full(e)?' disabled':''}>${esc(e.title)}</option>`).join('');if(v)sel.value=v;
 N.title(one?(N.lang==='en'&&one.title_en||one.title)+', NDYP':'Эвент, бүртгэл, NDYP')};
 N.onData(draw);let was=location.hash;addEventListener('hashchange',()=>{const a=was,b=was=location.hash;if(a===b||/^#(burtgel|past|nl_m|main)$/.test(b))return;draw(N.data);if(N.lang==='en')N.walk(document.body);scrollTo(0,0)});

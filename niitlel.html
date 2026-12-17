@@ -46,14 +46,12 @@
 <script src="assets/site.js"></script>
 <script>
 {const N=NDYP,{$,esc,L}=N;let A=[],W=[],t='',nk=5;const G='Гадаад мэдээ',T0=$('title').textContent;
-const body=(mn,en)=>{const f=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean),a=f(mn),b=f(en),same=a.length===b.length,G={'# ':['','<h2>','</h2>'],'- ':['ul','<li>','</li>'],'> ':['','<p class="pull">','</p>']};let o='',ul=false;
-a.forEach((x,i)=>{const g=G[x.slice(0,2)],y=same?b[i]:'';if(!g||!g[0]){if(ul)o+='</ul>';ul=false}if(g&&g[0]&&!ul){o+='<ul>';ul=true}const c=z=>g?z.slice(2).trim():z;o+=(g?g[1]:'<p>')+L(c(x),y?c(y):'')+(g?g[2]:'</p>')});return o+(ul?'</ul>':'')};
 const list=()=>{const C=[...new Set(A.map(a=>a.cat).filter(Boolean))];$('#cats').innerHTML=['',...C,...(W.length?[G]:[])].map(x=>`<button type="button" data-t="${esc(x)}" aria-pressed="${x===t}">${esc(x||'Бүгд')}</button>`).join('');$('#arts').innerHTML=A.filter(a=>!t||a.cat===t).map(N.artRow).join('');$('#arts').closest('.s').classList.toggle('only',t===G);$('#gadaad').hidden=!W.length||(t&&t!==G);const k=t===G?Math.max(nk,12):nk;$('#news').innerHTML=W.slice(0,k).map(N.newsRow).join('');$('#nmore').hidden=W.length<=k};
 $('#nmore').onclick=()=>{const n=$('#news').children.length;nk=n+12;list();$('#news').children[n]?.querySelector('a').focus({preventScroll:true})};
 const show=top=>{const id=decodeURIComponent(location.hash.slice(1));if(id==='gadaad'&&t!==G){t=G;list()}const i=A.findIndex(a=>a.id===id),a=A[i];$('#list').hidden=!!a;$('#read').hidden=!a;if(a){
 const im=N.pic(a.img),nx=[...A.slice(i+1),...A.slice(0,i)].sort((x,y)=>(y.cat===a.cat)-(x.cat===a.cat)).slice(0,3),lk=N.link(a.link);
 $('#read').innerHTML=`<header class="s hy hb rd"${N.ed(a)}><div class="w"><a href="#" class="back">Бүх нийтлэл</a><h1 tabindex="-1" data-t="Нийтлэл">${L(a.title,a.title_en)}</h1><p class="lead">${L(a.short,a.short_en)}</p><p class="soft sm">${N.artMeta(a)}</p></div></header>
-<section class="s"><div class="w txt${im?' im':''}">${im?`<img src="${esc(im)}" alt="">`:''}<div class="prose"${N.ed(a)}>${body(a.body,a.body_en)}${a.src?`<p class="src"><b>Эх сурвалж</b>${L(a.src,a.src_en)}${lk?` <a href="${esc(lk)}">${/^http/.test(lk)?'Эх сурвалжийг үзэх':'Бидэнтэй нэгдэх'}</a>`:''}</p>`:''}</div></div></section>
+<section class="s"><div class="w txt${im?' im':''}">${im?`<img src="${esc(im)}" alt="">`:''}<div class="prose"${N.ed(a)}>${N.prose(a.body,a.body_en)}${a.src?`<p class="src"><b>Эх сурвалж</b>${L(a.src,a.src_en)}${lk?` <a href="${esc(lk)}">${/^http/.test(lk)?'Эх сурвалжийг үзэх':'Бидэнтэй нэгдэх'}</a>`:''}</p>`:''}</div></div></section>
 ${nx.length?`<section class="s pn"><div class="w"><h2>Дараа нь унших</h2><ul class="arts">${nx.map(N.artRow).join('')}</ul></div></section>`:''}`;
 N.title(a.title+', NDYP')}else N.title(T0);
 if(top){scrollTo({top:0,behavior:'instant'});if(a)$('#read h1').focus({preventScroll:true})}};
