@@ -712,6 +712,8 @@ window.NDYP_EN={
 "Бүх нийтлэлийг унших": "Read all articles",
 "Бүх нийтлэл": "All articles",
 "Нийтлэл, NDYP": "Articles, NDYP",
+"Самбарыг нээж байна…": "Opening the dashboard…",
+"NDYP самбар": "NDYP dashboard",
 "Бүх эвент": "All events",
 "Ойролцоо үнэ": "Estimate",
 "Судалгаа, гарын авлага, уулзалтаас маань төрсөн богино уншлага. Мэргэжлийн үггүй, хэрэг болохоор нь.": "Short reads from our research, handbook and meetups. No jargon, just what is useful.",
