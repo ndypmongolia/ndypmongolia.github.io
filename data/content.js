@@ -1339,6 +1339,56 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "50 жилийн өмнөх санамсаргүй нээлт нь бид зөвхөн чихээрээ сонсдоггүйг харуулсан",
+   "title_en": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-16",
+   "link": "https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818",
+   "gt": 1
+  },
+  {
+   "title": "Орон зайн тэжээл хайх тоглоомд нийгмийн байдал нь шагналын хүлээлтээр дамжуулан хандлагын зан төлөвийг удирддаг",
+   "title_en": "Social status guides approach behaviour through reward expectations in a Spatial Foraging Game",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-16",
+   "link": "https://www.nature.com/articles/s44271-026-00574-w",
+   "gt": 1
+  },
+  {
+   "title": "Зан үйлийн эдийн засаг нь нэрэндээ тохирсон асуултуудыг асуух ёстой",
+   "title_en": "Behavioural economics must ask questions worthy of its name",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-15",
+   "link": "https://www.nature.com/articles/s41562-026-02642-x",
+   "gt": 1
+  },
+  {
+   "title": "Өвчний зан үйлээс гадна: халдвар ба хожуу үеийн тархи, сэтгэцийн эрүүл мэнд",
+   "title_en": "Beyond sickness behaviour: infections and later brain and mental health",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-15",
+   "link": "https://www.nationalelfservice.net/diagnosis/risk-factors/beyond-sickness-behaviour-infections-and-later-brain-and-mental-health/",
+   "gt": 1
+  },
+  {
+   "title": "Биднийг нарциссист болгоход сошиал медиа хангалттай юу?",
+   "title_en": "Is social media enough to turn us into narcissists?",
+   "short": "",
+   "short_en": "",
+   "src": "In-Mind",
+   "date": "2026-12-15",
+   "link": "https://www.in-mind.org/article/is-social-media-enough-to-turn-us-into-narcissists",
+   "gt": 1
+  },
+  {
    "title": "Оливия Атертон: хүний зан чанар насан туршид яаж өөрчлөгддөг вэ?",
    "title_en": "Member Spotlight: Olivia Atherton’s Exploration of Personality Across the Lifespan",
    "short": "",
@@ -1389,6 +1439,16 @@ window.NDYP_DATA={
    "body_en": "Young children mostly believe that anyone can move up in life. From around seven to nine, they begin to notice that this is harder for poorer families.\nTara Mandalaywala of Boston University and Yuchen Tian of Tianjin Normal University reviewed research on the subject. Children aged 5 to 12 are shown families on a ladder and asked who is likely to move up or down. By eight or nine, children start giving more, such as money or a summer camp place, to people who have less chance.\nThe authors see children's belief that unfairness can be fixed as a good starting point. How children come to understand this is not yet clear."
   },
   {
+   "title": "Харилцаагаа бэхжүүлэхийн тулд бэлэг хэрхэн өгөх вэ",
+   "title_en": "How to Give Gifts in Ways That Strengthen Your Relationships",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-14",
+   "link": "https://www.psychologicalscience.org/news/how-to-give-gifts-in-ways-that-strengthen-your-relationships.html",
+   "gt": 1
+  },
+  {
    "title": "Эцэг эхчүүдэд хэрэгтэй зургаан санаа: 2026 оны судалгаанаас",
    "title_en": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
    "short": "",
@@ -1396,6 +1456,36 @@ window.NDYP_DATA={
    "src": "Greater Good, Беркли",
    "date": "2026-12-14",
    "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
+  },
+  {
+   "title": "Нялх хүүхдүүд гоо зүйн сонирхлыг хэрхэн хөгжүүлдэг вэ? Тэдний тархинд юу болж байна вэ?",
+   "title_en": "How Do Infants Develop Aesthetic Preferences? And What Is Happening in Their Brains as They Do?",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-11",
+   "link": "https://www.psychologicalscience.org/publications/observer/infants-aesthetic-preferences.html",
+   "gt": 1
+  },
+  {
+   "title": "Хөгжил цэцэглэлт гэдэг нь сурган хүмүүжүүлэгчдийн хувьд юу гэсэн үг вэ?",
+   "title_en": "What Does Flourishing Mean to Educators?",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-11",
+   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
+   "gt": 1
+  },
+  {
+   "title": "Сургуулийн өмнөх насны хүүхдүүд шинэ үг сурахдаа олон дуу хоолойг эрэлхийлдэг",
+   "title_en": "Preschoolers Seek Out Multiple Voices When Learning New Words",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-11",
+   "link": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
+   "gt": 1
   },
   {
    "title": "Төгс унтах гэж хэт хичээх нь өөрөө нойргүй болгож байж магадгүй",
@@ -1429,6 +1519,47 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
    "body": "Тархийг яг адилхан цахилгаанаар цочроосон ч үр дүн нь удаа бүр өөр гардаг. Судлаачид үүний нэг шалтгааныг олсон нь цочрооход тархи ямар байдалд байсан явдал юм.\nБаг эмчилгээний зорилгоор тархиндаа электрод суулгуулсан хүмүүсийн бичлэгийг ашиглажээ. Нэг цэгийн бус, бүх тархины идэвхийг харвал цочроолтын хариуг хамаагүй сайн таамаглаж чадсан. Тохиромжтой агшныг сонгоход үр дүнгийн хэлбэлзэл 24 хүртэл хувиар багассан байна.\nИйм цочроолтыг сэтгэл гутрал, паркинсон, эпилепсийн эмчилгээнд ашигладаг. Цагийг нь тааруулж сурвал эмчилгээ илүү тогтвортой болж магадгүй, гэхдээ үүнийг эмчилгээнд хараахан шалгаагүй.",
    "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
+  },
+  {
+   "title": "2026 оны бидний дуртай номууд",
+   "title_en": "Our Favorite Books of 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-09",
+   "link": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
+   "pub": "Үгүй",
+   "gt": 1
+  },
+  {
+   "title": "Бие махбодь болон оюун санааны хөгшрөлт нь нөхцөл байдлаас шалтгаалан өөр өөрөөр явагддаг",
+   "title_en": "Body and mind aging proceeds differently depending on context",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Reviews Psychology",
+   "date": "2026-12-09",
+   "link": "https://www.nature.com/articles/s44159-026-00658-8",
+   "gt": 1
+  },
+  {
+   "title": "Таны тархи ямар дурсамжийг хадгалахаа шийдэхэд тусалдаг далд шүүлтүүртэй байдаг",
+   "title_en": "Your brain has a hidden filter that helps decide which memories to keep",
+   "short": "Эрдэмтэд амигдала нь тархинд ямар туршлагыг хадгалах, алийг нь мартахаа шийдэхэд тусалдаг хүчирхэг ой санамжийн шүүлтүүр болдог болохыг тогтоожээ.",
+   "short_en": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget.",
+   "src": "ScienceDaily",
+   "date": "2026-12-08",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+   "gt": 1
+  },
+  {
+   "title": "Эрдэмтэд дасгал хөдөлгөөнийг илүү үр дүнтэй болгодог далд тархины хэлхээг нээжээ",
+   "title_en": "Scientists discover a hidden brain circuit that makes exercise more effective",
+   "short": "Шинэ судалгаагаар тархи нь дасгал хөдөлгөөнөөр дамжуулан тэсвэр тэвчээрийг бий болгох биеийн чадварын ард нуугдсан хөдөлгүүр байж магадгүй гэж үзэж байна.",
+   "short_en": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise.",
+   "src": "ScienceDaily",
+   "date": "2026-12-04",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+   "gt": 1
   },
   {
    "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
