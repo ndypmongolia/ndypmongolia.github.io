@@ -1358,6 +1358,86 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Оюун ухаанаа тэнүүчлэх нь яагаад бүтээлч сэтгэлгээний ач тус болдог вэ?",
+   "title_en": "Why Letting Your Mind Wander Is a Boon for Creativity",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-17",
+   "link": "https://www.psychologicalscience.org/news/why-letting-your-mind-wander-is-a-boon-for-creativity.html",
+   "gt": 1
+  },
+  {
+   "title": "Энэ нь хувь хүнээс илүү ихийг шаарддаг",
+   "title_en": "It Takes More Than the Individual",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-17",
+   "link": "https://www.psychologicalscience.org/publications/observer/more-than-individual.html",
+   "gt": 1
+  },
+  {
+   "title": "2026 оны “Утга учиртай амьдралын шинжлэх ухаан”-аас гаргасан шилдэг 10 ойлголт",
+   "title_en": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-17",
+   "link": "https://greatergood.berkeley.edu/article/item/the_top_10_insights_from_the_science_of_a_meaningful_life_in_2026",
+   "gt": 1
+  },
+  {
+   "title": "Тооны тоглоомууд: яагаад ижил зүйлийг илэрхийлдэг хоёр статистик маш өөр санагдаж болох вэ",
+   "title_en": "Number games: why two statistics that mean the same thing can seem so different",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-17",
+   "link": "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597",
+   "gt": 1
+  },
+  {
+   "title": "Аюулгүй байдлын хэлбэр: ослын дараах хариу арга хэмжээ хэрхэн, яагаад, хэний төлөө ажилладаг вэ?",
+   "title_en": "The shape of safety: how, why, and for whom do post-incident responses work?",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-17",
+   "link": "https://www.nationalelfservice.net/mental-health/trauma/the-shape-of-safety-how-why-and-for-whom-do-post-incident-responses-work/",
+   "gt": 1
+  },
+  {
+   "title": "Хүүхдийн бүлгийн харилцааны чанарын тэмдэглэгээ болгон инээмсэглэлийн синхрончлол",
+   "title_en": "Smile synchrony as a marker of children’s group interaction quality",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-17",
+   "link": "https://www.nature.com/articles/s44271-026-00557-x",
+   "gt": 1
+  },
+  {
+   "title": "Мэргэшсэн сэтгэл судлаачид сэтгэцийн эрүүл мэндийн тусламж үйлчилгээнд технологийг ашигладаг ч хиймэл оюун ухааны чатботуудаас болгоомжилдог хэвээр байна",
+   "title_en": "Licensed psychologists embrace technology in mental health care, remain wary of AI chatbots",
+   "short": "",
+   "short_en": "",
+   "src": "APA",
+   "date": "2026-12-16",
+   "link": "https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots",
+   "gt": 1
+  },
+  {
+   "title": "Баярын дурсамжууд цаг хугацааны явцад хэрхэн өөрчлөгддөг вэ",
+   "title_en": "How Holiday Memories Evolve Over Time",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-16",
+   "link": "https://greatergood.berkeley.edu/article/item/how_holiday_memories_evolve_over_time",
+   "gt": 1
+  },
+  {
    "title": "Бид чихээрээ төдийгүй нүдээрээ ч сонсдог: 50 жилийн өмнөх санамсаргүй нээлт",
    "title_en": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
    "short": "",
@@ -1506,6 +1586,26 @@ window.NDYP_DATA={
    "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
   },
   {
+   "title": "Суданы хүчирхийлэлгүй үйл ажиллагаанд идэвхтнүүдийг сургасан нь төрийн хүчирхийллийг бууруулсан",
+   "title_en": "Training activists in nonviolent action reduced state violence in Sudan",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-10",
+   "link": "https://www.nature.com/articles/s41562-026-02633-y",
+   "gt": 1
+  },
+  {
+   "title": "Нялх хүүхдийн 1 сартайд үүсэх сэтгэлийн хямрал нь тархины сэтгэл хөдлөлийн хэлхээтэй холбоотой",
+   "title_en": "Infant Distress at 1 Month Linked to Emotion Brain Circuits",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-10",
+   "link": "https://neurosciencenews.com/infant-distress-emotion-brain-32478/",
+   "gt": 1
+  },
+  {
    "title": "Төгс унтах гэж хэт хичээх нь өөрөө нойргүй болгож байж магадгүй",
    "title_en": "Our obsession with perfect sleep may be what’s keeping us awake",
    "short": "",
@@ -1579,6 +1679,26 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
    "gt": 1,
    "pub": "Үгүй"
+  },
+  {
+   "title": "Ердөө 20 минутын дасгал хөдөлгөөн нь ой санамжтай холбоотой тархины долгионы огцом өсөлтийг өдөөдөг",
+   "title_en": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+   "short": "20 минутын ганцхан дасгал нь суралцах болон ой санамжид оролцдог тархины сүлжээний идэвхжилийг нэмэгдүүлдэг.",
+   "short_en": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory.",
+   "src": "ScienceDaily",
+   "date": "2026-12-03",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+   "gt": 1
+  },
+  {
+   "title": "Йелийн эрдэмтэд оюун ухаанаараа видео тоглоом тоглох боломжийг олгодог тархи-компьютерийн интерфэйсийг бүтээжээ",
+   "title_en": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+   "short": "Йелийн их сургуулийн судлаачид хүмүүст нэг цагаас бага хугацаанд видео тоглоомоо оюун ухаанаараа удирдах боломжийг олгодог технологийг боловсруулжээ.",
+   "short_en": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training.",
+   "src": "ScienceDaily",
+   "date": "2026-12-02",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "gt": 1
   },
   {
    "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
