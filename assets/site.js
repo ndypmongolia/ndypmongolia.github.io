@@ -139,7 +139,11 @@ const day=a=>{const d=dOf(a);return d?L(`${d[0]} оны ${d[1]}-р сарын ${
 const mins=a=>Math.max(1,Math.ceil(String(a.body||'').split(/\s+/).length/130));
 const artMeta=a=>[L(a.author,a.author_en),day(a),`<span>${mins(a)} минут уншина</span>`].filter(Boolean).join('<i aria-hidden="true"></i>');
 /* гадаад мэдээ: эх сайт руу нь гарна */
-const newsRow=a=>`<li${ed(a)}><a href="${esc(link(a.link))}" target="_blank" rel="noopener"><span class="ct">${esc(a.src)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b>${a.short?`<span class="soft">${L(a.short,a.short_en)}</span>`:''}</span><span class="soft sm out">${day(a)}</span></a></li>`;
+/* гадаад мэдээ: товч агуулгатай бол манай сайтад, үгүй бол эх нийтлэлийг нь Google орчуулгаар шууд нээнэ */
+const nkey=a=>'m-'+(String(a.link||'').replace(/[?#].*$/,'').replace(/\/+$/,'').split('/').pop().replace(/\.\w+$/,'').replace(/[^\w-]/g,'')||'0');
+const mnUrl=u=>'https://translate.google.com/translate?sl=en&tl=mn&hl=mn&u='+encodeURIComponent(u);
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[data-o]');if(a&&lang==='en')a.href=a.dataset.o},true);
+const newsRow=a=>{const u=link(a.link),own=a.body||a.short;return `<li${ed(a)}><a ${own?`href="niitlel.html#${nkey(a)}"`:`href="${esc(mnUrl(u))}" data-o="${esc(u)}" target="_blank" rel="noopener"`}><span class="ct">${esc(a.src)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b>${a.short?`<span class="soft">${L(a.short,a.short_en)}</span>`:own?'':'<span class="soft i-mn">Google-ийн орчуулгаар нээгдэнэ</span>'}</span><span class="soft sm${own?'':' out'}">${day(a)}</span></a></li>`};
 const artRow=a=>`<li${ed(a)}><a href="niitlel.html#${encodeURIComponent(a.id)}"><span class="ct">${esc(a.cat)}</span><span class="tt"><b>${L(a.title,a.title_en)}</b><span class="soft">${L(a.short,a.short_en)}</span></span><span class="soft sm">${mins(a)} минут</span>${pic(a.img)?`<img class="ath" src="${esc(pic(a.img))}" alt="" loading="lazy">`:''}</a></li>`;
 
 const title=t=>{document.title=t;$('title').childNodes.forEach(walk)};
@@ -171,7 +175,7 @@ const lines=(a,b)=>{const f=s=>String(s||'').split('\n').map(x=>x.trim()).filter
 const cv=o=>(o.edu||o.exp)?`<span class="cv">${o.edu?`<span class="cvh">Боловсрол</span>${lines(o.edu,o.edu_en)}`:''}${o.exp?`<span class="cvh">Туршлага</span>${lines(o.exp,o.exp_en)}`:''}</span>`:'';
 const person=o=>{const c=cv(o),t=`<b>${L(o.name,o.name_en)}</b><span class="rl">${L(o.role,o.role_en)}</span>${o.short?`<span class="xp">${L(o.short,o.short_en)}</span>`:''}`,im=pic(o.img),b=im?`<img src="${esc(im)}" alt="" loading="lazy"${/^[\d%. ]+$/.test(o.pos||'')?` style="object-position:${o.pos}"`:''}>${t}`:`<span class="frt">${t}</span>`,k=im?'per':'mem';
   return `<li${ed(o)}>${c?`<button type="button" class="${k}" data-flip aria-expanded="false">${b}${c}</button>`:`<div class="${k}">${b}</div>`}</li>`};
-window.NDYP={EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,work,evUrl,walk,prose,gal,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
+window.NDYP={nkey,mnUrl,day,EDIT,IM,M,D,KEYS,put,ed,person,sp,pace,orig,norm,get data(){return DATA},newsRow,th,wk,work,evUrl,walk,prose,gal,tile,ep,title,arts,artMeta,artRow,CFG,$,$$,esc,L,link,pic,onData,send,check,say,wire,WHY,split,when,poster,bigEvent,seat,fact,get lang(){return lang}};
 
 /* ---------- 6. АСААХ ---------- */
 document.addEventListener('DOMContentLoaded',()=>{
