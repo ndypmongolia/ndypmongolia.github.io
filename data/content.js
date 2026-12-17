@@ -1339,7 +1339,7 @@ window.NDYP_DATA={
  ],
  "news": [
   {
-   "title": "Гишүүний онцлох үйл явдал: Оливия Атертоны амьдралын туршид хувь хүний ​​​​шинж чанарыг судлах нь",
+   "title": "Оливия Атертон: хүний зан чанар насан туршид яаж өөрчлөгддөг вэ?",
    "title_en": "Member Spotlight: Olivia Atherton’s Exploration of Personality Across the Lifespan",
    "short": "",
    "short_en": "",
@@ -1348,16 +1348,18 @@ window.NDYP_DATA={
    "link": "https://www.psychologicalscience.org/publications/observer/member-spotlight-olivia-atherton.html"
   },
   {
-   "title": "Хүүхэд насандаа илүү хурдан хөгждөг хүмүүс дунд насандаа илүү хурдан хөгширдөг",
+   "title": "Багадаа бие нь хурдан өссөн хүмүүс дунд насандаа арай хурдан хөгширч магадгүй",
    "title_en": "People Who Develop Faster During Childhood May Age Faster in Midlife",
    "short": "",
    "short_en": "",
    "src": "APS",
    "date": "2026-12-15",
-   "link": "https://www.psychologicalscience.org/news/2026-dec-develop-faster-midlife.html"
+   "link": "https://www.psychologicalscience.org/news/2026-dec-develop-faster-midlife.html",
+   "body": "Хүүхдийн бие хэр хурдан өсөж хөгжсөн нь дунд насанд хэр хурдан хөгшрөхтэй нь бага зэрэг холбоотой байж болохыг судлаачид олжээ. Харин гурван настайдаа нийгэмшил сайтай, өөрөө хувцаслаж, бусадтай тоглож чаддаг байсан хүүхдүүд эсрэгээрээ удаан хөгширсөн байна.\nДьюк их сургуулийн Жэй Кэти Се тэргүүтэй баг 1972–1973 онд Шинэ Зеландын Данидин хотод төрсөн 1037 хүний мэдээллийг ашигласан. Тэдний 26–45 насны эрүүл мэндийн 19 үзүүлэлтийг бага насных нь өсөлттэй харьцуулжээ. АНУ-ын 1537 эмэгтэйн мэдээлэлд ч төстэй дүр зураг гарсан.\nЭнэ нь олон хүний дунджаас харагдсан сул холбоо. Тиймээс таны хүүхэд яаж хөгшрөхийг хэлж чадахгүй гэж судлаачид анхааруулсан. Шалтгаан нь ч хараахан тодорхой биш.",
+   "body_en": "How quickly a child's body develops may be modestly linked to how fast they age in midlife. Children who were more socially mature at three, for example dressing themselves and playing with others, tended to age more slowly.\nA team led by J. Kathy Xie of Duke University used data on 1,037 people born in Dunedin, New Zealand, in 1972–1973, comparing early growth with 19 health indicators measured between ages 26 and 45. Data on 1,537 women in the United States pointed the same way.\nThe link is weak and appears across groups, so it cannot predict what will happen to any one child. The reasons are not yet clear."
   },
   {
-   "title": "Хорт хавдар надад судалгааны талаар юу зааж өгсөн бэ",
+   "title": "Хорт хавдар надад судалгааны тухай юу заасан бэ",
    "title_en": "What cancer taught me about research",
    "short": "",
    "short_en": "",
@@ -1382,10 +1384,12 @@ window.NDYP_DATA={
    "short_en": "",
    "src": "APS",
    "date": "2026-12-15",
-   "link": "https://www.psychologicalscience.org/news/2026-dec-moving-on-up.html"
+   "link": "https://www.psychologicalscience.org/news/2026-dec-moving-on-up.html",
+   "body": "Таван настай хүүхдүүд ихэнхдээ хүн бүр амьдралаа дээшлүүлж чадна гэж боддог. Харин 7–9 наснаасаа ядуу гэр бүлд энэ нь илүү хэцүү гэдгийг анзаарч эхэлдэг ажээ.\nБостоны их сургуулийн Тара Мандалайвала, Тяньжиний багшийн их сургуулийн Юйчэнь Тянь нар энэ сэдвийн судалгаануудыг нэгтгэн тоймложээ. 5–12 насны хүүхдүүдэд янз бүрийн амьжиргаатай гэр бүлүүдийг шатан дээр байрлуулж үзүүлээд, хэн нь дээшлэх, хэн нь доошлох вэ гэж асуудаг байна. 8–9 настнууд мөнгө, зуслангийн эрх зэргийг хэцүү байдалд байгаа хүмүүст илүү өгдөг болдог.\nШударга бус байдлыг засаж болно гэсэн хүүхдийн итгэл нь сайн эхлэл гэж зохиогчид үзсэн. Гэхдээ хүүхэд үүнийг яаж ойлгож авдаг нь одоогоор тодорхойгүй.",
+   "body_en": "Young children mostly believe that anyone can move up in life. From around seven to nine, they begin to notice that this is harder for poorer families.\nTara Mandalaywala of Boston University and Yuchen Tian of Tianjin Normal University reviewed research on the subject. Children aged 5 to 12 are shown families on a ladder and asked who is likely to move up or down. By eight or nine, children start giving more, such as money or a summer camp place, to people who have less chance.\nThe authors see children's belief that unfairness can be fixed as a good starting point. How children come to understand this is not yet clear."
   },
   {
-   "title": "2026 оны “Утга учиртай амьдралын шинжлэх ухаан”-аас эцэг эх, гэр бүлд зориулсан шилдэг зургаан ойлголт",
+   "title": "Эцэг эхчүүдэд хэрэгтэй зургаан санаа: 2026 оны судалгаанаас",
    "title_en": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
    "short": "",
    "short_en": "",
@@ -1394,31 +1398,37 @@ window.NDYP_DATA={
    "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
   },
   {
-   "title": "Төгс унтах гэсэн бидний хэт их хүсэл тэмүүлэл биднийг сэрүүн байлгаж байж магадгүй юм",
+   "title": "Төгс унтах гэж хэт хичээх нь өөрөө нойргүй болгож байж магадгүй",
    "title_en": "Our obsession with perfect sleep may be what’s keeping us awake",
-   "short": "3000 жилийн нойрны түүхийн сонирхолтой судалгаагаар хүмүүс хэрхэн унтах ёстой гэсэн бидний таамаглалыг үгүйсгэдэг хачин жигтэй эмчилгээ, аюултай эмчилгээ, гайхалтай домог домог илчлэгдсэн.",
-   "short_en": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep.",
+   "short": "",
+   "short_en": "",
    "src": "ScienceDaily",
    "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+   "body": "Хүмүүс 3000 жилийн турш нойрондоо санаа зовж ирсэн бөгөөд «төгс нойр» гэж хэзээ ч байгаагүй. Кембрижийн их сургуулийн судлаачдын оролцсон нойрны түүхийн зургаан боть ном ингэж өгүүлжээ.\n56 зохиогч эртний бичвэрүүдээс хүн төрөлхтөн яаж унтаж ирснийг судалсан байна. Нойрсуулах гэж үнэртэй алчуур толгойдоо ороохоос эхлээд опиум зэрэг аюултай зүйл хүртэл хэрэглэдэг байжээ. Бага унтдаг хүнийг ухаантай, хөдөлмөрч гэж магтах нь ч олон нийгэмд байсан.\nТайвшрах, хөдөлгөөн хийх, зөв хооллох гэсэн эртний зөвлөгөө өнөөдөр ч хэвээр. Санаа зовох нь хүнийг унтуулдаггүй гэдэг нь гол санаа юм. Энэ бол түүхийн тойм болохоос шинэ туршилт биш.",
+   "body_en": "People have worried about sleep for 3,000 years, and \"perfect sleep\" has never existed. That is the message of a six-volume history of sleep co-edited by a Cambridge researcher.\nIts 56 contributors looked at how people slept in the past. Remedies ranged from scented head cloths to dangerous ones such as opium. Many societies also praised those who slept little as clever or hard-working.\nOld advice to relax, move and eat well still holds. The main point is that worry keeps us awake. This is a historical overview, not a new experiment."
   },
   {
-   "title": "Эрдэмтэд бага насны хүүхдийн түгээмэл хэрэглэдэг хоол хүнсийг сэтгэлийн түгшүүр, түрэмгийлэл, хэт идэвхжилтэй холбодог",
+   "title": "Хэт боловсруулсан хүнс их иддэг гурван настнууд тав хүрэхдээ илүү түгшүүртэй, хөдөлгөөнтэй байх нь бий",
    "title_en": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-   "short": "Гурван настайдаа хэт боловсруулсан хоол хүнс их хэрэглэдэг хүүхдүүд таван нас хүрэхдээ сэтгэл түгшилт, түрэмгийлэл, хэт идэвхжил болон бусад зан үйлийн бэрхшээлтэй тулгарах магадлал өндөр байдаг.",
-   "short_en": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five.",
+   "short": "",
+   "short_en": "",
    "src": "ScienceDaily",
    "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm"
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+   "body": "Гурван настайдаа чихэрлэг ундаа, савласан зууш, бэлэн хоол зэрэг хэт боловсруулсан хүнс илүү иддэг хүүхдүүд таван настайдаа түгшүүр, айдас, түрэмгийлэл, хэт хөдөлгөөний оноо арай өндөр гарчээ.\nТоронтогийн их сургуулийн баг Канадын 2000 гаруй хүүхдийн гурван настай үеийн хооллолтыг судалж, тав хүрэхэд нь зан үйл, сэтгэл хөдлөлийг нь түгээмэл ашигладаг асуулгаар үнэлсэн байна. Ийм хүнс тэдний өдрийн илчлэгийн бараг талыг эзэлж байжээ.\nЯлгаа нь бага, бас хүнс шууд шалтгаан болсныг нотолсон судалгаа биш. Судлаачид боломжтой үедээ бага боловсруулсан хүнсийг аажмаар нэмэхийг зөвлөсөн.",
+   "body_en": "Children who ate more ultra-processed food at three, such as sweet drinks, packaged snacks and ready meals, had slightly higher scores for anxiety, fearfulness, aggression and hyperactivity at five.\nA University of Toronto team looked at the diets of more than 2,000 Canadian three-year-olds, then assessed behaviour and emotions at five with a widely used checklist. Such food made up nearly half of their daily calories.\nThe differences were small, and the study does not prove that the food was the cause. The researchers suggest gradually adding less processed food where possible."
   },
   {
-   "title": "Тархины өдөөлтийг сайжруулах нууц нь цаг хугацаандаа байж болох юм",
+   "title": "Тархины цочроолтын үр дүн яг хэзээ хийхээс шалтгаалдаг бололтой",
    "title_en": "The secret to better brain stimulation may be all in the timing",
-   "short": "Судлаачид тархины тасралтгүй үйл ажиллагаа нь цахилгаан өдөөлтөд хэрхэн хариу үйлдэл үзүүлэхийг харуулсан чухал шинж тэмдгүүдийг агуулдаг болохыг олж мэджээ.",
-   "short_en": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.",
+   "short": "",
+   "short_en": "",
    "src": "ScienceDaily",
    "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm"
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+   "body": "Тархийг яг адилхан цахилгаанаар цочроосон ч үр дүн нь удаа бүр өөр гардаг. Судлаачид үүний нэг шалтгааныг олсон нь цочрооход тархи ямар байдалд байсан явдал юм.\nБаг эмчилгээний зорилгоор тархиндаа электрод суулгуулсан хүмүүсийн бичлэгийг ашиглажээ. Нэг цэгийн бус, бүх тархины идэвхийг харвал цочроолтын хариуг хамаагүй сайн таамаглаж чадсан. Тохиромжтой агшныг сонгоход үр дүнгийн хэлбэлзэл 24 хүртэл хувиар багассан байна.\nИйм цочроолтыг сэтгэл гутрал, паркинсон, эпилепсийн эмчилгээнд ашигладаг. Цагийг нь тааруулж сурвал эмчилгээ илүү тогтвортой болж магадгүй, гэхдээ үүнийг эмчилгээнд хараахан шалгаагүй.",
+   "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
   },
   {
    "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
@@ -1427,7 +1437,9 @@ window.NDYP_DATA={
    "short_en": "",
    "src": "APS",
    "date": "2026-11-17",
-   "link": "https://www.psychologicalscience.org/news/2026-nov-artists-memorable.html"
+   "link": "https://www.psychologicalscience.org/news/2026-nov-artists-memorable.html",
+   "body": "Зураачид ямар бүтээл хүмүүсийн санаанд үлдэхийг нэлээд сайн мэдэрдэг ажээ. Санаанд үлдээх гэж зурсан бүтээлийг үзэгчид үнэхээр илүү санаж байв.\nЧикагогийн их сургуулийн Вилма Бэйнбриж тэргүүтэй баг уралдаан зарлаж, зураачдаас нэг бол мартагдашгүй, нэг бол амархан мартагдах зураг хүсчээ. 86 бүтээл ирснээс хамгийн санагдсан 20, хамгийн мартагдсан 20-ыг сарын турш үзэсгэлэнд тавьж, үзэгчдийн ой санамжийг шалгасан байна. Давталт, тэгш хэм багатай энгийн зургууд илүү санагджээ.\nАль зураг санагдахыг хиймэл оюун зураачдаас ч сайн таамагласан. Харин үзэгчид зургийг хараад хэдхэн минутын дараа шалгуулсан тул удаан хугацаанд ч ийм байх эсэх нь тодорхойгүй.",
+   "body_en": "Artists have a good sense of which works people will remember. Pieces made to be memorable really did stick with viewers more often.\nA University of Chicago team led by Wilma Bainbridge ran a contest asking artists for works that were either memorable or forgettable. From 86 entries, the 20 most and 20 least remembered went on show for a month, where visitors' memory was tested. Simpler works, with less repetition and symmetry, were remembered better.\nAn AI model predicted this even better than the artists did. Memory was tested only minutes later, so it is not known whether the effect lasts."
   },
   {
    "title": "Ажилдаа хиймэл оюун нэвтрүүлэх байгууллагуудад APA зөвлөмж гаргалаа",
@@ -1529,7 +1541,7 @@ window.NDYP_DATA={
    "link": "https://www.apa.org/news/press/releases/2026/10/candice-hargons-2028-president"
   },
   {
-   "title": "APA-ийн гүйцэтгэх захирал, доктор Артур С. Эванс бага арван гаруй жилийн өсөлт, өөрчлөлтийн дараа 2028 оны 1-р сард тэтгэвэрт гарна",
+   "title": "APA-ийн гүйцэтгэх захирал Артур Эванс 2028 онд тэтгэвэртээ гарна",
    "title_en": "APA CEO Arthur C. Evans Jr., PhD, to retire in January 2028 after more than a decade of growth and transformation",
    "short": "",
    "short_en": "",
@@ -1553,7 +1565,8 @@ window.NDYP_DATA={
    "short_en": "This concept aims to continue the Data Resource and Administrative Coordination Center (DRACC) of the Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium to support ongoing needs for data…",
    "src": "NIMH",
    "date": "2026-09-15",
-   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/scalable-and-systematic-neurobiology-of-psychiatric-and-neurodevelopmental-disorder-risk-genes-sspsygene-consortium-data-resource-and-administrative"
+   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/scalable-and-systematic-neurobiology-of-psychiatric-and-neurodevelopmental-disorder-risk-genes-sspsygene-consortium-data-resource-and-administrative",
+   "pub": "Үгүй"
   },
   {
    "title": "Хурдан үйлчилгээтэй сэтгэцэд нөлөөлөх эмийн бодит үр нөлөөний нотолгоог сайжруулах нь",
@@ -1562,10 +1575,11 @@ window.NDYP_DATA={
    "short_en": "The overarching goal of this concept is to encourage research that aims to better understand the real-world effectiveness of rapid-acting psychotropic interventional drugs (RAPIDs) in heterogenous patient populations and generate the actionable evidence…",
    "src": "NIMH",
    "date": "2026-09-15",
-   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interventional-drugs"
+   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interventional-drugs",
+   "pub": "Үгүй"
   },
   {
-   "title": "APA нь Зан үйлийн шинжлэх ухаан ба хиймэл оюун ухааны төвийн гүйцэтгэх захирлаар Мюриел Клаусон Клоссыг томиллоо",
+   "title": "APA зан үйл ба хиймэл оюуны шинэ төвийнхөө захирлыг томиллоо",
    "title_en": "APA names Muriel Clauson Closs executive director of new Center for Behavioral Science and AI",
    "short": "",
    "short_en": "",
