@@ -198,10 +198,10 @@ window.NDYP_DATA={
  },
  "imgs": {},
  "texts": {
-  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "A space for young people who want to develop together, nurturing young psychologists with science, ethics, and purpose."
+  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "A space for young people who want to develop together and nurture young psychologists with science, ethics, and purpose."
  },
  "texts_mn": {
-  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "Залуу сэтгэл судлаачдыг шинжлэх ухаан, ёс зүй, зорилго эрмэлзлээр төлөвшүүлж, хамтдаа хөгжих хүсэлтэй залуучуудын орон зай."
+  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "Залуу сэтгэл судлаачдыг шинжлэх ухаан, ёс зүй, зорилго эрмэлзлээр төлөвшүүл, хамтдаа хөгжих хүсэлтэй залуучуудын орон зай."
  },
  "events": [
   {
