@@ -198,7 +198,9 @@ window.NDYP_DATA={
  },
  "imgs": {},
  "texts": {},
- "texts_mn": {},
+ "texts_mn": {
+  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "Nurturing young psychologists with science, ethics, and purpose. Advancing psychology as a discipline in Mongolia."
+ },
  "events": [
   {
    "id": "seed-neelt",
@@ -453,6 +455,34 @@ window.NDYP_DATA={
   }
  ],
  "articles": [
+  {
+   "id": "no1jjoain",
+   "cat": "Мэргэжил",
+   "title": "Шинэ нийтлэл",
+   "date": "2026-12-17",
+   "author": "NDYP баг",
+   "author_en": "NDYP team",
+   "short": "",
+   "body": "",
+   "src": "",
+   "link": "",
+   "img": "",
+   "title_en": "New article"
+  },
+  {
+   "id": "n2y0yu48r",
+   "cat": "Мэргэжил",
+   "title": "Шинэ нийтлэл",
+   "date": "2026-12-16",
+   "author": "NDYP баг",
+   "author_en": "NDYP team",
+   "short": "",
+   "body": "",
+   "src": "",
+   "link": "",
+   "img": "",
+   "title_en": "New article"
+  },
   {
    "id": "tursilt",
    "cat": "Хөдөлмөрлөх эрх",
