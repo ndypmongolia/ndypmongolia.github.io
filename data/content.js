@@ -197,9 +197,11 @@ window.NDYP_DATA={
   "qpayImage": ""
  },
  "imgs": {},
- "texts": {},
+ "texts": {
+  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "A space for young people who want to develop together, nurturing young psychologists with science, ethics, and purpose."
+ },
  "texts_mn": {
-  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "Nurturing young psychologists with science, ethics, and purpose. Advancing psychology as a discipline in Mongolia."
+  "Хамт суралцаж, судалж, мэдлэгээ түгээдэг залуусын ТББ.": "Залуу сэтгэл судлаачдыг шинжлэх ухаан, ёс зүй, зорилго эрмэлзлээр төлөвшүүлж, хамтдаа хөгжих хүсэлтэй залуучуудын орон зай."
  },
  "events": [
   {
