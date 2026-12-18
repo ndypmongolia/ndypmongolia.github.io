@@ -1358,6 +1358,46 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Хувь хүнд зориулсан итгүүлэхэд үүсгэгч хиймэл оюун ухааны үүргийн талаар заах нь",
+   "title_en": "Teaching About the Role of Generative AI in Personalized Persuasion",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-18",
+   "link": "https://www.psychologicalscience.org/publications/observer/teaching-current-directions-personalized-persuasion.html",
+   "gt": 1
+  },
+  {
+   "title": "Виртуал бодит байдлын био санал хүсэлтээр дамжуулан зүрхний цохилтын хэлбэлзлийн зохицуулалтыг өндөр сэрэлтэй орчинд шилжүүлэх.",
+   "title_en": "Acquiring transfer of heart rate variability regulation to high-arousal contexts via virtual reality biofeedback",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-18",
+   "link": "https://www.nature.com/articles/s44271-026-00568-8",
+   "gt": 1
+  },
+  {
+   "title": "Нохойн ДНХ нь хүмүүстэй хуваалцдаг зан чанарын генийг илчилдэг",
+   "title_en": "Dog DNA Reveals Personality Genes Shared With Humans",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-18",
+   "link": "https://neurosciencenews.com/dog-genetics-personality-psychology-32502/",
+   "gt": 1
+  },
+  {
+   "title": "Утга учиртай амьдралтай байх гэдэг нь юу гэсэн үг вэ?",
+   "title_en": "What Does It Mean to Have a Meaningful Life?",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-17",
+   "link": "https://www.psychologicalscience.org/publications/observer/meaningful-life.html",
+   "gt": 1
+  },
+  {
    "title": "Оюун ухаанаа тэнүүчлэх нь яагаад бүтээлч сэтгэлгээний ач тус болдог вэ?",
    "title_en": "Why Letting Your Mind Wander Is a Boon for Creativity",
    "short": "",
@@ -1415,6 +1455,16 @@ window.NDYP_DATA={
    "src": "Communications Psychology",
    "date": "2026-12-17",
    "link": "https://www.nature.com/articles/s44271-026-00557-x",
+   "gt": 1
+  },
+  {
+   "title": "Хамгийн сайныг нь сүүлд нь хадгалах хэрэгтэй юу? Сэтгэл судлалын дагуу үргэлж тийм биш",
+   "title_en": "Should you save the best for last? Not always, according to psychology",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-16",
+   "link": "https://theconversation.com/should-you-save-the-best-for-last-not-always-according-to-psychology-297944",
    "gt": 1
   },
   {
@@ -1539,6 +1589,17 @@ window.NDYP_DATA={
    "body_en": "Young children mostly believe that anyone can move up in life. From around seven to nine, they begin to notice that this is harder for poorer families.\nTara Mandalaywala of Boston University and Yuchen Tian of Tianjin Normal University reviewed research on the subject. Children aged 5 to 12 are shown families on a ladder and asked who is likely to move up or down. By eight or nine, children start giving more, such as money or a summer camp place, to people who have less chance.\nThe authors see children's belief that unfairness can be fixed as a good starting point. How children come to understand this is not yet clear."
   },
   {
+   "title": "Амиа хорлохоос ангижрахад юу тусалдаг талаар залуу хүмүүсийг сонсох",
+   "title_en": "Listening to young people about what helps recovery from suicidality",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-14",
+   "link": "https://www.nationalelfservice.net/mental-health/suicide/listening-to-young-people-about-what-helps-recovery-from-suicidality/",
+   "pub": "Үгүй",
+   "gt": 1
+  },
+  {
    "title": "Харилцаагаа бэхжүүлэх бэлгийг яаж өгөх вэ?",
    "title_en": "How to Give Gifts in Ways That Strengthen Your Relationships",
    "short": "",
@@ -1659,6 +1720,16 @@ window.NDYP_DATA={
    "link": "https://www.nature.com/articles/s44159-026-00658-8"
   },
   {
+   "title": "Нийгэм хямралд орсон үед сургуульд хэрхэн итгэл найдвар төрүүлэх вэ",
+   "title_en": "How to Cultivate Hope in Schools When Society Is in Crisis",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-08",
+   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
+   "gt": 1
+  },
+  {
    "title": "Тархи аль мөчийг санахаа «шүүдэг» байж магадгүй",
    "title_en": "Your brain has a hidden filter that helps decide which memories to keep",
    "short": "",
@@ -1668,6 +1739,16 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
    "body": "Өдөр тутмын олон мөчөөс зарим нь л санаанд үлддэг. Үүнд тархины амигдал гэдэг хэсэг оролцдог бололтой. Амигдалыг өмнө нь голдуу айдас, хүчтэй сэтгэл хөдлөлтэй холбодог байжээ.\nСедарс-Синай эмнэлгийн Жиаян Сяо, Юли Рутисхаузер нарын баг эпилепсийн эмчилгээний зорилгоор тархиндаа электрод суулгуулсан 112 хүнийг судалсан. Тэд шинэ зураг харж байх үед амигдалын зарим эс хүчтэй идэвхжвэл тэр зургаа хожим нь илүү сайн санаж байв.\nЭнэ нь холбоо болохоос шалтгааныг нотлоогүй. Зөвхөн зураг ашигласан тул дуу, үнэрийн дурсамжид ч ийм байдаг эсэх нь тодорхойгүй.",
    "body_en": "Only some of the many moments in a day stay with us. A part of the brain called the amygdala seems to play a role in this. It was previously linked mainly to fear and strong emotion.\nA team led by Jiayang Xiao and Ueli Rutishauser of Cedars-Sinai studied 112 people with electrodes implanted as part of epilepsy care. When certain amygdala cells responded strongly to a new picture, people remembered that picture better later on.\nThis is a link, not proof of cause. Only pictures were tested, so it is not known whether the same holds for sounds or smells."
+  },
+  {
+   "title": "Өөрийгөө үнэлэх үнэлэмж болон найдвартай харилцааг хэрхэн хөгжүүлэх вэ",
+   "title_en": "How to Cultivate Self-Worth and Secure-ish Attachment",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-07",
+   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+   "gt": 1
   },
   {
    "title": "Эрдэмтэд дасгал хөдөлгөөнийг илүү үр дүнтэй болгодог далд тархины хэлхээг нээжээ",
@@ -1698,6 +1779,26 @@ window.NDYP_DATA={
    "src": "ScienceDaily",
    "date": "2026-12-02",
    "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "gt": 1
+  },
+  {
+   "title": "Эртний гавлын яснууд хүний хувьслын талаарх олон арван жилийн бодлыг сорьж байна",
+   "title_en": "Ancient skulls challenge decades of thinking about human evolution",
+   "short": "Эртний гавлын ясны өргөн хүрээтэй шинжилгээгээр хүний том тархи, жижиг царайны хувьсал нь эрдэмтдийн нэгэн цагт бодож байснаас хамаагүй хялбар байсан болохыг харуулж байна.",
+   "short_en": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed.",
+   "src": "ScienceDaily",
+   "date": "2026-12-01",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+   "gt": 1
+  },
+  {
+   "title": "600 жилийн хамтын аз жаргалын судалгаа нь гайхалтай энгийн нууцыг харуулж байна",
+   "title_en": "600 years of collective happiness research points to one surprisingly simple secret",
+   "short": "Аз жаргалын тэргүүлэх эрдэмтэд 600 жилийн хамтын судалгаан дээр үндэслэн хүчтэй хувийн харилцааг аз жаргалтай амьдралын хамгийн хүчирхэг бүрэлдэхүүн хэсгүүдийн нэг гэж тодорхойлсон.",
+   "short_en": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life.",
+   "src": "ScienceDaily",
+   "date": "2026-11-30",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
    "gt": 1
   },
   {
@@ -1847,24 +1948,6 @@ window.NDYP_DATA={
    "date": "2026-09-15",
    "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interventional-drugs",
    "pub": "Үгүй"
-  },
-  {
-   "title": "APA зан үйл ба хиймэл оюуны шинэ төвийнхөө захирлыг томиллоо",
-   "title_en": "APA names Muriel Clauson Closs executive director of new Center for Behavioral Science and AI",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-09-03",
-   "link": "https://www.apa.org/news/press/releases/2026/09/closs-behavioral-science-ai"
-  },
-  {
-   "title": "Хүүхэд аппад шимтэж байна гэдэг сурч байна гэсэн үг биш",
-   "title_en": "With education technology, engagement is not the same as learning",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-09-03",
-   "link": "https://www.apa.org/news/press/releases/2026/09/education-technology-engagement"
   }
  ],
  "rates": {
