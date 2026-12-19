@@ -1358,6 +1358,26 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Залуу насанд хүрэгчид эрэгтэй хүний төгс биеийг хэрхэн харж байгааг хоёр идеал тодорхойлдог",
+   "title_en": "Two Ideals Shape How Young Adults View the Ideal Male Body",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-19",
+   "link": "https://neurosciencenews.com/body-image-junxiu-attraction-32507/",
+   "gt": 1
+  },
+  {
+   "title": "Нийгмийн аюул заналхийлэл болон хүүхдийн аюулгүй байдал нь өдөр тутмын амьдралын сэтгэл хөдлөлийн үйл явц, физиологи, харилцааны туршлагатай холбоотой байдаг.",
+   "title_en": "Social threat and childhood security are linked to affective processes, physiology, and relational experiences in daily life",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-18",
+   "link": "https://www.nature.com/articles/s44271-026-00592-8",
+   "gt": 1
+  },
+  {
    "title": "Хувь хүнд зориулсан итгүүлэхэд үүсгэгч хиймэл оюун ухааны үүргийн талаар заах нь",
    "title_en": "Teaching About the Role of Generative AI in Personalized Persuasion",
    "short": "",
@@ -1385,6 +1405,16 @@ window.NDYP_DATA={
    "src": "Neuroscience News",
    "date": "2026-12-18",
    "link": "https://neurosciencenews.com/dog-genetics-personality-psychology-32502/",
+   "gt": 1
+  },
+  {
+   "title": "Оюутны тэмдэглэлийн дэвтэр: Урлагийн эмчилгээ надад сэтгэл зүйн аргуудын талаар юу зааж өгсөн бэ",
+   "title_en": "Student Notebook: What Art Therapy Taught Me About Psychological Methods",
+   "short": "",
+   "short_en": "",
+   "src": "APS",
+   "date": "2026-12-17",
+   "link": "https://www.psychologicalscience.org/publications/observer/art-therapy-ning.html",
    "gt": 1
   },
   {
@@ -1508,6 +1538,16 @@ window.NDYP_DATA={
    "link": "https://www.nature.com/articles/s44271-026-00574-w",
    "body": "Нэр хүндтэй хүнд ойртдог нь тухайн хүнд татагдсаных уу, эсвэл түүнээс ямар нэг хэрэгтэй зүйл олж авна гэж найдсаных уу? Судлаачид үүнийг тоглоомоор шалгажээ.\nДөрвөн судалгаанд нийт 220 хүн оролцож, бусдын хөдөлгөөнийг ажиглан шагнал хайх тоглоом тоглосон. Байр суурь нь шагналтай холбоотой үед оролцогчид өндөр байр суурьтай тоглогчийн мэдээллийг илүү хайж, түүн рүү илүү ойртож байв.\nХарин хэнийг ч дагасан шагнал нь ижил гэдгийг шууд хэлэхэд энэ хандлага суларсан. Өөрөөр хэлбэл нэр хүнд өөрөө гэхээсээ түүнээс хүлээх ашиг нь илүү нөлөөлдөг бололтой.",
    "body_en": "When people move towards someone of high status, is it the status that attracts them, or the hope of gaining something useful? Researchers tested this with a game.\nAcross four studies, 220 people played a game in which they searched for rewards while able to seek information about others. When status was tied to reward, participants looked for more information about high-status players and moved towards them more.\nThe pull weakened once they were told the rewards would be equal. It seems that what people expect to gain matters more than status itself."
+  },
+  {
+   "title": "\"Хаалт\" үнэн үү? Тийм ээ, эдгээр гурван зүйл танд үүнийг олоход тусална",
+   "title_en": "Is ‘closure’ real? Yes, and these three things can help you find it",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-15",
+   "link": "https://theconversation.com/is-closure-real-yes-and-these-three-things-can-help-you-find-it-298878",
+   "gt": 1
   },
   {
    "title": "Зан төлөвийн эдийн засаг нэрэндээ таарсан асуулт тавих ёстой",
@@ -1700,6 +1740,16 @@ window.NDYP_DATA={
    "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
   },
   {
+   "title": "Онлайн сэтгэцийн эрүүл мэндийн форумын талаар бодитой хандах нь: юу үр дүнтэй, яагаад",
+   "title_en": "Getting realist about online mental health forums: what works and why",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-09",
+   "link": "https://www.nationalelfservice.net/treatment/digital-health/getting-real-about-online-mental-health-forums-what-a-realist-evaluation-tells-us-about-what-works-and-why/",
+   "gt": 1
+  },
+  {
    "title": "2026 оны бидний дуртай номууд",
    "title_en": "Our Favorite Books of 2026",
    "short": "",
@@ -1751,6 +1801,16 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
+   "title": "Тэсвэр тэвчээр гэдэг нь бэрхшээлээс буцаж сэргэхээс илүү зүйл юм",
+   "title_en": "There’s More to Resilience Than Bouncing Back From Hardship",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-04",
+   "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+   "gt": 1
+  },
+  {
    "title": "Эрдэмтэд дасгал хөдөлгөөнийг илүү үр дүнтэй болгодог далд тархины хэлхээг нээжээ",
    "title_en": "Scientists discover a hidden brain circuit that makes exercise more effective",
    "short": "Шинэ судалгаагаар тархи нь дасгал хөдөлгөөнөөр дамжуулан тэсвэр тэвчээрийг бий болгох биеийн чадварын ард нуугдсан хөдөлгүүр байж магадгүй гэж үзэж байна.",
@@ -1769,6 +1829,16 @@ window.NDYP_DATA={
    "src": "ScienceDaily",
    "date": "2026-12-03",
    "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+   "gt": 1
+  },
+  {
+   "title": "Цэцэглэн цэцэглэхийг хүсч байна уу? Илүү их хайр халамж үзүүлээрэй",
+   "title_en": "Want to Flourish? Show More Love and Care",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-02",
+   "link": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
    "gt": 1
   },
   {
@@ -1799,6 +1869,16 @@ window.NDYP_DATA={
    "src": "ScienceDaily",
    "date": "2026-11-30",
    "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+   "gt": 1
+  },
+  {
+   "title": "Ой санамж муудах нь Альцгеймерийн өвчний анхны шинж тэмдэг биш байж магадгүй юм",
+   "title_en": "Memory loss may not be the first warning sign of Alzheimer’s",
+   "short": "Альцгеймерийн өвчин нь ой санамжид нөлөөлөхөөсөө өмнө тархины дасан зохицох чадварыг бууруулж эхэлдэг.",
+   "short_en": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory.",
+   "src": "ScienceDaily",
+   "date": "2026-11-29",
+   "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
    "gt": 1
   },
   {
@@ -1874,80 +1954,6 @@ window.NDYP_DATA={
    "src": "Greater Good, Беркли",
    "date": "2026-10-21",
    "link": "https://greatergood.berkeley.edu/article/item/how_to_stay_informed_but_not_overwhelmed_by_election_news"
-  },
-  {
-   "title": "Нас ахихад ой муудах нь тархи өөрөөр ажиллаж эхэлснийх байж болох юм",
-   "title_en": "Your aging brain may be trading memory for something more valuable",
-   "short": "Жижиг зүйлийг мартах ч ерөнхий утгыг нь илүү сайн ойлгодог болдог гэсэн таамаглал. Хараахан батлагдаагүй.",
-   "short_en": "Older brains may lose small details but get better at the overall meaning. This is a hypothesis, not yet proven.",
-   "src": "ScienceDaily",
-   "date": "2026-10-20",
-   "link": "https://www.sciencedaily.com/releases/2026/10/261019093357.htm"
-  },
-  {
-   "title": "Фрейдийн 130 жилийн өмнөх санаа өнөөгийн тархи судлалтай нийлж байна",
-   "title_en": "Modern neuroscience is rediscovering a surprising idea Freud had 130 years ago",
-   "short": "Тархи шинэ зүйлийг хуучин туршлагаараа таамаглаж ойлгодог. Фрейдийн «проекц» гэдэг санаа үүнтэй төстэй.",
-   "short_en": "The brain reads new experiences through old expectations, much like Freud's idea of projection.",
-   "src": "ScienceDaily",
-   "date": "2026-10-18",
-   "link": "https://www.sciencedaily.com/releases/2026/10/261018084028.htm"
-  },
-  {
-   "title": "Хүнд сэтгэл гутралын үед тархины аль хэсгийг цочроовол удаан тустай вэ?",
-   "title_en": "Scientists uncover 3 key brain pathways linked to lasting depression relief",
-   "short": "Бусад эмчилгээ тус болоогүй хүмүүст хийдэг тархины гүний цочроолтыг судалж, сайжралттай холбоотой гурван замыг олжээ.",
-   "short_en": "Researchers found three brain pathways linked to lasting improvement after deep brain stimulation, used when other treatments have not helped.",
-   "src": "ScienceDaily",
-   "date": "2026-10-18",
-   "link": "https://www.sciencedaily.com/releases/2026/10/261017230021.htm"
-  },
-  {
-   "title": "Доктор Кэндис Харгонс 2028 оны APA-ийн ерөнхийлөгчөөр сонгогдов",
-   "title_en": "Candice Hargons, PhD, elected as 2028 APA president",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-10-05",
-   "link": "https://www.apa.org/news/press/releases/2026/10/candice-hargons-2028-president"
-  },
-  {
-   "title": "APA-ийн гүйцэтгэх захирал Артур Эванс 2028 онд тэтгэвэртээ гарна",
-   "title_en": "APA CEO Arthur C. Evans Jr., PhD, to retire in January 2028 after more than a decade of growth and transformation",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-09-22",
-   "link": "https://www.apa.org/news/press/releases/2026/09/arthur-evans-retirement"
-  },
-  {
-   "title": "Өөдрөг, өөртөө итгэлтэй ажилтнууд стресс багатай байдаг",
-   "title_en": "Workers with psychological capital better prepared to weather increasing work stress",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-09-22",
-   "link": "https://www.apa.org/news/press/releases/2026/09/psychological-capital-work-stress"
-  },
-  {
-   "title": "Сэтгэцийн болон мэдрэлийн хөгжлийн эмгэгийн эрсдэлийн генийн өргөтгөх боломжтой ба системчилсэн мэдрэлийн биологи (SSpsyGene) Консорциум: Өгөгдлийн нөөц ба захиргааны зохицуулалтын төв",
-   "title_en": "Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium: Data Resource and Administrative Coordination Center",
-   "short": "Энэхүү концепц нь Сэтгэцийн болон мэдрэлийн хөгжлийн эмгэгийн эрсдэлийн генийн өргөтгөх боломжтой ба системчилсэн мэдрэлийн биологийн консорциумын (SSPsyGene) Өгөгдлийн нөөц ба захиргааны зохицуулалтын төв (DRACC)-ийг үргэлжлүүлэн мэдээллийн хэрэгцээг хангах зорилготой юм...",
-   "short_en": "This concept aims to continue the Data Resource and Administrative Coordination Center (DRACC) of the Scalable and Systematic Neurobiology of Psychiatric and Neurodevelopmental Disorder Risk Genes (SSPsyGene) Consortium to support ongoing needs for data…",
-   "src": "NIMH",
-   "date": "2026-09-15",
-   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/scalable-and-systematic-neurobiology-of-psychiatric-and-neurodevelopmental-disorder-risk-genes-sspsygene-consortium-data-resource-and-administrative",
-   "pub": "Үгүй"
-  },
-  {
-   "title": "Хурдан үйлчилгээтэй сэтгэцэд нөлөөлөх эмийн бодит үр нөлөөний нотолгоог сайжруулах нь",
-   "title_en": "Advancing Real-World Effectiveness Evidence for Rapid-Acting Psychotropic Interventional Drugs",
-   "short": "Энэхүү концепцийн гол зорилго нь олон төрлийн өвчтөний популяцид хурдан үйлчилдэг сэтгэцэд нөлөөлөх эмийн (RAPIDs) бодит үр нөлөөг илүү сайн ойлгох, үйл ажиллагааны нотолгоог бий болгох зорилготой судалгааг дэмжих явдал юм...",
-   "short_en": "The overarching goal of this concept is to encourage research that aims to better understand the real-world effectiveness of rapid-acting psychotropic interventional drugs (RAPIDs) in heterogenous patient populations and generate the actionable evidence…",
-   "src": "NIMH",
-   "date": "2026-09-15",
-   "link": "https://www.nimh.nih.gov/funding/grant-writing-and-application-process/concept-clearances/2026/advancing-real-world-effectiveness-evidence-for-rapid-acting-psychotropic-interventional-drugs",
-   "pub": "Үгүй"
   }
  ],
  "rates": {
