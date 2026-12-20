@@ -1540,6 +1540,16 @@ window.NDYP_DATA={
    "body_en": "When people move towards someone of high status, is it the status that attracts them, or the hope of gaining something useful? Researchers tested this with a game.\nAcross four studies, 220 people played a game in which they searched for rewards while able to seek information about others. When status was tied to reward, participants looked for more information about high-status players and moved towards them more.\nThe pull weakened once they were told the rewards would be equal. It seems that what people expect to gain matters more than status itself."
   },
   {
+   "title": "Стрессийн үед нийгмийн ашиг сонирхлыг дэмжих хүчин чармайлт гаргах хүсэл эрмэлзэл ба түүний сурлагын амжилтад үзүүлэх үүрэг",
+   "title_en": "Willingness to exert prosocial effort under stress and its role in academic achievement",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-15",
+   "link": "https://www.nature.com/articles/s44271-026-00564-y",
+   "gt": 1
+  },
+  {
    "title": "\"Хаалт\" үнэн үү? Тийм ээ, эдгээр гурван зүйл танд үүнийг олоход тусална",
    "title_en": "Is ‘closure’ real? Yes, and these three things can help you find it",
    "short": "",
@@ -1658,6 +1668,16 @@ window.NDYP_DATA={
    "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
   },
   {
+   "title": "Таны баярын дурсамжууд яагаад байнга өөрчлөгдөж байдаг вэ - мөн хамтдаа буруу дурсах нь хэрхэн бэлэг байж болох вэ",
+   "title_en": "Why your holiday memories keep changing – and how misremembering together can be a gift",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-11",
+   "link": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119",
+   "gt": 1
+  },
+  {
    "title": "Нялх хүүхэд юуг гоё гэж хардаг вэ? Тэр үед тархинд нь юу болдог вэ?",
    "title_en": "How Do Infants Develop Aesthetic Preferences? And What Is Happening in Their Brains as They Do?",
    "short": "",
@@ -1685,6 +1705,16 @@ window.NDYP_DATA={
    "link": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
    "body": "Хэнээр хэлүүлэхээ өөрсдөө сонгох боломж өгөхөд гурав, дөрвөн настай хүүхдүүд нэг хүнээр тогтдоггүй, олон хүний хоолойг сонсдог ажээ.\nБуффалогийн их сургуулийн Федерика Булгарелли 80 хүүхдэд таблетаар шинэ үг заасан байна. Тал нь найман хүнээс хэнийг сонсохоо өөрөө сонгож, дунджаар зургааг нь сонсчээ. Нөгөө тал нь сонголтгүйгээр тэр дарааллаар нь сонссон.\nОлон хоолой сонссон нь үгийг шууд илүү сайн сургаагүй. Зөвхөн сонголтгүй бүлэгт, үгийн нөөц ихтэй хүүхдүүдэд л давуу тал ажиглагдсан. Үгийг хэр удаан санахыг нь шалгаагүй.",
    "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
+  },
+  {
+   "title": "Паркинсоны өвчний сэтгэл гутрал ба түгшүүр нь амигдала стресстэй холбоотой",
+   "title_en": "Parkinson’s Depression and Anxiety Linked to Amygdala Stress",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-10",
+   "link": "https://neurosciencenews.com/parkinsons-depression-anxiety-amygdala-32475/",
+   "gt": 1
   },
   {
    "title": "Суданы хүчирхийлэлгүй үйл ажиллагаанд идэвхтнүүдийг сургасан нь төрийн хүчирхийллийг бууруулсан",
@@ -1770,6 +1800,16 @@ window.NDYP_DATA={
    "link": "https://www.nature.com/articles/s44159-026-00658-8"
   },
   {
+   "title": "Аутизмтай насанд хүрэгчид сэтгэлийн түгшүүрийг амьдралын байнгын хэсэг гэж тодорхойлдог",
+   "title_en": "Autistic adults describe anxiety as a constant part of life",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-08",
+   "link": "https://www.nationalelfservice.net/mental-health/anxiety/autistic-adults-describe-anxiety-as-a-constant-part-of-life/",
+   "gt": 1
+  },
+  {
    "title": "Нийгэм хямралд орсон үед сургуульд хэрхэн итгэл найдвар төрүүлэх вэ",
    "title_en": "How to Cultivate Hope in Schools When Society Is in Crisis",
    "short": "",
@@ -1852,6 +1892,26 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
+   "title": "Завсрын сонгууль ялгааг арилгах нь улс төрийн ялалтын стратеги болохыг харуулж байна",
+   "title_en": "The Midterms Show That Bridging Differences Is a Winning Political Strategy",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-01",
+   "link": "https://greatergood.berkeley.edu/article/item/the_midterms_show_that_bridging_differences_is_a_winning_political_strategy",
+   "gt": 1
+  },
+  {
+   "title": "2026 оны 12-р сарын таны аз жаргалын хуанли",
+   "title_en": "Your Happiness Calendar for December 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-01",
+   "link": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
+   "gt": 1
+  },
+  {
    "title": "Эртний гавлын яснууд хүний хувьслын талаарх олон арван жилийн бодлыг сорьж байна",
    "title_en": "Ancient skulls challenge decades of thinking about human evolution",
    "short": "Эртний гавлын ясны өргөн хүрээтэй шинжилгээгээр хүний том тархи, жижиг царайны хувьсал нь эрдэмтдийн нэгэн цагт бодож байснаас хамаагүй хялбар байсан болохыг харуулж байна.",
@@ -1900,60 +1960,6 @@ window.NDYP_DATA={
    "src": "APA",
    "date": "2026-11-16",
    "link": "https://www.apa.org/news/press/releases/2026/11/artificial-intelligence-work-guidance"
-  },
-  {
-   "title": "Удаан дасгалжих тусам бие хөдөлгөөнөө улам нарийн «санадаг»",
-   "title_en": "Long-term training continually fine tunes motor memories",
-   "short": "",
-   "short_en": "",
-   "src": "Nature Human Behaviour",
-   "date": "2026-11-11",
-   "link": "https://www.nature.com/articles/s41562-026-02637-8"
-  },
-  {
-   "title": "2026 оны онцлох 12 судалгаа: APS-ийн сэтгүүлүүдээс",
-   "title_en": "2026 in Review: 12 Top Research Articles From APS Journals",
-   "short": "",
-   "short_en": "",
-   "src": "APS",
-   "date": "2026-11-05",
-   "link": "https://www.psychologicalscience.org/news/2026-nov-top-research-aps-journals.html"
-  },
-  {
-   "title": "Цэцэрлэгийн боловсролын хууль эмэгтэйчүүдийн хожмын амьдралд хэрхэн нөлөөлдөг вэ?",
-   "title_en": "Preprimary education laws and women's empowerment later in life",
-   "short": "",
-   "short_en": "",
-   "src": "Nature Human Behaviour",
-   "date": "2026-11-04",
-   "link": "https://www.nature.com/articles/s41562-026-02608-z"
-  },
-  {
-   "title": "Ажил мэргэжлээсээ болж бухимдаж байна уу? Энэ хөтөлбөр тус болж магадгүй",
-   "title_en": "Struggling with your career? This psychological intervention may help",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-10-29",
-   "link": "https://www.apa.org/news/press/releases/2026/10/acceptance-commitment-therapy"
-  },
-  {
-   "title": "Америкчуудын хамгийн том стресс: амьжиргааны өртөг, улсынхаа ирээдүй",
-   "title_en": "Amid cost-of-living worries and concern for the nation's future, stress is reshaping Americans' lives",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-10-22",
-   "link": "https://www.apa.org/news/press/releases/2026/10/stress-reshaping-lives"
-  },
-  {
-   "title": "Сонгуулийн мэдээнд ядрахгүйн тулд яах вэ?",
-   "title_en": "How to Stay Informed But Not Overwhelmed by Election News",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-10-21",
-   "link": "https://greatergood.berkeley.edu/article/item/how_to_stay_informed_but_not_overwhelmed_by_election_news"
   }
  ],
  "rates": {
