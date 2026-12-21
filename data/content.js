@@ -1358,6 +1358,66 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Эдгээр 3 нийтлэг унтах зуршил нь таны тархийг чимээгүйхэн хөгшрүүлж байж магадгүй юм.",
+   "title_en": "These 3 common sleep habits may be quietly aging your brain",
+   "short": "Эрдэмтэд нойрны гурван нийтлэг зуршлыг хөгшрөлттэй холбоотой тархины гэмтэл болон солиорлын эрсдэл нэмэгдэхтэй холбон тайлбарлажээ.",
+   "short_en": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia.",
+   "src": "ScienceDaily",
+   "date": "2026-12-21",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+   "gt": 1
+  },
+  {
+   "title": "Бага наснаасаа насанд хүрэх хүртэлх ах дүүгийн харилцаа ба сэтгэл зүйн эмгэг судлал: системчилсэн тойм ба мета-анализ",
+   "title_en": "Sibling relationship and psychopathology from childhood to emerging adulthood: a systematic review and meta-analysis",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41562-026-02651-w",
+   "gt": 1
+  },
+  {
+   "title": "Чамайг гомдоосон гэр бүлийн талаар өөр өнцгөөс харж болох уу?",
+   "title_en": "Can You Take a Different Perspective on Family Who Hurt You?",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-21",
+   "link": "https://greatergood.berkeley.edu/article/item/can_you_take_a_different_perspective_on_family_who_hurt_you",
+   "gt": 1
+  },
+  {
+   "title": "Мэргэжилтнүүдийн сонгосон 2026 оны заавал унших 11 ном",
+   "title_en": "11 must-read books of 2026, curated by experts",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-21",
+   "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
+   "gt": 1
+  },
+  {
+   "title": "Хуурамч бодлууд хүчин чармайлт гаргах үед",
+   "title_en": "When impostor thoughts drive effort",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Reviews Psychology",
+   "date": "2026-12-21",
+   "link": "https://www.nature.com/articles/s44159-026-00660-0",
+   "gt": 1
+  },
+  {
+   "title": "Татгалзах нь үр дүнтэй боловч баталгаажуулалтын хэвийлт хэвээр байна",
+   "title_en": "Debunking Works, But Confirmation Bias Still Wins",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-21",
+   "link": "https://neurosciencenews.com/confirmation-bais-psychology-neuroscience-32511/",
+   "gt": 1
+  },
+  {
    "title": "Залуу насанд хүрэгчид эрэгтэй хүний төгс биеийг хэрхэн харж байгааг хоёр идеал тодорхойлдог",
    "title_en": "Two Ideals Shape How Young Adults View the Ideal Male Body",
    "short": "",
@@ -1668,6 +1728,16 @@ window.NDYP_DATA={
    "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
   },
   {
+   "title": "Соёлын хатуу байдал нь амжилтын нарийн шалгуур болон өрсөлдөөний уур амьсгалын талаарх ойлголтоор дамжуулан инволюцийн зан үйлийг нэмэгдүүлдэг.",
+   "title_en": "Cultural tightness increases involution behavior through narrow success criteria and perceived competitive climate",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-13",
+   "link": "https://www.nature.com/articles/s44271-026-00563-z",
+   "gt": 1
+  },
+  {
    "title": "Таны баярын дурсамжууд яагаад байнга өөрчлөгдөж байдаг вэ - мөн хамтдаа буруу дурсах нь хэрхэн бэлэг байж болох вэ",
    "title_en": "Why your holiday memories keep changing – and how misremembering together can be a gift",
    "short": "",
@@ -1831,6 +1901,17 @@ window.NDYP_DATA={
    "body_en": "Only some of the many moments in a day stay with us. A part of the brain called the amygdala seems to play a role in this. It was previously linked mainly to fear and strong emotion.\nA team led by Jiayang Xiao and Ueli Rutishauser of Cedars-Sinai studied 112 people with electrodes implanted as part of epilepsy care. When certain amygdala cells responded strongly to a new picture, people remembered that picture better later on.\nThis is a link, not proof of cause. Only pictures were tested, so it is not known whether the same holds for sounds or smells."
   },
   {
+   "title": "Тэврэлт робот нь ЛГБТК+ залууст хүнд хэцүү сэтгэл хөдлөлөө даван туулахад нь тусалж чадах уу?",
+   "title_en": "Can a cuddly robot help LGBTQ+ youth manage difficult emotions?",
+   "short": "",
+   "short_en": "",
+   "src": "The Mental Elf",
+   "date": "2026-12-07",
+   "link": "https://www.nationalelfservice.net/populations-and-settings/lgbtq/can-a-cuddly-robot-help-lgbtq-youth-manage-difficult-emotions/",
+   "pub": "Үгүй",
+   "gt": 1
+  },
+  {
    "title": "Өөрийгөө үнэлэх үнэлэмж болон найдвартай харилцааг хэрхэн хөгжүүлэх вэ",
    "title_en": "How to Cultivate Self-Worth and Secure-ish Attachment",
    "short": "",
@@ -1880,86 +1961,6 @@ window.NDYP_DATA={
    "date": "2026-12-02",
    "link": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
    "gt": 1
-  },
-  {
-   "title": "Йелийн эрдэмтэд оюун ухаанаараа видео тоглоом тоглох боломжийг олгодог тархи-компьютерийн интерфэйсийг бүтээжээ",
-   "title_en": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-   "short": "Йелийн их сургуулийн судлаачид хүмүүст нэг цагаас бага хугацаанд видео тоглоомоо оюун ухаанаараа удирдах боломжийг олгодог технологийг боловсруулжээ.",
-   "short_en": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training.",
-   "src": "ScienceDaily",
-   "date": "2026-12-02",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-   "gt": 1
-  },
-  {
-   "title": "Завсрын сонгууль ялгааг арилгах нь улс төрийн ялалтын стратеги болохыг харуулж байна",
-   "title_en": "The Midterms Show That Bridging Differences Is a Winning Political Strategy",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-01",
-   "link": "https://greatergood.berkeley.edu/article/item/the_midterms_show_that_bridging_differences_is_a_winning_political_strategy",
-   "gt": 1
-  },
-  {
-   "title": "2026 оны 12-р сарын таны аз жаргалын хуанли",
-   "title_en": "Your Happiness Calendar for December 2026",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-01",
-   "link": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
-   "gt": 1
-  },
-  {
-   "title": "Эртний гавлын яснууд хүний хувьслын талаарх олон арван жилийн бодлыг сорьж байна",
-   "title_en": "Ancient skulls challenge decades of thinking about human evolution",
-   "short": "Эртний гавлын ясны өргөн хүрээтэй шинжилгээгээр хүний том тархи, жижиг царайны хувьсал нь эрдэмтдийн нэгэн цагт бодож байснаас хамаагүй хялбар байсан болохыг харуулж байна.",
-   "short_en": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed.",
-   "src": "ScienceDaily",
-   "date": "2026-12-01",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-   "gt": 1
-  },
-  {
-   "title": "600 жилийн хамтын аз жаргалын судалгаа нь гайхалтай энгийн нууцыг харуулж байна",
-   "title_en": "600 years of collective happiness research points to one surprisingly simple secret",
-   "short": "Аз жаргалын тэргүүлэх эрдэмтэд 600 жилийн хамтын судалгаан дээр үндэслэн хүчтэй хувийн харилцааг аз жаргалтай амьдралын хамгийн хүчирхэг бүрэлдэхүүн хэсгүүдийн нэг гэж тодорхойлсон.",
-   "short_en": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life.",
-   "src": "ScienceDaily",
-   "date": "2026-11-30",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-   "gt": 1
-  },
-  {
-   "title": "Ой санамж муудах нь Альцгеймерийн өвчний анхны шинж тэмдэг биш байж магадгүй юм",
-   "title_en": "Memory loss may not be the first warning sign of Alzheimer’s",
-   "short": "Альцгеймерийн өвчин нь ой санамжид нөлөөлөхөөсөө өмнө тархины дасан зохицох чадварыг бууруулж эхэлдэг.",
-   "short_en": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory.",
-   "src": "ScienceDaily",
-   "date": "2026-11-29",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-   "gt": 1
-  },
-  {
-   "title": "Хүмүүс аль зургийг санаж үлдэхийг зураачид урьдаас мэдэрдэг",
-   "title_en": "Artists Have an Intuitive Sense for What Is Memorable",
-   "short": "",
-   "short_en": "",
-   "src": "APS",
-   "date": "2026-11-17",
-   "link": "https://www.psychologicalscience.org/news/2026-nov-artists-memorable.html",
-   "body": "Зураачид ямар бүтээл хүмүүсийн санаанд үлдэхийг нэлээд сайн мэдэрдэг ажээ. Санаанд үлдээх гэж зурсан бүтээлийг үзэгчид үнэхээр илүү санаж байв.\nЧикагогийн их сургуулийн Вилма Бэйнбриж тэргүүтэй баг уралдаан зарлаж, зураачдаас нэг бол мартагдашгүй, нэг бол амархан мартагдах зураг хүсчээ. 86 бүтээл ирснээс хамгийн санагдсан 20, хамгийн мартагдсан 20-ыг сарын турш үзэсгэлэнд тавьж, үзэгчдийн ой санамжийг шалгасан байна. Давталт, тэгш хэм багатай энгийн зургууд илүү санагджээ.\nАль зураг санагдахыг хиймэл оюун зураачдаас ч сайн таамагласан. Харин үзэгчид зургийг хараад хэдхэн минутын дараа шалгуулсан тул удаан хугацаанд ч ийм байх эсэх нь тодорхойгүй.",
-   "body_en": "Artists have a good sense of which works people will remember. Pieces made to be memorable really did stick with viewers more often.\nA University of Chicago team led by Wilma Bainbridge ran a contest asking artists for works that were either memorable or forgettable. From 86 entries, the 20 most and 20 least remembered went on show for a month, where visitors' memory was tested. Simpler works, with less repetition and symmetry, were remembered better.\nAn AI model predicted this even better than the artists did. Memory was tested only minutes later, so it is not known whether the effect lasts."
-  },
-  {
-   "title": "Ажилдаа хиймэл оюун нэвтрүүлэх байгууллагуудад APA зөвлөмж гаргалаа",
-   "title_en": "APA offers new guidance as artificial intelligence use at work expands",
-   "short": "",
-   "short_en": "",
-   "src": "APA",
-   "date": "2026-11-16",
-   "link": "https://www.apa.org/news/press/releases/2026/11/artificial-intelligence-work-guidance"
   }
  ],
  "rates": {
