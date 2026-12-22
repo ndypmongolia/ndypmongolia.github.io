@@ -1358,6 +1358,36 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Өөрийгөө тодорхойлох онолын үүднээс эцэг эхийн оролцооны урт хугацааны профайлууд",
+   "title_en": "Longitudinal profiles of parental involvement from a self-determination theory perspective",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-22",
+   "link": "https://www.nature.com/articles/s44271-026-00560-2",
+   "gt": 1
+  },
+  {
+   "title": "Хүн амын тархины графикууд нь Хятад болон Европ, Хойд Америк, Далайн орнуудаас ирсэн голчлон цагаан арьст оролцогчдын хоорондох ялгааг харуулж байна",
+   "title_en": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41562-026-02581-7",
+   "gt": 1
+  },
+  {
+   "title": "Эсрэг итгэл үнэмшил нь гайхалтай төстэй тархины үйл ажиллагааг өдөөж болно",
+   "title_en": "Opposing Beliefs Can Trigger Surprisingly Similar Brain Activity",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-21",
+   "link": "https://neurosciencenews.com/opposing-beliefs-brain-activity-32510/",
+   "gt": 1
+  },
+  {
    "title": "Эдгээр 3 нийтлэг унтах зуршил нь таны тархийг чимээгүйхэн хөгшрүүлж байж магадгүй юм.",
    "title_en": "These 3 common sleep habits may be quietly aging your brain",
    "short": "Эрдэмтэд нойрны гурван нийтлэг зуршлыг хөгшрөлттэй холбоотой тархины гэмтэл болон солиорлын эрсдэл нэмэгдэхтэй холбон тайлбарлажээ.",
@@ -1738,6 +1768,16 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
+   "title": "Be Ready-ийн удаан хэрэглээ: яагаад Британичуудын зөвхөн 30% нь онцгой байдлын нөөцтэй байдаг вэ?",
+   "title_en": "Be Ready’s slow uptake: why do only 30% of Britons have an emergency stockpile?",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-11",
+   "link": "https://theconversation.com/be-readys-slow-uptake-why-do-only-30-of-britons-have-an-emergency-stockpile-298515",
+   "gt": 1
+  },
+  {
    "title": "Таны баярын дурсамжууд яагаад байнга өөрчлөгдөж байдаг вэ - мөн хамтдаа буруу дурсах нь хэрхэн бэлэг байж болох вэ",
    "title_en": "Why your holiday memories keep changing – and how misremembering together can be a gift",
    "short": "",
@@ -1919,47 +1959,6 @@ window.NDYP_DATA={
    "src": "Greater Good, Беркли",
    "date": "2026-12-07",
    "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-   "gt": 1
-  },
-  {
-   "title": "Тэсвэр тэвчээр гэдэг нь бэрхшээлээс буцаж сэргэхээс илүү зүйл юм",
-   "title_en": "There’s More to Resilience Than Bouncing Back From Hardship",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-04",
-   "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
-   "gt": 1
-  },
-  {
-   "title": "Эрдэмтэд дасгал хөдөлгөөнийг илүү үр дүнтэй болгодог далд тархины хэлхээг нээжээ",
-   "title_en": "Scientists discover a hidden brain circuit that makes exercise more effective",
-   "short": "Шинэ судалгаагаар тархи нь дасгал хөдөлгөөнөөр дамжуулан тэсвэр тэвчээрийг бий болгох биеийн чадварын ард нуугдсан хөдөлгүүр байж магадгүй гэж үзэж байна.",
-   "short_en": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise.",
-   "src": "ScienceDaily",
-   "date": "2026-12-04",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-   "gt": 1,
-   "pub": "Үгүй"
-  },
-  {
-   "title": "Ердөө 20 минутын дасгал хөдөлгөөн нь ой санамжтай холбоотой тархины долгионы огцом өсөлтийг өдөөдөг",
-   "title_en": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-   "short": "20 минутын ганцхан дасгал нь суралцах болон ой санамжид оролцдог тархины сүлжээний идэвхжилийг нэмэгдүүлдэг.",
-   "short_en": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory.",
-   "src": "ScienceDaily",
-   "date": "2026-12-03",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-   "gt": 1
-  },
-  {
-   "title": "Цэцэглэн цэцэглэхийг хүсч байна уу? Илүү их хайр халамж үзүүлээрэй",
-   "title_en": "Want to Flourish? Show More Love and Care",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-02",
-   "link": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
    "gt": 1
   }
  ],
