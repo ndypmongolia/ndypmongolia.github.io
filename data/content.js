@@ -1358,6 +1358,56 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Судалгааныхаа хязгаарыг тодорхой болго",
+   "title_en": "Clarify the limits of your research",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-23",
+   "link": "https://www.nature.com/articles/s41562-026-02653-8",
+   "gt": 1
+  },
+  {
+   "title": "Та нэг сарын дотор илүү аз жаргалтай, илүү тэсвэртэй болж чадах уу?",
+   "title_en": "Can You Get Happier and More Resilient in One Month?",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-23",
+   "link": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+   "gt": 1
+  },
+  {
+   "title": "Хо хо тусламж. Гэр бүлийн зул сарын цугларалтыг зөрчилгүйгээр хэрхэн даван туулах вэ",
+   "title_en": "Ho ho help. How to get through family Christmas gatherings without conflict",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-23",
+   "link": "https://theconversation.com/ho-ho-help-how-to-get-through-family-christmas-gatherings-without-conflict-298242",
+   "gt": 1
+  },
+  {
+   "title": "Нийгмийн мэдээлэл хайх, ашиглахад бүлгийн доторх нэг талыг баримтлах хандлага",
+   "title_en": "Ingroup bias in social information search and use",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-23",
+   "link": "https://www.nature.com/articles/s44271-026-00589-3",
+   "gt": 1
+  },
+  {
+   "title": "Амьдралын эхэн үед элсэн чихэр бага хэрэглэх нь таны сэтгэцийн эрүүл мэндийг хэдэн арван жилийн турш хамгаалж чадна",
+   "title_en": "Eating less sugar early in life may protect your mental health for decades",
+   "short": "Британийн элсэн чихрийн хэрэглээг хязгаарлахтай холбоотой түүхэн туршилтаар жирэмслэлт болон бага насны үед элсэн чихрийн хэрэглээг хязгаарлах нь сэтгэлийн түгшүүр, сэтгэл гутралын эсрэг удаан хугацааны хамгаалалт болж чадна гэж үзсэн.",
+   "short_en": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression.",
+   "src": "ScienceDaily",
+   "date": "2026-12-22",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+   "gt": 1
+  },
+  {
    "title": "Өөрийгөө тодорхойлох онолын үүднээс эцэг эхийн оролцооны урт хугацааны профайлууд",
    "title_en": "Longitudinal profiles of parental involvement from a self-determination theory perspective",
    "short": "",
@@ -1817,6 +1867,16 @@ window.NDYP_DATA={
    "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
   },
   {
+   "title": "Архаг өвдөлт нь залуу хүмүүсийн өөрийгөө танин мэдэх мэдрэмжийг өөрчилдөг",
+   "title_en": "Chronic Pain Reshapes Young People’s Sense of Identity",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-10",
+   "link": "https://neurosciencenews.com/chronic-pain-identity-psychology-32474/",
+   "gt": 1
+  },
+  {
    "title": "Паркинсоны өвчний сэтгэл гутрал ба түгшүүр нь амигдала стресстэй холбоотой",
    "title_en": "Parkinson’s Depression and Anxiety Linked to Amygdala Stress",
    "short": "",
@@ -1898,67 +1958,6 @@ window.NDYP_DATA={
    "date": "2026-12-09",
    "link": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
    "pub": "Үгүй",
-   "gt": 1
-  },
-  {
-   "title": "Бие, оюун ухаан хэрхэн хөгшрөх нь орчноос шалтгаалж өөр өөр байдаг",
-   "title_en": "Body and mind aging proceeds differently depending on context",
-   "short": "",
-   "short_en": "",
-   "src": "Nature Reviews Psychology",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/s44159-026-00658-8"
-  },
-  {
-   "title": "Аутизмтай насанд хүрэгчид сэтгэлийн түгшүүрийг амьдралын байнгын хэсэг гэж тодорхойлдог",
-   "title_en": "Autistic adults describe anxiety as a constant part of life",
-   "short": "",
-   "short_en": "",
-   "src": "The Mental Elf",
-   "date": "2026-12-08",
-   "link": "https://www.nationalelfservice.net/mental-health/anxiety/autistic-adults-describe-anxiety-as-a-constant-part-of-life/",
-   "gt": 1
-  },
-  {
-   "title": "Нийгэм хямралд орсон үед сургуульд хэрхэн итгэл найдвар төрүүлэх вэ",
-   "title_en": "How to Cultivate Hope in Schools When Society Is in Crisis",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-08",
-   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
-   "gt": 1
-  },
-  {
-   "title": "Тархи аль мөчийг санахаа «шүүдэг» байж магадгүй",
-   "title_en": "Your brain has a hidden filter that helps decide which memories to keep",
-   "short": "",
-   "short_en": "",
-   "src": "ScienceDaily",
-   "date": "2026-12-08",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-   "body": "Өдөр тутмын олон мөчөөс зарим нь л санаанд үлддэг. Үүнд тархины амигдал гэдэг хэсэг оролцдог бололтой. Амигдалыг өмнө нь голдуу айдас, хүчтэй сэтгэл хөдлөлтэй холбодог байжээ.\nСедарс-Синай эмнэлгийн Жиаян Сяо, Юли Рутисхаузер нарын баг эпилепсийн эмчилгээний зорилгоор тархиндаа электрод суулгуулсан 112 хүнийг судалсан. Тэд шинэ зураг харж байх үед амигдалын зарим эс хүчтэй идэвхжвэл тэр зургаа хожим нь илүү сайн санаж байв.\nЭнэ нь холбоо болохоос шалтгааныг нотлоогүй. Зөвхөн зураг ашигласан тул дуу, үнэрийн дурсамжид ч ийм байдаг эсэх нь тодорхойгүй.",
-   "body_en": "Only some of the many moments in a day stay with us. A part of the brain called the amygdala seems to play a role in this. It was previously linked mainly to fear and strong emotion.\nA team led by Jiayang Xiao and Ueli Rutishauser of Cedars-Sinai studied 112 people with electrodes implanted as part of epilepsy care. When certain amygdala cells responded strongly to a new picture, people remembered that picture better later on.\nThis is a link, not proof of cause. Only pictures were tested, so it is not known whether the same holds for sounds or smells."
-  },
-  {
-   "title": "Тэврэлт робот нь ЛГБТК+ залууст хүнд хэцүү сэтгэл хөдлөлөө даван туулахад нь тусалж чадах уу?",
-   "title_en": "Can a cuddly robot help LGBTQ+ youth manage difficult emotions?",
-   "short": "",
-   "short_en": "",
-   "src": "The Mental Elf",
-   "date": "2026-12-07",
-   "link": "https://www.nationalelfservice.net/populations-and-settings/lgbtq/can-a-cuddly-robot-help-lgbtq-youth-manage-difficult-emotions/",
-   "pub": "Үгүй",
-   "gt": 1
-  },
-  {
-   "title": "Өөрийгөө үнэлэх үнэлэмж болон найдвартай харилцааг хэрхэн хөгжүүлэх вэ",
-   "title_en": "How to Cultivate Self-Worth and Secure-ish Attachment",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-07",
-   "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
    "gt": 1
   }
  ],
