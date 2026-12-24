@@ -1358,6 +1358,16 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "\"Өвдөлт\" нь үхлийн аюултай гажиг уу эсвэл зүгээр л нэг үе шат уу? Харилцааны гэнэтийн дургүйцлийн талаар сэтгэл судлал юу гэж хэлдэг вэ",
+   "title_en": "Is ‘the ick’ a fatal flaw or just a phase? What psychology says about sudden repulsion in relationships",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-23",
+   "link": "https://theconversation.com/is-the-ick-a-fatal-flaw-or-just-a-phase-what-psychology-says-about-sudden-repulsion-in-relationships-295418",
+   "gt": 1
+  },
+  {
    "title": "Судалгааныхаа хязгаарыг тодорхой болго",
    "title_en": "Clarify the limits of your research",
    "short": "",
@@ -1940,24 +1950,13 @@ window.NDYP_DATA={
    "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
   },
   {
-   "title": "Онлайн сэтгэцийн эрүүл мэндийн форумын талаар бодитой хандах нь: юу үр дүнтэй, яагаад",
-   "title_en": "Getting realist about online mental health forums: what works and why",
+   "title": "Бие махбодь болон оюун санааны хөгшрөлт нь нөхцөл байдлаас шалтгаалан өөр өөрөөр явагддаг",
+   "title_en": "Body and mind aging proceeds differently depending on context",
    "short": "",
    "short_en": "",
-   "src": "The Mental Elf",
+   "src": "Nature Reviews Psychology",
    "date": "2026-12-09",
-   "link": "https://www.nationalelfservice.net/treatment/digital-health/getting-real-about-online-mental-health-forums-what-a-realist-evaluation-tells-us-about-what-works-and-why/",
-   "gt": 1
-  },
-  {
-   "title": "2026 оны бидний дуртай номууд",
-   "title_en": "Our Favorite Books of 2026",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-09",
-   "link": "https://greatergood.berkeley.edu/article/item/our_favorite_books_of_2026",
-   "pub": "Үгүй",
+   "link": "https://www.nature.com/articles/s44159-026-00658-8",
    "gt": 1
   }
  ],
