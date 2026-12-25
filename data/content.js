@@ -1828,6 +1828,16 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
+   "title": "Жордан Петерсон санамсаргүй сексийг хар зан чанартай холбосон гэж сэтгэл судлаачид дүгнэжээ",
+   "title_en": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-11",
+   "link": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
+   "gt": 1
+  },
+  {
    "title": "Be Ready-ийн удаан хэрэглээ: яагаад Британичуудын зөвхөн 30% нь онцгой байдлын нөөцтэй байдаг вэ?",
    "title_en": "Be Ready’s slow uptake: why do only 30% of Britons have an emergency stockpile?",
    "short": "",
@@ -1948,16 +1958,6 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
    "body": "Тархийг яг адилхан цахилгаанаар цочроосон ч үр дүн нь удаа бүр өөр гардаг. Судлаачид үүний нэг шалтгааныг олсон нь цочрооход тархи ямар байдалд байсан явдал юм.\nБаг эмчилгээний зорилгоор тархиндаа электрод суулгуулсан хүмүүсийн бичлэгийг ашиглажээ. Нэг цэгийн бус, бүх тархины идэвхийг харвал цочроолтын хариуг хамаагүй сайн таамаглаж чадсан. Тохиромжтой агшныг сонгоход үр дүнгийн хэлбэлзэл 24 хүртэл хувиар багассан байна.\nИйм цочроолтыг сэтгэл гутрал, паркинсон, эпилепсийн эмчилгээнд ашигладаг. Цагийг нь тааруулж сурвал эмчилгээ илүү тогтвортой болж магадгүй, гэхдээ үүнийг эмчилгээнд хараахан шалгаагүй.",
    "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
-  },
-  {
-   "title": "Бие махбодь болон оюун санааны хөгшрөлт нь нөхцөл байдлаас шалтгаалан өөр өөрөөр явагддаг",
-   "title_en": "Body and mind aging proceeds differently depending on context",
-   "short": "",
-   "short_en": "",
-   "src": "Nature Reviews Psychology",
-   "date": "2026-12-09",
-   "link": "https://www.nature.com/articles/s44159-026-00658-8",
-   "gt": 1
   }
  ],
  "rates": {
