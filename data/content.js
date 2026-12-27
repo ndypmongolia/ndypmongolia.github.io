@@ -1358,6 +1358,16 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Стресстэй насанд хүрэгчид тоглоом руу шилжиж байна - судалгаагаар үнэхээр тусалдаг тоглоомын төрөл энд байна",
+   "title_en": "Stressed adults are turning to toys – here’s the type of play that actually helps, according to research",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-27",
+   "link": "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667",
+   "gt": 1
+  },
+  {
    "title": "\"Өвдөлт\" нь үхлийн аюултай гажиг уу эсвэл зүгээр л нэг үе шат уу? Харилцааны гэнэтийн дургүйцлийн талаар сэтгэл судлал юу гэж хэлдэг вэ",
    "title_en": "Is ‘the ick’ a fatal flaw or just a phase? What psychology says about sudden repulsion in relationships",
    "short": "",
@@ -1947,17 +1957,6 @@ window.NDYP_DATA={
    "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
    "body": "Гурван настайдаа чихэрлэг ундаа, савласан зууш, бэлэн хоол зэрэг хэт боловсруулсан хүнс илүү иддэг хүүхдүүд таван настайдаа түгшүүр, айдас, түрэмгийлэл, хэт хөдөлгөөний оноо арай өндөр гарчээ.\nТоронтогийн их сургуулийн баг Канадын 2000 гаруй хүүхдийн гурван настай үеийн хооллолтыг судалж, тав хүрэхэд нь зан үйл, сэтгэл хөдлөлийг нь түгээмэл ашигладаг асуулгаар үнэлсэн байна. Ийм хүнс тэдний өдрийн илчлэгийн бараг талыг эзэлж байжээ.\nЯлгаа нь бага, бас хүнс шууд шалтгаан болсныг нотолсон судалгаа биш. Судлаачид боломжтой үедээ бага боловсруулсан хүнсийг аажмаар нэмэхийг зөвлөсөн.",
    "body_en": "Children who ate more ultra-processed food at three, such as sweet drinks, packaged snacks and ready meals, had slightly higher scores for anxiety, fearfulness, aggression and hyperactivity at five.\nA University of Toronto team looked at the diets of more than 2,000 Canadian three-year-olds, then assessed behaviour and emotions at five with a widely used checklist. Such food made up nearly half of their daily calories.\nThe differences were small, and the study does not prove that the food was the cause. The researchers suggest gradually adding less processed food where possible."
-  },
-  {
-   "title": "Тархины цочроолтын үр дүн яг хэзээ хийхээс шалтгаалдаг бололтой",
-   "title_en": "The secret to better brain stimulation may be all in the timing",
-   "short": "",
-   "short_en": "",
-   "src": "ScienceDaily",
-   "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-   "body": "Тархийг яг адилхан цахилгаанаар цочроосон ч үр дүн нь удаа бүр өөр гардаг. Судлаачид үүний нэг шалтгааныг олсон нь цочрооход тархи ямар байдалд байсан явдал юм.\nБаг эмчилгээний зорилгоор тархиндаа электрод суулгуулсан хүмүүсийн бичлэгийг ашиглажээ. Нэг цэгийн бус, бүх тархины идэвхийг харвал цочроолтын хариуг хамаагүй сайн таамаглаж чадсан. Тохиромжтой агшныг сонгоход үр дүнгийн хэлбэлзэл 24 хүртэл хувиар багассан байна.\nИйм цочроолтыг сэтгэл гутрал, паркинсон, эпилепсийн эмчилгээнд ашигладаг. Цагийг нь тааруулж сурвал эмчилгээ илүү тогтвортой болж магадгүй, гэхдээ үүнийг эмчилгээнд хараахан шалгаагүй.",
-   "body_en": "The same electrical stimulation of the brain can have a different effect each time. Researchers have found one reason: the state the brain is in at that moment.\nThe team used recordings from people who had electrodes implanted for medical reasons. Activity across the whole brain predicted the response far better than recordings from a single spot. Choosing the right moment cut the variation in results by up to 24%.\nSuch stimulation is used to treat depression, Parkinson's and epilepsy. Better timing might make treatment more consistent, though this has yet to be tested in patients' care."
   }
  ],
  "rates": {
