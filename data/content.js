@@ -1358,6 +1358,46 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "20 минутын бясалгал алдаа гаргахаас хэрхэн сэргийлэх вэ",
+   "title_en": "How just 20 minutes of meditation could help you make fewer mistakes",
+   "short": "Ердөө 20 минут бясалгал хийхэд алдаагаа танихтай холбоотой тархины үйл ажиллагааг сайжруулж чадна.",
+   "short_en": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes.",
+   "src": "ScienceDaily",
+   "date": "2026-12-28",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+   "gt": 1
+  },
+  {
+   "title": "Залуу идэвхтнүүдээс бодитой өөдрөг үзлийн хичээлүүд",
+   "title_en": "Lessons in Realistic Optimism From Young Activists",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-28",
+   "link": "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
+   "gt": 1
+  },
+  {
+   "title": "Гэмтэл зарим хүмүүсийг илүү сайн болгож чадна. Гэхдээ бид гэмтлийн дараах өсөлтийг төгс төгөлдөр гэж үзэж болохгүй.",
+   "title_en": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
+   "short": "",
+   "short_en": "",
+   "src": "The Conversation",
+   "date": "2026-12-28",
+   "link": "https://theconversation.com/trauma-can-transform-some-people-for-the-better-but-we-shouldnt-idealise-post-traumatic-growth-297159",
+   "gt": 1
+  },
+  {
+   "title": "11 зүйлийн масштабтай цэгүүд эрт дэмжлэг хэрэгтэй хүүхдүүдэд",
+   "title_en": "11-Item Scale Spots Children Needing Support Early",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-28",
+   "link": "https://neurosciencenews.com/language-adhd-child-development-32518/",
+   "gt": 1
+  },
+  {
    "title": "Стресстэй насанд хүрэгчид тоглоом руу шилжиж байна - судалгаагаар үнэхээр тусалдаг тоглоомын төрөл энд байна",
    "title_en": "Stressed adults are turning to toys – here’s the type of play that actually helps, according to research",
    "short": "",
@@ -1897,6 +1937,16 @@ window.NDYP_DATA={
    "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
   },
   {
+   "title": "Тархины өдөөлтийг сайжруулах нууц нь цаг хугацаандаа байж болох юм",
+   "title_en": "The secret to better brain stimulation may be all in the timing",
+   "short": "Судлаачид тархины тасралтгүй үйл ажиллагаа нь цахилгаан өдөөлтөд хэрхэн хариу үйлдэл үзүүлэхийг харуулсан чухал шинж тэмдгүүдийг агуулдаг болохыг олж мэджээ.",
+   "short_en": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.",
+   "src": "ScienceDaily",
+   "date": "2026-12-10",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+   "gt": 1
+  },
+  {
    "title": "Архаг өвдөлт нь залуу хүмүүсийн өөрийгөө танин мэдэх мэдрэмжийг өөрчилдөг",
    "title_en": "Chronic Pain Reshapes Young People’s Sense of Identity",
    "short": "",
@@ -1905,58 +1955,6 @@ window.NDYP_DATA={
    "date": "2026-12-10",
    "link": "https://neurosciencenews.com/chronic-pain-identity-psychology-32474/",
    "gt": 1
-  },
-  {
-   "title": "Паркинсоны өвчний сэтгэл гутрал ба түгшүүр нь амигдала стресстэй холбоотой",
-   "title_en": "Parkinson’s Depression and Anxiety Linked to Amygdala Stress",
-   "short": "",
-   "short_en": "",
-   "src": "Neuroscience News",
-   "date": "2026-12-10",
-   "link": "https://neurosciencenews.com/parkinsons-depression-anxiety-amygdala-32475/",
-   "gt": 1
-  },
-  {
-   "title": "Суданы хүчирхийлэлгүй үйл ажиллагаанд идэвхтнүүдийг сургасан нь төрийн хүчирхийллийг бууруулсан",
-   "title_en": "Training activists in nonviolent action reduced state violence in Sudan",
-   "short": "",
-   "short_en": "",
-   "src": "Nature Human Behaviour",
-   "date": "2026-12-10",
-   "link": "https://www.nature.com/articles/s41562-026-02633-y",
-   "gt": 1
-  },
-  {
-   "title": "Нялх хүүхдийн 1 сартайд үүсэх сэтгэлийн хямрал нь тархины сэтгэл хөдлөлийн хэлхээтэй холбоотой",
-   "title_en": "Infant Distress at 1 Month Linked to Emotion Brain Circuits",
-   "short": "",
-   "short_en": "",
-   "src": "Neuroscience News",
-   "date": "2026-12-10",
-   "link": "https://neurosciencenews.com/infant-distress-emotion-brain-32478/",
-   "gt": 1
-  },
-  {
-   "title": "Төгс унтах гэж хэт хичээх нь өөрөө нойргүй болгож байж магадгүй",
-   "title_en": "Our obsession with perfect sleep may be what’s keeping us awake",
-   "short": "",
-   "short_en": "",
-   "src": "ScienceDaily",
-   "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-   "body": "Хүмүүс 3000 жилийн турш нойрондоо санаа зовж ирсэн бөгөөд «төгс нойр» гэж хэзээ ч байгаагүй. Кембрижийн их сургуулийн судлаачдын оролцсон нойрны түүхийн зургаан боть ном ингэж өгүүлжээ.\n56 зохиогч эртний бичвэрүүдээс хүн төрөлхтөн яаж унтаж ирснийг судалсан байна. Нойрсуулах гэж үнэртэй алчуур толгойдоо ороохоос эхлээд опиум зэрэг аюултай зүйл хүртэл хэрэглэдэг байжээ. Бага унтдаг хүнийг ухаантай, хөдөлмөрч гэж магтах нь ч олон нийгэмд байсан.\nТайвшрах, хөдөлгөөн хийх, зөв хооллох гэсэн эртний зөвлөгөө өнөөдөр ч хэвээр. Санаа зовох нь хүнийг унтуулдаггүй гэдэг нь гол санаа юм. Энэ бол түүхийн тойм болохоос шинэ туршилт биш.",
-   "body_en": "People have worried about sleep for 3,000 years, and \"perfect sleep\" has never existed. That is the message of a six-volume history of sleep co-edited by a Cambridge researcher.\nIts 56 contributors looked at how people slept in the past. Remedies ranged from scented head cloths to dangerous ones such as opium. Many societies also praised those who slept little as clever or hard-working.\nOld advice to relax, move and eat well still holds. The main point is that worry keeps us awake. This is a historical overview, not a new experiment."
-  },
-  {
-   "title": "Хэт боловсруулсан хүнс их иддэг гурван настнууд тав хүрэхдээ илүү түгшүүртэй, хөдөлгөөнтэй байх нь бий",
-   "title_en": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
-   "short": "",
-   "short_en": "",
-   "src": "ScienceDaily",
-   "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
-   "body": "Гурван настайдаа чихэрлэг ундаа, савласан зууш, бэлэн хоол зэрэг хэт боловсруулсан хүнс илүү иддэг хүүхдүүд таван настайдаа түгшүүр, айдас, түрэмгийлэл, хэт хөдөлгөөний оноо арай өндөр гарчээ.\nТоронтогийн их сургуулийн баг Канадын 2000 гаруй хүүхдийн гурван настай үеийн хооллолтыг судалж, тав хүрэхэд нь зан үйл, сэтгэл хөдлөлийг нь түгээмэл ашигладаг асуулгаар үнэлсэн байна. Ийм хүнс тэдний өдрийн илчлэгийн бараг талыг эзэлж байжээ.\nЯлгаа нь бага, бас хүнс шууд шалтгаан болсныг нотолсон судалгаа биш. Судлаачид боломжтой үедээ бага боловсруулсан хүнсийг аажмаар нэмэхийг зөвлөсөн.",
-   "body_en": "Children who ate more ultra-processed food at three, such as sweet drinks, packaged snacks and ready meals, had slightly higher scores for anxiety, fearfulness, aggression and hyperactivity at five.\nA University of Toronto team looked at the diets of more than 2,000 Canadian three-year-olds, then assessed behaviour and emotions at five with a widely used checklist. Such food made up nearly half of their daily calories.\nThe differences were small, and the study does not prove that the food was the cause. The researchers suggest gradually adding less processed food where possible."
   }
  ],
  "rates": {
