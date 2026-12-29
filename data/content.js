@@ -1358,6 +1358,27 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "2026 оны шилдэг сайн чанарын нийтлэлүүд",
+   "title_en": "The Best Greater Good Articles of 2026",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-29",
+   "link": "https://greatergood.berkeley.edu/article/item/the_best_greater_good_articles_of_2026",
+   "pub": "Үгүй",
+   "gt": 1
+  },
+  {
+   "title": "Сэтгэл гутралын үеийн тархины олон янз байдал",
+   "title_en": "AI Framework Maps Brain Diversity in Depression",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-29",
+   "link": "https://neurosciencenews.com/ai-framework-depression-mri-32520/",
+   "gt": 1
+  },
+  {
    "title": "20 минутын бясалгал алдаа гаргахаас хэрхэн сэргийлэх вэ",
    "title_en": "How just 20 minutes of meditation could help you make fewer mistakes",
    "short": "Ердөө 20 минут бясалгал хийхэд алдаагаа танихтай холбоотой тархины үйл ажиллагааг сайжруулж чадна.",
@@ -1405,6 +1426,26 @@ window.NDYP_DATA={
    "src": "The Conversation",
    "date": "2026-12-27",
    "link": "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667",
+   "gt": 1
+  },
+  {
+   "title": "Хүний хяналтын мэдрэмжийн цогц хүрээ",
+   "title_en": "An integrative framework for the human sense of control",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-24",
+   "link": "https://www.nature.com/articles/s41562-026-02650-x",
+   "gt": 1
+  },
+  {
+   "title": "Байгалийн дуулах мэдрэмжийн шагналын мэдрэмжийн хувь хүний ялгааг тодорхойлох",
+   "title_en": "Characterizing individual differences in reward sensitivity to natural singing",
+   "short": "",
+   "short_en": "",
+   "src": "Communications Psychology",
+   "date": "2026-12-23",
+   "link": "https://www.nature.com/articles/s44271-026-00594-6",
    "gt": 1
   },
   {
@@ -1915,46 +1956,6 @@ window.NDYP_DATA={
    "src": "APS",
    "date": "2026-12-11",
    "link": "https://www.psychologicalscience.org/publications/observer/infants-aesthetic-preferences.html"
-  },
-  {
-   "title": "Багш нарын хувьд «бүрэн дүүрэн амьдрах» гэж юу вэ?",
-   "title_en": "What Does Flourishing Mean to Educators?",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-11",
-   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators"
-  },
-  {
-   "title": "Гурав, дөрвөн настнууд шинэ үгийг олон янзын хоолойгоор сонсох дуртай",
-   "title_en": "Preschoolers Seek Out Multiple Voices When Learning New Words",
-   "short": "",
-   "short_en": "",
-   "src": "Neuroscience News",
-   "date": "2026-12-11",
-   "link": "https://neurosciencenews.com/preschoolers-voices-language-learning-32484/",
-   "body": "Хэнээр хэлүүлэхээ өөрсдөө сонгох боломж өгөхөд гурав, дөрвөн настай хүүхдүүд нэг хүнээр тогтдоггүй, олон хүний хоолойг сонсдог ажээ.\nБуффалогийн их сургуулийн Федерика Булгарелли 80 хүүхдэд таблетаар шинэ үг заасан байна. Тал нь найман хүнээс хэнийг сонсохоо өөрөө сонгож, дунджаар зургааг нь сонсчээ. Нөгөө тал нь сонголтгүйгээр тэр дарааллаар нь сонссон.\nОлон хоолой сонссон нь үгийг шууд илүү сайн сургаагүй. Зөвхөн сонголтгүй бүлэгт, үгийн нөөц ихтэй хүүхдүүдэд л давуу тал ажиглагдсан. Үгийг хэр удаан санахыг нь шалгаагүй.",
-   "body_en": "Given the choice of who to listen to, three- and four-year-olds do not stick with one speaker but seek out many voices.\nFederica Bulgarelli of the University at Buffalo taught new words to 80 children on a tablet. Half chose freely among eight speakers and listened to about six on average. The other half heard the same sequences without choosing.\nMore voices did not directly mean better word learning. Only in the group without a choice did children with larger vocabularies benefit. The study did not test how long the words were remembered."
-  },
-  {
-   "title": "Тархины өдөөлтийг сайжруулах нууц нь цаг хугацаандаа байж болох юм",
-   "title_en": "The secret to better brain stimulation may be all in the timing",
-   "short": "Судлаачид тархины тасралтгүй үйл ажиллагаа нь цахилгаан өдөөлтөд хэрхэн хариу үйлдэл үзүүлэхийг харуулсан чухал шинж тэмдгүүдийг агуулдаг болохыг олж мэджээ.",
-   "short_en": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.",
-   "src": "ScienceDaily",
-   "date": "2026-12-10",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-   "gt": 1
-  },
-  {
-   "title": "Архаг өвдөлт нь залуу хүмүүсийн өөрийгөө танин мэдэх мэдрэмжийг өөрчилдөг",
-   "title_en": "Chronic Pain Reshapes Young People’s Sense of Identity",
-   "short": "",
-   "short_en": "",
-   "src": "Neuroscience News",
-   "date": "2026-12-10",
-   "link": "https://neurosciencenews.com/chronic-pain-identity-psychology-32474/",
-   "gt": 1
   }
  ],
  "rates": {
