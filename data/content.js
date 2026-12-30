@@ -1358,6 +1358,17 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Амиа хорлолтын 5 тохиолдол тутмын 4 нь урьдчилсан мэдээлэлгүй байна",
+   "title_en": "4 in 5 Suicide Deaths Lack Documented Prior Disclosure",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-30",
+   "link": "https://neurosciencenews.com/4-in-5-suicide-deaths-lack-documented-prior-disclosure/",
+   "pub": "Үгүй",
+   "gt": 1
+  },
+  {
    "title": "2026 оны шилдэг сайн чанарын нийтлэлүүд",
    "title_en": "The Best Greater Good Articles of 2026",
    "short": "",
@@ -1426,6 +1437,16 @@ window.NDYP_DATA={
    "src": "The Conversation",
    "date": "2026-12-27",
    "link": "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667",
+   "gt": 1
+  },
+  {
+   "title": "Анхан шатны тусламж үйлчилгээний нөхцөлд эмч нарын зан байдал, эрүүл мэндийн тусламж үйлчилгээнд чиглэсэн санхүүгийн бус оролцоо: системчилсэн тойм ба мета-анализ",
+   "title_en": "Non-financial interventions targeting clinician behaviour and healthcare delivery in primary care settings: a systematic review and meta-analysis",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-24",
+   "link": "https://www.nature.com/articles/s41562-026-02621-2",
    "gt": 1
   },
   {
@@ -1919,6 +1940,16 @@ window.NDYP_DATA={
    "gt": 1
   },
   {
+   "title": "Хөгжил цэцэглэлт гэдэг нь сурган хүмүүжүүлэгчдийн хувьд юу гэсэн үг вэ?",
+   "title_en": "What Does Flourishing Mean to Educators?",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2026-12-11",
+   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
+   "gt": 1
+  },
+  {
    "title": "Жордан Петерсон санамсаргүй сексийг хар зан чанартай холбосон гэж сэтгэл судлаачид дүгнэжээ",
    "title_en": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
    "short": "",
@@ -1927,35 +1958,6 @@ window.NDYP_DATA={
    "date": "2026-12-11",
    "link": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
    "gt": 1
-  },
-  {
-   "title": "Be Ready-ийн удаан хэрэглээ: яагаад Британичуудын зөвхөн 30% нь онцгой байдлын нөөцтэй байдаг вэ?",
-   "title_en": "Be Ready’s slow uptake: why do only 30% of Britons have an emergency stockpile?",
-   "short": "",
-   "short_en": "",
-   "src": "The Conversation",
-   "date": "2026-12-11",
-   "link": "https://theconversation.com/be-readys-slow-uptake-why-do-only-30-of-britons-have-an-emergency-stockpile-298515",
-   "gt": 1
-  },
-  {
-   "title": "Таны баярын дурсамжууд яагаад байнга өөрчлөгдөж байдаг вэ - мөн хамтдаа буруу дурсах нь хэрхэн бэлэг байж болох вэ",
-   "title_en": "Why your holiday memories keep changing – and how misremembering together can be a gift",
-   "short": "",
-   "short_en": "",
-   "src": "The Conversation",
-   "date": "2026-12-11",
-   "link": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119",
-   "gt": 1
-  },
-  {
-   "title": "Нялх хүүхэд юуг гоё гэж хардаг вэ? Тэр үед тархинд нь юу болдог вэ?",
-   "title_en": "How Do Infants Develop Aesthetic Preferences? And What Is Happening in Their Brains as They Do?",
-   "short": "",
-   "short_en": "",
-   "src": "APS",
-   "date": "2026-12-11",
-   "link": "https://www.psychologicalscience.org/publications/observer/infants-aesthetic-preferences.html"
   }
  ],
  "rates": {
