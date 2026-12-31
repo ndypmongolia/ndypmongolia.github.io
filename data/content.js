@@ -1358,6 +1358,16 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Нууцлагдмал рецепторын түншлэл нь сэтгэл гутралтай холбоотой",
+   "title_en": "Hidden Receptor Partnerships Linked to Depression",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-30",
+   "link": "https://neurosciencenews.com/mglu-depression-receptors-neuroscience-32524/",
+   "gt": 1
+  },
+  {
    "title": "Амиа хорлолтын 5 тохиолдол тутмын 4 нь урьдчилсан мэдээлэлгүй байна",
    "title_en": "4 in 5 Suicide Deaths Lack Documented Prior Disclosure",
    "short": "",
@@ -1437,6 +1447,16 @@ window.NDYP_DATA={
    "src": "The Conversation",
    "date": "2026-12-27",
    "link": "https://theconversation.com/stressed-adults-are-turning-to-toys-heres-the-type-of-play-that-actually-helps-according-to-research-298667",
+   "gt": 1
+  },
+  {
+   "title": "Хүйсийн индексүүд нь архаг өвдөлтийн эрсдэлтэй холбоотой байдаг",
+   "title_en": "Gender indices are associated with risk of chronic pain",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-24",
+   "link": "https://www.nature.com/articles/s41562-026-02657-4",
    "gt": 1
   },
   {
@@ -1937,26 +1957,6 @@ window.NDYP_DATA={
    "src": "Communications Psychology",
    "date": "2026-12-13",
    "link": "https://www.nature.com/articles/s44271-026-00563-z",
-   "gt": 1
-  },
-  {
-   "title": "Хөгжил цэцэглэлт гэдэг нь сурган хүмүүжүүлэгчдийн хувьд юу гэсэн үг вэ?",
-   "title_en": "What Does Flourishing Mean to Educators?",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-11",
-   "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
-   "gt": 1
-  },
-  {
-   "title": "Жордан Петерсон санамсаргүй сексийг хар зан чанартай холбосон гэж сэтгэл судлаачид дүгнэжээ",
-   "title_en": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
-   "short": "",
-   "short_en": "",
-   "src": "The Conversation",
-   "date": "2026-12-11",
-   "link": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
    "gt": 1
   }
  ],
