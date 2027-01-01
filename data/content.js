@@ -1358,6 +1358,26 @@ window.NDYP_DATA={
  ],
  "news": [
   {
+   "title": "Эрдэмтэд анх удаа сэтгэл гутралтай холбоотой хоёр төрлийн тархины эсийг тодорхойлжээ",
+   "title_en": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "short": "Эрдэмтэд сэтгэл гутралтай хүмүүст генийн идэвхжил өөрчлөгдсөн хоёр төрлийн тархины эсийг тодорхойлсон нь сэтгэл санаа, стресс, үрэвслийг зохицуулдаг системүүдийн үйл ажиллагааны тасалдлыг илрүүлжээ.",
+   "short_en": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation.",
+   "src": "ScienceDaily",
+   "date": "2027-01-01",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "gt": 1
+  },
+  {
+   "title": "2027 оны 1-р сарын таны аз жаргалын хуанли",
+   "title_en": "Your Happiness Calendar for January 2027",
+   "short": "",
+   "short_en": "",
+   "src": "Greater Good, Беркли",
+   "date": "2027-01-01",
+   "link": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_january_2027",
+   "gt": 1
+  },
+  {
    "title": "Нууцлагдмал рецепторын түншлэл нь сэтгэл гутралтай холбоотой",
    "title_en": "Hidden Receptor Partnerships Linked to Depression",
    "short": "",
@@ -1397,6 +1417,16 @@ window.NDYP_DATA={
    "src": "Neuroscience News",
    "date": "2026-12-29",
    "link": "https://neurosciencenews.com/ai-framework-depression-mri-32520/",
+   "gt": 1
+  },
+  {
+   "title": "Шинэ жилийн шийдвэрүүд таны бодож байгаагаас ч илүү биелдэг",
+   "title_en": "New Year’s Resolutions Work Better Than You Think",
+   "short": "",
+   "short_en": "",
+   "src": "Neuroscience News",
+   "date": "2026-12-28",
+   "link": "https://neurosciencenews.com/new-years-resolutions-persistence-psychology-32517/",
    "gt": 1
   },
   {
@@ -1557,6 +1587,16 @@ window.NDYP_DATA={
    "src": "Communications Psychology",
    "date": "2026-12-22",
    "link": "https://www.nature.com/articles/s44271-026-00560-2",
+   "gt": 1
+  },
+  {
+   "title": "Эх газрын өргөн хүрээтэй нүүдэл нь өвөг дээдсийг өөрчилж, дундад зууны эхэн үеийн Англид гадаад төрх байдал, өвчний эрсдэлд нөлөөлсөн байх магадлалтай.",
+   "title_en": "Broad continental migration reshaped ancestry and probably impacted appearance and disease risk in early medieval England",
+   "short": "",
+   "short_en": "",
+   "src": "Nature Human Behaviour",
+   "date": "2026-12-21",
+   "link": "https://www.nature.com/articles/s41562-026-02631-0",
    "gt": 1
   },
   {
@@ -1919,45 +1959,6 @@ window.NDYP_DATA={
    "link": "https://www.psychologicalscience.org/news/2026-dec-moving-on-up.html",
    "body": "Таван настай хүүхдүүд ихэнхдээ хүн бүр амьдралаа дээшлүүлж чадна гэж боддог. Харин 7–9 наснаасаа ядуу гэр бүлд энэ нь илүү хэцүү гэдгийг анзаарч эхэлдэг ажээ.\nБостоны их сургуулийн Тара Мандалайвала, Тяньжиний багшийн их сургуулийн Юйчэнь Тянь нар энэ сэдвийн судалгаануудыг нэгтгэн тоймложээ. 5–12 насны хүүхдүүдэд янз бүрийн амьжиргаатай гэр бүлүүдийг шатан дээр байрлуулж үзүүлээд, хэн нь дээшлэх, хэн нь доошлох вэ гэж асуудаг байна. 8–9 настнууд мөнгө, зуслангийн эрх зэргийг хэцүү байдалд байгаа хүмүүст илүү өгдөг болдог.\nШударга бус байдлыг засаж болно гэсэн хүүхдийн итгэл нь сайн эхлэл гэж зохиогчид үзсэн. Гэхдээ хүүхэд үүнийг яаж ойлгож авдаг нь одоогоор тодорхойгүй.",
    "body_en": "Young children mostly believe that anyone can move up in life. From around seven to nine, they begin to notice that this is harder for poorer families.\nTara Mandalaywala of Boston University and Yuchen Tian of Tianjin Normal University reviewed research on the subject. Children aged 5 to 12 are shown families on a ladder and asked who is likely to move up or down. By eight or nine, children start giving more, such as money or a summer camp place, to people who have less chance.\nThe authors see children's belief that unfairness can be fixed as a good starting point. How children come to understand this is not yet clear."
-  },
-  {
-   "title": "Амиа хорлохоос ангижрахад юу тусалдаг талаар залуу хүмүүсийг сонсох",
-   "title_en": "Listening to young people about what helps recovery from suicidality",
-   "short": "",
-   "short_en": "",
-   "src": "The Mental Elf",
-   "date": "2026-12-14",
-   "link": "https://www.nationalelfservice.net/mental-health/suicide/listening-to-young-people-about-what-helps-recovery-from-suicidality/",
-   "pub": "Үгүй",
-   "gt": 1
-  },
-  {
-   "title": "Харилцаагаа бэхжүүлэх бэлгийг яаж өгөх вэ?",
-   "title_en": "How to Give Gifts in Ways That Strengthen Your Relationships",
-   "short": "",
-   "short_en": "",
-   "src": "APS",
-   "date": "2026-12-14",
-   "link": "https://www.psychologicalscience.org/news/how-to-give-gifts-in-ways-that-strengthen-your-relationships.html"
-  },
-  {
-   "title": "Эцэг эхчүүдэд хэрэгтэй зургаан санаа: 2026 оны судалгаанаас",
-   "title_en": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
-   "short": "",
-   "short_en": "",
-   "src": "Greater Good, Беркли",
-   "date": "2026-12-14",
-   "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026"
-  },
-  {
-   "title": "Соёлын хатуу байдал нь амжилтын нарийн шалгуур болон өрсөлдөөний уур амьсгалын талаарх ойлголтоор дамжуулан инволюцийн зан үйлийг нэмэгдүүлдэг.",
-   "title_en": "Cultural tightness increases involution behavior through narrow success criteria and perceived competitive climate",
-   "short": "",
-   "short_en": "",
-   "src": "Communications Psychology",
-   "date": "2026-12-13",
-   "link": "https://www.nature.com/articles/s44271-026-00563-z",
-   "gt": 1
   }
  ],
  "rates": {
